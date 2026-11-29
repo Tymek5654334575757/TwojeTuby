@@ -447,7 +447,7 @@ const R6: R = ({f, l}) => {
 						</G>
 					)}
 					{f >= K.europie - 4 && (
-						<G x={cx} y={v ? 300 : 140} s={pk(f, K.europie - 4) * (v ? 0.8 : 1)}>
+						<G x={cx - (v ? 0 : 640)} y={v ? 300 : 150} s={pk(f, K.europie - 4) * (v ? 0.8 : 1)}>
 							<Sign text="nr 1 w Europie" w={460} fill={P.gold} />
 						</G>
 					)}
