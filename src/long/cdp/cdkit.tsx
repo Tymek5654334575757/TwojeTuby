@@ -170,7 +170,7 @@ export const CdCard: React.FC<{num: number; name: string; year: string}> = ({num
 					<FText text={year} x={0} y={-62} size={72} fill={P.navy} opacity={prog(f, 12, 8)} />
 				</G>
 				<FText text={`${n}`} x={1100} y={420} size={180} fill={P.gold} opacity={prog(f, 4, 8)} anchor="start" />
-				<FText text={name} x={1100} y={560} size={name.length > 16 ? 76 : 96} fill={P.bg} opacity={prog(f, 8, 8)} anchor="start" />
+				<FText text={name} x={1100} y={560} size={name.length > 22 ? 64 : name.length > 16 ? 76 : 96} fill={P.bg} opacity={prog(f, 8, 8)} anchor="start" />
 			</svg>
 		</AbsoluteFill>
 	);
