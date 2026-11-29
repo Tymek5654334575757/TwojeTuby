@@ -127,7 +127,7 @@ const R0: R = ({f, l}) => {
 				{f >= K.l1 && <Book w={130} color={P.red} title="ustawa" />}
 			</G>
 			{f >= K.y94 - 4 && (
-				<G x={v ? 540 : 840} y={v ? 300 : 170} s={pk(f, K.y94 - 4) * (v ? 0.9 : 1)}>
+				<G x={v ? 540 : 840} y={v ? 350 : 170} s={pk(f, K.y94 - 4) * (v ? 0.9 : 1)}>
 					<Sign text="prawo autorskie: 1994" w={v ? 560 : 600} fill={P.goldLight} />
 				</G>
 			)}
@@ -291,7 +291,7 @@ const R4: R = ({f, l}) => {
 						<Stall w={600} tarp={[P.slate, P.red, P.green][k]} />
 					</G>
 				))}
-			<G x={cx} y={v ? 300 : 110} s={pk(f, K.y97 - 4) * (v ? 0.85 : 1)}>
+			<G x={cx} y={v ? 350 : 110} s={pk(f, K.y97 - 4) * (v ? 0.85 : 1)}>
 				<Sign text="targi, Londyn 1997" w={v ? 560 : 560} fill={P.white} />
 			</G>
 			{box > 0 && <ellipse cx={bx} cy={FL} rx={260} ry={40} fill={P.goldLight} opacity={0.6} />}
@@ -349,7 +349,7 @@ const R5: R = ({f, l}) => {
 		<g>
 			<Room w={W} h={l.H} floor={FL} tone="#E6DCCB" />
 			<FloorDeco l={l} />
-			<G x={v ? 540 : 960} y={v ? 320 : 140} s={pk(f, K.l13 + 4) * (v ? 0.85 : 1)} o={1 - chartOn}>
+			<G x={v ? 540 : 960} y={v ? 360 : 140} s={pk(f, K.l13 + 4) * (v ? 0.85 : 1)} o={1 - chartOn}>
 				<Sign text="umowa: min. 3000 egz." w={v ? 640 : 640} fill={P.white} />
 			</G>
 			<G x={bx} y={FL} s={(v ? 0.9 : 1.15) * pk(f, K.l13 + 10)}>
