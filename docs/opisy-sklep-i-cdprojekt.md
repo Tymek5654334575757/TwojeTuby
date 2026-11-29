@@ -12,9 +12,9 @@ Propozycje tytułów:
 3. Gratis, wabik i muzyka w tle. Jak sklep wybiera za ciebie
 
 Miniatury: out/thumbs/SkThumbA.jpg („TO JUŻ 40 ZŁ”), SkThumbB.jpg („KTO TU WYBIERA?”), SkThumbC.jpg („ŚREDNIA TO PUŁAPKA”).
-Ekran końcowy: od {SK_END} do końca (20 s); po lewej miejsce na film o 5 manipulacjach, po prawej subskrypcja.
+Ekran końcowy: od 9:53 do końca (20 s); po lewej miejsce na film o 5 manipulacjach, po prawej subskrypcja.
 
-## Film ({SK_TOTAL})
+## Film (10:13)
 
 Cenę, półkę, a nawet muzykę w sklepie ktoś wybrał, zanim wszedłeś.
 
@@ -29,12 +29,12 @@ Pięć sztuczek, które naukowcy sprawdzili na prawdziwych klientach: cena z dzi
 
 ⏱️ Rozdziały
 0:00 Kto wybrał za ciebie?
-{SK_1} 1. Efekt dziewiątki
-{SK_2} 2. Wabik
-{SK_3} 3. Efekt zera
-{SK_4} 4. Muzyka w sklepie
-{SK_5} 5. Efekt posiadania
-{SK_F} Jedno pytanie przed kasą
+0:28 1. Efekt dziewiątki
+2:13 2. Wabik
+4:13 3. Efekt zera
+5:53 4. Muzyka w sklepie
+7:35 5. Efekt posiadania
+9:14 Jedno pytanie przed kasą
 
 ❓ Która z tych sztuczek złapała cię ostatnio? Napisz w komentarzu.
 
@@ -108,9 +108,9 @@ Propozycje tytułów:
 3. Od straganu na giełdzie komputerowej do najcenniejszej firmy gier w Europie
 
 Miniatury: out/thumbs/CdThumbA.jpg („−20 MLD ZŁ W TYDZIEŃ”), CdThumbB.jpg („OD PIRATÓW DO MILIARDÓW”), CdThumbC.jpg („UPADEK I POWRÓT”).
-Ekran końcowy: od {CD_END} do końca (20 s); po lewej miejsce na film o 5 firmach z garażu, po prawej subskrypcja.
+Ekran końcowy: od 10:03 do końca (20 s); po lewej miejsce na film o 5 firmach z garażu, po prawej subskrypcja.
 
-## Film ({CD_TOTAL})
+## Film (10:23)
 
 W maju 2020 roku najcenniejszy producent gier w Europie. W grudniu prawie 20 mld zł mniej w tydzień.
 
@@ -125,12 +125,12 @@ Historia CD Projektu od straganu z pirackimi płytami na warszawskiej giełdzie 
 
 ⏱️ Rozdziały
 0:00 Najcenniejsza firma gier w Europie
-{CD_1} Piraci i Baldur's Gate
-{CD_2} Wiedźmin i prawie upadek
-{CD_3} Wiedźmin 3: na szczyt
-{CD_4} Cyberpunk: upadek
-{CD_5} Cyberpunk: powrót
-{CD_F} Trzy lekcje
+0:33 Piraci i Baldur's Gate
+2:33 Wiedźmin i prawie upadek
+4:36 Wiedźmin 3: na szczyt
+6:17 Cyberpunk: upadek
+7:54 Cyberpunk: powrót
+9:32 Trzy lekcje
 
 ❓ Grałeś w Cyberpunka na premierę czy dopiero po jego powrocie? Napisz w komentarzu.
 
