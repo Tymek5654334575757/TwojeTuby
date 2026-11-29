@@ -1,0 +1,74 @@
+{
+ "raw": "audio/cd2_raw.mp3",
+ "words": "audio/cd2_words.json",
+ "wav": "public/cd2_vo.wav",
+ "ts": "src/long/cdp/cd2.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   76.5,
+   0.55
+  ],
+  [
+   93.64,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "gud old gejms",
+   "shown": "Good Old Games"
+  },
+  {
+   "spoken": "dwa tysiące drugim",
+   "shown": "2002"
+  },
+  {
+   "spoken": "dwa tysiące osiemnastym",
+   "shown": "2018"
+  },
+  {
+   "spoken": "sześćdziesięciu milionów złotych",
+   "shown": "60 mln zł"
+  },
+  {
+   "spoken": "bajołer",
+   "shown": "BioWare"
+  },
+  {
+   "spoken": "dwa tysiące siódmego",
+   "shown": "2007"
+  },
+  {
+   "spoken": "trzy dni",
+   "shown": "3 dni"
+  },
+  {
+   "spoken": "trzydzieści pięć tysięcy",
+   "shown": "35 000"
+  },
+  {
+   "spoken": "dwa tysiące dziewiątym",
+   "shown": "2009"
+  },
+  {
+   "spoken": "dwa tysiące dziesiątego",
+   "shown": "2010"
+  }
+ ],
+ "keys": [
+  "własne",
+  "Geralta",
+  "jednorazową",
+  "60 mln zł",
+  "BioWare",
+  "35 000",
+  "kryzys",
+  "konsole",
+  "zaliczki",
+  "pensje",
+  "Optimusem",
+  "giełdę",
+  "Wiedźmina"
+ ]
+}

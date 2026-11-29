@@ -1,0 +1,23 @@
+{
+ "raw": "audio/sk0_raw.mp3",
+ "words": "audio/sk0_words.json",
+ "wav": "public/sk0_vo.wav",
+ "ts": "src/long/sklep/sk0.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "trzydzieści dni",
+   "shown": "30 dni"
+  }
+ ],
+ "keys": [
+  "twoja",
+  "muzykę",
+  "pięć",
+  "sukienka",
+  "cent",
+  "rozpoznać",
+  "darmo"
+ ]
+}

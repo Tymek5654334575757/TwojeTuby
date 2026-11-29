@@ -1,0 +1,97 @@
+{
+ "raw": "audio/sk5_raw.mp3",
+ "words": "audio/sk5_words.json",
+ "wav": "public/sk5_vo.wav",
+ "ts": "src/long/sklep/sk5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   35.88,
+   0.55
+  ],
+  [
+   39.36,
+   0.55
+  ],
+  [
+   59.06,
+   0.6
+  ],
+  [
+   81.56,
+   0.8
+  ],
+  [
+   83.2,
+   0.25
+  ],
+  [
+   89.04,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym",
+   "shown": "1990"
+  },
+  {
+   "spoken": "trzydzieści dni",
+   "shown": "30 dni"
+  },
+  {
+   "spoken": "daniel kaneman",
+   "shown": "Daniel Kahneman"
+  },
+  {
+   "spoken": "riczard tejler",
+   "shown": "Richard Thaler"
+  },
+  {
+   "spoken": "sześć dolarów",
+   "shown": "6 dolarów"
+  },
+  {
+   "spoken": "niecałe trzy",
+   "shown": "niecałe 3"
+  },
+  {
+   "spoken": "pięć dolarów",
+   "shown": "5 dolarów"
+  },
+  {
+   "spoken": "dżek knecz",
+   "shown": "Jack Knetsch"
+  },
+  {
+   "spoken": "jedenaście",
+   "shown": "11"
+  },
+  {
+   "spoken": "dwa razy",
+   "shown": "2 razy"
+  },
+  {
+   "spoken": "czterech",
+   "shown": "4"
+  },
+  {
+   "spoken": "kornela",
+   "shown": "Cornella"
+  }
+ ],
+ "keys": [
+  "więcej",
+  "1990",
+  "kubki",
+  "5 dolarów",
+  "niecałe 3",
+  "mój",
+  "4",
+  "posiadania",
+  "stratę",
+  "twoja",
+  "oddać",
+  "kalendarz"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "raw": "audio/cd1_raw.mp3",
+ "words": "audio/cd1_words.json",
+ "wav": "public/cd1_vo.wav",
+ "ts": "src/long/cdp/cd1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   42.0,
+   0.55
+  ],
+  [
+   46.08,
+   0.45
+  ],
+  [
+   88.76,
+   0.55
+  ],
+  [
+   91.24,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątego czwartego",
+   "shown": "1994"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym czwartym",
+   "shown": "1994"
+  },
+  {
+   "spoken": "dwa dni",
+   "shown": "2 dni"
+  },
+  {
+   "spoken": "dwa tysiące dolarów",
+   "shown": "2000 dolarów"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym siódmym",
+   "shown": "1997"
+  },
+  {
+   "spoken": "baldurs gejt",
+   "shown": "Baldur's Gate"
+  },
+  {
+   "spoken": "trzy tysiące",
+   "shown": "3000"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym dziewiątym",
+   "shown": "1999"
+  },
+  {
+   "spoken": "osiemnaście tysięcy",
+   "shown": "18 000"
+  },
+  {
+   "spoken": "sto tysięcy",
+   "shown": "100 000"
+  },
+  {
+   "spoken": "dziewiętnaście złotych dziewięćdziesiąt groszy",
+   "shown": "19,90 zł"
+  }
+ ],
+ "keys": [
+  "1994",
+  "2 dni",
+  "oryginały",
+  "2000 dolarów",
+  "pirat",
+  "polsku",
+  "gwiazdy",
+  "3000",
+  "18 000",
+  "100 000",
+  "19,90 zł",
+  "skopiować",
+  "języku"
+ ]
+}

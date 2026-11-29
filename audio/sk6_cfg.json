@@ -1,0 +1,30 @@
+{
+ "raw": "audio/sk6_raw.mp3",
+ "words": "audio/sk6_words.json",
+ "wav": "public/sk6_vo.wav",
+ "ts": "src/long/sklep/sk6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   29.8,
+   0.45
+  ],
+  [
+   36.68,
+   0.45
+  ]
+ ],
+ "groups": [],
+ "keys": [
+  "wzór",
+  "dziewiątka",
+  "wabik",
+  "gratis",
+  "muzyka",
+  "więcej",
+  "pytanie",
+  "wybór",
+  "sztuczka",
+  "komentarzu"
+ ]
+}

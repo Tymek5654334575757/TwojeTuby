@@ -1,0 +1,98 @@
+{
+ "raw": "audio/cd4_raw.mp3",
+ "words": "audio/cd4_words.json",
+ "wav": "public/cd4_vo.wav",
+ "ts": "src/long/cdp/cd4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   51.66,
+   0.55
+  ],
+  [
+   63.38,
+   0.55
+  ],
+  [
+   82.92,
+   0.55
+  ],
+  [
+   90.58,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "cyberpunka dwa tysiące siedemdziesiąt siedem",
+   "shown": "Cyberpunka 2077"
+  },
+  {
+   "spoken": "dwa tysiące dwunastym",
+   "shown": "2012"
+  },
+  {
+   "spoken": "osiem lat",
+   "shown": "8 lat"
+  },
+  {
+   "spoken": "dwa tysiące dziewiętnastym",
+   "shown": "2019"
+  },
+  {
+   "spoken": "kinu riws",
+   "shown": "Keanu Reeves"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestym",
+   "shown": "2020"
+  },
+  {
+   "spoken": "trzy razy",
+   "shown": "3 razy"
+  },
+  {
+   "spoken": "osiem milionów",
+   "shown": "8 milionów"
+  },
+  {
+   "spoken": "czterdzieści sześć miliardów złotych",
+   "shown": "46 mld zł"
+  },
+  {
+   "spoken": "dziesiątego grudnia",
+   "shown": "10 grudnia"
+  },
+  {
+   "spoken": "dwadzieścia miliardów złotych",
+   "shown": "20 mld zł"
+  },
+  {
+   "spoken": "osiemnastego grudnia",
+   "shown": "18 grudnia"
+  },
+  {
+   "spoken": "dwa miliony dolarów",
+   "shown": "2 mln dolarów"
+  },
+  {
+   "spoken": "czternastu milionach",
+   "shown": "14 milionach"
+  }
+ ],
+ "keys": [
+  "obietnice",
+  "Keanu",
+  "3 razy",
+  "8 milionów",
+  "46 mld zł",
+  "dobrze",
+  "błędów",
+  "20 mld zł",
+  "cios",
+  "pieniądze",
+  "zbiorowy",
+  "14 milionach",
+  "Zaufanie"
+ ]
+}

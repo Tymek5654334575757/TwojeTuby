@@ -1,0 +1,32 @@
+{
+ "raw": "audio/cd0_raw.mp3",
+ "words": "audio/cd0_words.json",
+ "wav": "public/cd0_vo.wav",
+ "ts": "src/long/cdp/cd0.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   15.68,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwa tysiące dwudziestego",
+   "shown": "2020"
+  },
+  {
+   "spoken": "dwadzieścia miliardów złotych",
+   "shown": "20 mld zł"
+  }
+ ],
+ "keys": [
+  "najcenniejszym",
+  "20 mld zł",
+  "jedną",
+  "pirackie",
+  "CD",
+  "Wiedźmina",
+  "Cyberpunka"
+ ]
+}

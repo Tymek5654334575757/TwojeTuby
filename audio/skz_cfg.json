@@ -1,0 +1,14 @@
+{
+ "raw": "audio/skz_raw.mp3",
+ "words": "audio/skz_words.json",
+ "wav": "public/skz_vo.wav",
+ "ts": "src/long/sklep/skz.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": [
+  "zasubskrybuj",
+  "darmo",
+  "sztuczki"
+ ]
+}

@@ -15,7 +15,7 @@ export const VW = 1080; // 9:16
 export const VH = 1920;
 
 // --- czasy -------------------------------------------------------------------------
-const norm = (s: string) => s.toLowerCase().replace(/[,.?:!]/g, '');
+const norm = (s: string) => s.toLowerCase().replace(/[,.?:!„”"]/g, '');
 export const makeT = (lines: VoLine[]) => (li: number, w?: string, nth = 0) => {
 	const l = lines[li];
 	if (!l) throw new Error(`cue: brak linii ${li}`);

@@ -1,0 +1,98 @@
+{
+ "raw": "audio/sk1_raw.mp3",
+ "words": "audio/sk1_words.json",
+ "wav": "public/sk1_vo.wav",
+ "ts": "src/long/sklep/sk1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   24.8,
+   0.45
+  ],
+  [
+   50.2,
+   0.55
+  ],
+  [
+   64.18,
+   0.55
+  ],
+  [
+   85.96,
+   0.8
+  ],
+  [
+   87.54,
+   0.25
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "trzydzieści dziewięć dziewięćdziesiąt dziewięć",
+   "shown": "39,99"
+  },
+  {
+   "spoken": "czterdzieści złotych",
+   "shown": "40 zł"
+  },
+  {
+   "spoken": "erik anderson",
+   "shown": "Eric Anderson"
+  },
+  {
+   "spoken": "dankan simester",
+   "shown": "Duncan Simester"
+  },
+  {
+   "spoken": "trzydzieści dziewięć dolarów",
+   "shown": "39 dolarów"
+  },
+  {
+   "spoken": "trzydzieści dziewięć",
+   "shown": "39"
+  },
+  {
+   "spoken": "trzydzieści cztery",
+   "shown": "34"
+  },
+  {
+   "spoken": "czterdzieści cztery dolary",
+   "shown": "44 dolary"
+  },
+  {
+   "spoken": "czterdziestu czterech",
+   "shown": "44"
+  },
+  {
+   "spoken": "trzydziestu czterech",
+   "shown": "34"
+  },
+  {
+   "spoken": "pięć dolarów",
+   "shown": "5 dolarów"
+  },
+  {
+   "spoken": "dziewiętnaście dziewięćdziesiąt dziewięć",
+   "shown": "19,99"
+  },
+  {
+   "spoken": "dwadzieścia",
+   "shown": "20"
+  }
+ ],
+ "keys": [
+  "39,99",
+  "40 zł",
+  "trójkę",
+  "najtańsza",
+  "inaczej",
+  "39 dolarów",
+  "trzecią",
+  "trzy",
+  "nowościach",
+  "okazję",
+  "dziewiątki",
+  "górę",
+  "20"
+ ]
+}

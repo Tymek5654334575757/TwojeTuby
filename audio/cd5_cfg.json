@@ -1,0 +1,86 @@
+{
+ "raw": "audio/cd5_raw.mp3",
+ "words": "audio/cd5_words.json",
+ "wav": "public/cd5_vo.wav",
+ "ts": "src/long/cdp/cd5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   5.2,
+   0.55
+  ],
+  [
+   18.48,
+   0.55
+  ],
+  [
+   74.08,
+   0.45
+  ],
+  [
+   88.38,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwadzieścia milionów",
+   "shown": "20 milionów"
+  },
+  {
+   "spoken": "dwadzieścia pięć",
+   "shown": "25"
+  },
+  {
+   "spoken": "trzydzieści pięć",
+   "shown": "35"
+  },
+  {
+   "spoken": "trzydzieści",
+   "shown": "30"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego pierwszego",
+   "shown": "2021"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego drugiego",
+   "shown": "2022"
+  },
+  {
+   "spoken": "cyberpank edżranners",
+   "shown": "Cyberpunk: Edgerunners"
+  },
+  {
+   "spoken": "trzech milionach",
+   "shown": "3 milionach"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego szóstego",
+   "shown": "2026"
+  },
+  {
+   "spoken": "czterdzieści milionów",
+   "shown": "40 milionów"
+  },
+  {
+   "spoken": "trzy lata",
+   "shown": "3 lata"
+  }
+ ],
+ "keys": [
+  "odwrotnie",
+  "poprawki",
+  "wrócił",
+  "anime",
+  "milion",
+  "wolności",
+  "wszystko",
+  "3 milionach",
+  "40 milionów",
+  "drugą",
+  "więcej",
+  "miliardami",
+  "3 lata"
+ ]
+}

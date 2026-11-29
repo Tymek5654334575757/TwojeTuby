@@ -1,0 +1,90 @@
+{
+ "raw": "audio/sk4_raw.mp3",
+ "words": "audio/sk4_words.json",
+ "wav": "public/sk4_vo.wav",
+ "ts": "src/long/sklep/sk4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   39.46,
+   0.55
+  ],
+  [
+   52.28,
+   0.55
+  ],
+  [
+   86.58,
+   0.8
+  ],
+  [
+   87.96,
+   0.25
+  ],
+  [
+   93.22,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym siódmym",
+   "shown": "1997"
+  },
+  {
+   "spoken": "adrian nort",
+   "shown": "Adrian North"
+  },
+  {
+   "spoken": "dejwid hargrivs",
+   "shown": "David Hargreaves"
+  },
+  {
+   "spoken": "dżenifer mekendrik",
+   "shown": "Jennifer McKendrick"
+  },
+  {
+   "spoken": "dwa tygodnie",
+   "shown": "2 tygodnie"
+  },
+  {
+   "spoken": "czterdzieści cztery",
+   "shown": "44"
+  },
+  {
+   "spoken": "sześć",
+   "shown": "6"
+  },
+  {
+   "spoken": "tysiąc dziewięćset osiemdziesiątym drugim",
+   "shown": "1982"
+  },
+  {
+   "spoken": "dziewięć tygodni",
+   "shown": "9 tygodni"
+  },
+  {
+   "spoken": "trzydzieści osiem procent",
+   "shown": "38%"
+  },
+  {
+   "spoken": "prajming",
+   "shown": "priming"
+  }
+ ],
+ "keys": [
+  "tłem",
+  "1997",
+  "akordeon",
+  "orkiestra",
+  "francuskie",
+  "niemieckie",
+  "6",
+  "sama",
+  "tempo",
+  "38%",
+  "skojarzenia",
+  "torowanie",
+  "ciszy"
+ ]
+}

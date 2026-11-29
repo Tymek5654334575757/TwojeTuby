@@ -1,0 +1,12 @@
+{
+ "raw": "audio/cdcta_raw.mp3",
+ "words": "audio/cdcta_words.json",
+ "wav": "public/cdcta_vo.wav",
+ "ts": "src/long/cdp/cdcta.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": [
+  "filmie"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "raw": "audio/cd6_raw.mp3",
+ "words": "audio/cd6_words.json",
+ "wav": "public/cd6_vo.wav",
+ "ts": "src/long/cdp/cd6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   3.0,
+   0.55
+  ],
+  [
+   22.52,
+   0.55
+  ],
+  [
+   23.64,
+   0.45
+  ],
+  [
+   27.48,
+   0.45
+  ]
+ ],
+ "groups": [],
+ "keys": [
+  "lekcje",
+  "wartością",
+  "przetrwać",
+  "dług",
+  "spłacona",
+  "komentarzu",
+  "garażu"
+ ]
+}

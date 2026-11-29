@@ -1,0 +1,113 @@
+{
+ "raw": "audio/sk3_raw.mp3",
+ "words": "audio/sk3_words.json",
+ "wav": "public/sk3_vo.wav",
+ "ts": "src/long/sklep/sk3.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   38.86,
+   0.55
+  ],
+  [
+   50.02,
+   0.55
+  ],
+  [
+   57.06,
+   0.45
+  ],
+  [
+   69.98,
+   0.6
+  ],
+  [
+   82.56,
+   0.8
+  ],
+  [
+   83.96,
+   0.25
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dan arieli",
+   "shown": "Dan Ariely"
+  },
+  {
+   "spoken": "arieli",
+   "shown": "Ariely"
+  },
+  {
+   "spoken": "kristina szampanier",
+   "shown": "Kristina Shampanier"
+  },
+  {
+   "spoken": "herszis kis",
+   "shown": "Hershey's Kiss"
+  },
+  {
+   "spoken": "kis",
+   "shown": "Kiss"
+  },
+  {
+   "spoken": "lint",
+   "shown": "Lindt"
+  },
+  {
+   "spoken": "jednego centa",
+   "shown": "1 centa"
+  },
+  {
+   "spoken": "piętnaście",
+   "shown": "15"
+  },
+  {
+   "spoken": "siedemdziesiąt trzy procent",
+   "shown": "73%"
+  },
+  {
+   "spoken": "czternaście centów",
+   "shown": "14 centów"
+  },
+  {
+   "spoken": "czternaście",
+   "shown": "14"
+  },
+  {
+   "spoken": "trzydzieści jeden procent",
+   "shown": "31%"
+  },
+  {
+   "spoken": "sześćdziesiąt dziewięć procent",
+   "shown": "69%"
+  },
+  {
+   "spoken": "czterysta",
+   "shown": "400"
+  },
+  {
+   "spoken": "stu złotych",
+   "shown": "100 zł"
+  },
+  {
+   "spoken": "czterdziestu złotych",
+   "shown": "40 zł"
+  }
+ ],
+ "keys": [
+  "gratis",
+  "liczenie",
+  "73%",
+  "zero",
+  "centa",
+  "31%",
+  "69%",
+  "ryzyko",
+  "zera",
+  "gratis",
+  "całość",
+  "40 zł"
+ ]
+}

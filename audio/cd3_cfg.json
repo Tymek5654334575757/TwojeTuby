@@ -1,0 +1,94 @@
+{
+ "raw": "audio/cd3_raw.mp3",
+ "words": "audio/cd3_words.json",
+ "wav": "public/cd3_vo.wav",
+ "ts": "src/long/cdp/cd3.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   17.56,
+   0.55
+  ],
+  [
+   69.76,
+   0.55
+  ],
+  [
+   86.36,
+   0.55
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "wiedźmin dwa",
+   "shown": "Wiedźmin 2"
+  },
+  {
+   "spoken": "dwa tysiące jedenastego",
+   "shown": "2011"
+  },
+  {
+   "spoken": "dziesięć dni",
+   "shown": "10 dni"
+  },
+  {
+   "spoken": "wiedźmin trzy",
+   "shown": "Wiedźmin 3"
+  },
+  {
+   "spoken": "wiedźminem trzy",
+   "shown": "Wiedźminem 3"
+  },
+  {
+   "spoken": "osiemdziesięciu jeden milionów dolarów",
+   "shown": "81 mln dolarów"
+  },
+  {
+   "spoken": "dwa tysiące ósmego",
+   "shown": "2008"
+  },
+  {
+   "spoken": "dwa tysiące piętnastego",
+   "shown": "2015"
+  },
+  {
+   "spoken": "sześć tygodni",
+   "shown": "6 tygodni"
+  },
+  {
+   "spoken": "sześciu milionach",
+   "shown": "6 milionach"
+  },
+  {
+   "spoken": "sześćdziesiąt pięć milionów",
+   "shown": "65 milionów"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego",
+   "shown": "2020"
+  },
+  {
+   "spoken": "osiem miliardów dolarów",
+   "shown": "8 mld dolarów"
+  },
+  {
+   "spoken": "jubisoft",
+   "shown": "Ubisoft"
+  }
+ ],
+ "keys": [
+  "prezencie",
+  "dyplomatycznym",
+  "81 mln dolarów",
+  "GOG",
+  "zabezpieczeń",
+  "ofertą",
+  "pełne",
+  "6 milionach",
+  "65 milionów",
+  "8 mld dolarów",
+  "Ubisoft",
+  "najcenniejszym",
+  "większą"
+ ]
+}
