@@ -1,0 +1,76 @@
+{
+ "raw": "audio/pl1_raw.mp3",
+ "words": "audio/pl1_words.json",
+ "wav": "public/pl1_vo.wav",
+ "ts": "src/long/placisz/pl1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   6.64,
+   0.45
+  ],
+  [
+   16.74,
+   0.45
+  ],
+  [
+   71.44,
+   0.45
+  ],
+  [
+   99.88,
+   0.45
+  ],
+  [
+   105.78,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwa tysiące trzecim",
+   "shown": "2003"
+  },
+  {
+   "spoken": "osiemdziesiąt dwa procent",
+   "shown": "82%"
+  },
+  {
+   "spoken": "niemal sto procent",
+   "shown": "niemal 100%"
+  },
+  {
+   "spoken": "ponad osiemdziesiąt procent",
+   "shown": "ponad 80%"
+  },
+  {
+   "spoken": "około trzydziestu procent",
+   "shown": "ok. 30%"
+  },
+  {
+   "spoken": "czterdzieści dwa",
+   "shown": "42%"
+  },
+  {
+   "spoken": "dwanaście procent",
+   "shown": "12%"
+  },
+  {
+   "spoken": "erik dżonson",
+   "shown": "Eric Johnson"
+  },
+  {
+   "spoken": "daniel goldstin",
+   "shown": "Daniel Goldstein"
+  }
+ ],
+ "keys": [
+  "2003",
+  "82%",
+  "niemal 100%",
+  "ponad 80%",
+  "ok. 30%",
+  "42%",
+  "12%"
+ ]
+}

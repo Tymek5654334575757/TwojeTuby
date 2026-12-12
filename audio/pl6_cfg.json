@@ -1,0 +1,39 @@
+{
+ "raw": "audio/pl6_raw.mp3",
+ "words": "audio/pl6_words.json",
+ "wav": "public/pl6_vo.wav",
+ "ts": "src/long/placisz/pl6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   13.96,
+   0.45
+  ],
+  [
+   22.28,
+   0.45
+  ],
+  [
+   25.46,
+   0.45
+  ],
+  [
+   30.6,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "pięć sztuczek",
+   "shown": "5 sztuczek"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "5 sztuczek",
+  "5"
+ ]
+}

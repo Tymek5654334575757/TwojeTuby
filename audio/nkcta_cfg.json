@@ -1,0 +1,10 @@
+{
+ "raw": "audio/nkcta_raw.mp3",
+ "words": "audio/nkcta_words.json",
+ "wav": "public/nkcta_vo.wav",
+ "ts": "src/long/nokia/nkcta.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

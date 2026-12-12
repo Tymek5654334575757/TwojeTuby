@@ -1,0 +1,22 @@
+{
+ "raw": "audio/pl0_raw.mp3",
+ "words": "audio/pl0_words.json",
+ "wav": "public/pl0_vo.wav",
+ "ts": "src/long/placisz/pl0.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "pięć sztuczek",
+   "shown": "5 sztuczek"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "5 sztuczek",
+  "5"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "raw": "audio/nk4_raw.mp3",
+ "words": "audio/nk4_words.json",
+ "wav": "public/nk4_vo.wav",
+ "ts": "src/long/nokia/nk4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "dwa tysiące siódmym",
+   "shown": "2007"
+  },
+  {
+   "spoken": "dwa tysiące dziesiątym",
+   "shown": "2010"
+  },
+  {
+   "spoken": "dwa tysiące jedenastego",
+   "shown": "2011"
+  },
+  {
+   "spoken": "stiwen elop",
+   "shown": "Stephen Elop"
+  }
+ ],
+ "keys": [
+  "2007",
+  "2010",
+  "2011"
+ ]
+}

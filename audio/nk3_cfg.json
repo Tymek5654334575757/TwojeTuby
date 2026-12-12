@@ -1,0 +1,72 @@
+{
+ "raw": "audio/nk3_raw.mp3",
+ "words": "audio/nk3_words.json",
+ "wav": "public/nk3_vo.wav",
+ "ts": "src/long/nokia/nk3.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym ósmym",
+   "shown": "1998"
+  },
+  {
+   "spoken": "trzy tysiące trzysta dziesięć",
+   "shown": "3310"
+  },
+  {
+   "spoken": "stu dwudziestu sześciu milionach",
+   "shown": "126 mln"
+  },
+  {
+   "spoken": "dwa tysiące siódmego",
+   "shown": "2007"
+  },
+  {
+   "spoken": "trzydzieści miliardów euro",
+   "shown": "30 mld €"
+  },
+  {
+   "spoken": "trzystu miliardów dolarów",
+   "shown": "300 mld $"
+  },
+  {
+   "spoken": "dwieście pięćdziesiąt milionów",
+   "shown": "250 mln"
+  },
+  {
+   "spoken": "cztery procent",
+   "shown": "4%"
+  },
+  {
+   "spoken": "sześć miliardów",
+   "shown": "6 mld"
+  },
+  {
+   "spoken": "tysiąc sto",
+   "shown": "1100"
+  },
+  {
+   "spoken": "czterdzieści procent",
+   "shown": "40%"
+  },
+  {
+   "spoken": "dwutysięcznym",
+   "shown": "2000"
+  }
+ ],
+ "keys": [
+  "1998",
+  "3310",
+  "126 mln",
+  "2007",
+  "30 mld €",
+  "300 mld $",
+  "250 mln",
+  "4%",
+  "6 mld",
+  "1100",
+  "40%",
+  "2000"
+ ]
+}

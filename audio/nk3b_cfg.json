@@ -1,0 +1,22 @@
+{
+ "raw": "audio/nk3b_raw.mp3",
+ "words": "audio/nk3b_words.json",
+ "wav": "public/nk3b_vo.wav",
+ "ts": "src/long/nokia/nk3b.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   46.52,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset drugim",
+   "shown": "1902"
+  }
+ ],
+ "keys": [
+  "1902"
+ ]
+}

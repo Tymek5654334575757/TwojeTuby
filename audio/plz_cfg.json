@@ -1,0 +1,10 @@
+{
+ "raw": "audio/plz_raw.mp3",
+ "words": "audio/plz_words.json",
+ "wav": "public/plz_vo.wav",
+ "ts": "src/long/placisz/plz.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

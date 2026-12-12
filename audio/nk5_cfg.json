@@ -1,0 +1,62 @@
+{
+ "raw": "audio/nk5_raw.mp3",
+ "words": "audio/nk5_words.json",
+ "wav": "public/nk5_vo.wav",
+ "ts": "src/long/nokia/nk5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   40.08,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "trzy miliardy siedemset dziewięćdziesiąt milionów euro",
+   "shown": "3,79 mld €"
+  },
+  {
+   "spoken": "pięć miliardów czterysta czterdzieści milionów euro",
+   "shown": "5,44 mld €"
+  },
+  {
+   "spoken": "siedmiu miliardów sześciuset milionów dolarów",
+   "shown": "7,6 mld $"
+  },
+  {
+   "spoken": "miliard sześćset pięćdziesiąt milionów",
+   "shown": "1,65 mld €"
+  },
+  {
+   "spoken": "dwa tysiące dziesiątym",
+   "shown": "2010"
+  },
+  {
+   "spoken": "dwa tysiące trzynastego",
+   "shown": "2013"
+  },
+  {
+   "spoken": "dwa tysiące piętnastego",
+   "shown": "2015"
+  },
+  {
+   "spoken": "siedmiu tysięcy ośmiuset",
+   "shown": "7800"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "3,79 mld €",
+  "5,44 mld €",
+  "7,6 mld $",
+  "1,65 mld €",
+  "2010",
+  "2013",
+  "2015",
+  "7800",
+  "5"
+ ]
+}

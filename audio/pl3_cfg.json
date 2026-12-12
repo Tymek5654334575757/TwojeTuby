@@ -1,0 +1,39 @@
+{
+ "raw": "audio/pl3_raw.mp3",
+ "words": "audio/pl3_words.json",
+ "wav": "public/pl3_vo.wav",
+ "ts": "src/long/placisz/pl3.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   19.32,
+   0.45
+  ],
+  [
+   41.64,
+   0.45
+  ],
+  [
+   81.32,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwadzieścia jeden procent",
+   "shown": "21%"
+  },
+  {
+   "spoken": "czternaście procent",
+   "shown": "14%"
+  },
+  {
+   "spoken": "stabhab",
+   "shown": "StubHub"
+  }
+ ],
+ "keys": [
+  "21%",
+  "14%"
+ ]
+}

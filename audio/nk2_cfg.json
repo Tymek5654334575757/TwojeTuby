@@ -1,0 +1,22 @@
+{
+ "raw": "audio/nk2_raw.mp3",
+ "words": "audio/nk2_words.json",
+ "wav": "public/nk2_vo.wav",
+ "ts": "src/long/nokia/nk2.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątego pierwszego",
+   "shown": "1991"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym drugim",
+   "shown": "1992"
+  }
+ ],
+ "keys": [
+  "1991",
+  "1992"
+ ]
+}

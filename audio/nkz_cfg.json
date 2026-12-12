@@ -1,0 +1,10 @@
+{
+ "raw": "audio/nkz_raw.mp3",
+ "words": "audio/nkz_words.json",
+ "wav": "public/nkz_vo.wav",
+ "ts": "src/long/nokia/nkz.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

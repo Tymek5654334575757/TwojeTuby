@@ -1,0 +1,27 @@
+{
+ "raw": "audio/nk1_raw.mp3",
+ "words": "audio/nk1_words.json",
+ "wav": "public/nk1_vo.wav",
+ "ts": "src/long/nokia/nk1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "tysiąc osiemset sześćdziesiąty piąty",
+   "shown": "1865"
+  },
+  {
+   "spoken": "tysiąc osiemset dziewięćdziesiątego ósmego",
+   "shown": "1898"
+  },
+  {
+   "spoken": "tysiąc dziewięćset sześćdziesiątym siódmym",
+   "shown": "1967"
+  }
+ ],
+ "keys": [
+  "1865",
+  "1898",
+  "1967"
+ ]
+}

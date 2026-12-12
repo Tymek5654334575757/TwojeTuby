@@ -1,0 +1,40 @@
+{
+ "raw": "audio/pl4_raw.mp3",
+ "words": "audio/pl4_words.json",
+ "wav": "public/pl4_vo.wav",
+ "ts": "src/long/placisz/pl4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   11.66,
+   0.45
+  ],
+  [
+   52.28,
+   0.45
+  ],
+  [
+   75.7,
+   0.45
+  ],
+  [
+   78.28,
+   0.45
+  ],
+  [
+   82.02,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dankan simester",
+   "shown": "Duncan Simester"
+  },
+  {
+   "spoken": "mit",
+   "shown": "MIT"
+  }
+ ],
+ "keys": []
+}

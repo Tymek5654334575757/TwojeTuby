@@ -1,0 +1,50 @@
+{
+ "raw": "audio/pl5_raw.mp3",
+ "words": "audio/pl5_words.json",
+ "wav": "public/pl5_vo.wav",
+ "ts": "src/long/placisz/pl5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   49.4,
+   0.45
+  ],
+  [
+   88.0,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwa i pół miliarda dolarów",
+   "shown": "2,5 mld $"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego piątego",
+   "shown": "2025"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego drugiego",
+   "shown": "2022"
+  },
+  {
+   "spoken": "miliard kary",
+   "shown": "1 mld kary"
+  },
+  {
+   "spoken": "półtora miliarda",
+   "shown": "1,5 mld"
+  },
+  {
+   "spoken": "prajm",
+   "shown": "Prime"
+  }
+ ],
+ "keys": [
+  "2,5 mld $",
+  "2025",
+  "2022",
+  "1 mld kary",
+  "1,5 mld"
+ ]
+}

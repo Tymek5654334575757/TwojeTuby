@@ -1,0 +1,22 @@
+{
+ "raw": "audio/nk0_raw.mp3",
+ "words": "audio/nk0_words.json",
+ "wav": "public/nk0_vo.wav",
+ "ts": "src/long/nokia/nk0.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "cztery procent",
+   "shown": "4%"
+  },
+  {
+   "spoken": "dwutysięcznym",
+   "shown": "2000"
+  }
+ ],
+ "keys": [
+  "4%",
+  "2000"
+ ]
+}

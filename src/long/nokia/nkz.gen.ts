@@ -1,0 +1,5 @@
+// AUTO-GENERATED przez tools/voice_post.py. Nie edytować ręcznie.
+export type VoWord={w:string;s:number;e:number;key:boolean};
+export type VoLine={s:number;e:number;words:VoWord[]};
+export const VO_DURATION=7.76;
+export const LINES: VoLine[] = [{"s": 0.0, "e": 3.16, "words": [{"w": "Jeśli", "s": 0.0, "e": 0.32, "key": false}, {"w": "lubisz", "s": 0.4, "e": 0.72, "key": false}, {"w": "takie", "s": 0.773, "e": 0.96, "key": false}, {"w": "historie,", "s": 1.16, "e": 1.76, "key": false}, {"w": "zasubskrybuj", "s": 1.88, "e": 2.48, "key": false}, {"w": "kanał.", "s": 2.56, "e": 3.16, "key": false}]}, {"s": 3.36, "e": 7.84, "words": [{"w": "Co", "s": 3.36, "e": 3.52, "key": false}, {"w": "tydzień", "s": 3.6, "e": 4.0, "key": false}, {"w": "opowiadamy,", "s": 4.08, "e": 4.68, "key": false}, {"w": "jak", "s": 4.72, "e": 4.88, "key": false}, {"w": "powstają", "s": 5.0, "e": 5.6, "key": false}, {"w": "i", "s": 5.76, "e": 5.84, "key": false}, {"w": "upadają", "s": 5.92, "e": 6.56, "key": false}, {"w": "wielkie", "s": 6.64, "e": 7.04, "key": false}, {"w": "firmy.", "s": 7.12, "e": 7.84, "key": false}]}];

@@ -1,0 +1,65 @@
+{
+ "raw": "audio/pl2_raw.mp3",
+ "words": "audio/pl2_words.json",
+ "wav": "public/pl2_vo.wav",
+ "ts": "src/long/placisz/pl2.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   8.52,
+   0.45
+  ],
+  [
+   56.66,
+   0.45
+  ],
+  [
+   93.64,
+   0.45
+  ],
+  [
+   96.84,
+   0.45
+  ],
+  [
+   99.6,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "trzydzieści pięć procent",
+   "shown": "35%"
+  },
+  {
+   "spoken": "sto osób",
+   "shown": "100 osób"
+  },
+  {
+   "spoken": "czterdzieści cztery",
+   "shown": "44%"
+  },
+  {
+   "spoken": "noa goldstin",
+   "shown": "Noah Goldstein"
+  },
+  {
+   "spoken": "robert czaldini",
+   "shown": "Robert Cialdini"
+  },
+  {
+   "spoken": "wladas griskewiczius",
+   "shown": "Vladas Griskevicius"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "35%",
+  "100 osób",
+  "44%",
+  "5"
+ ]
+}

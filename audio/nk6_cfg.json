@@ -1,0 +1,51 @@
+{
+ "raw": "audio/nk6_raw.mp3",
+ "words": "audio/nk6_words.json",
+ "wav": "public/nk6_vo.wav",
+ "ts": "src/long/nokia/nk6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   10.2,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "piętnaście miliardów sześćset milionów euro",
+   "shown": "15,6 mld €"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego piątego",
+   "shown": "2025"
+  },
+  {
+   "spoken": "dwa tysiące piętnastego",
+   "shown": "2015"
+  },
+  {
+   "spoken": "dwa tysiące szesnastego",
+   "shown": "2016"
+  },
+  {
+   "spoken": "miliard dolarów",
+   "shown": "1 mld $"
+  },
+  {
+   "spoken": "trzech procent",
+   "shown": "3%"
+  },
+  {
+   "spoken": "alkatela-lusenta",
+   "shown": "Alcatel-Lucenta"
+  }
+ ],
+ "keys": [
+  "15,6 mld €",
+  "2025",
+  "2015",
+  "2016",
+  "1 mld $",
+  "3%"
+ ]
+}
