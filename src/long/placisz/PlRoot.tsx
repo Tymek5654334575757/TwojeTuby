@@ -1,5 +1,6 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
+import {PlThumbA, PlThumbB, PlThumbC} from './PlThumb';
 import {CARD, CTA_FRAMES} from './pkit';
 import {Pl1, Pl1S, P1_FRAMES, P1S_SCENE} from './Pl1';
 import {Pl2, Pl2S, P2_FRAMES, P2S_SCENE} from './Pl2';
@@ -26,5 +27,8 @@ export const PlRoot: React.FC = () => (
 		<Composition id="Pl4S" component={Pl4S} durationInFrames={P4S_SCENE + CTA_FRAMES} {...V} />
 		<Composition id="Pl5" component={Pl5} durationInFrames={CARD + P5_FRAMES} {...H} />
 		<Composition id="Pl5S" component={Pl5S} durationInFrames={P5S_SCENE + CTA_FRAMES} {...V} />
+		<Still id="PlThumbA" component={PlThumbA} width={1280} height={720} />
+		<Still id="PlThumbB" component={PlThumbB} width={1280} height={720} />
+		<Still id="PlThumbC" component={PlThumbC} width={1280} height={720} />
 	</>
 );
