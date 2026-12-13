@@ -179,7 +179,7 @@ export const NkFinal: React.FC = () => (
 							<rect x={180} y={300} width={760} height={428} rx={10} fill="none" stroke={P.slate} strokeWidth={6} strokeDasharray="20 14" />
 							<circle cx={1400} cy={514} r={165} fill="none" stroke={P.slate} strokeWidth={6} strokeDasharray="20 14" />
 							<FText text="subskrybuj" x={1400} y={760} size={70} fill={P.red} />
-							<FText text="Szczęście Pieniędzy Nie Daje" x={960} y={930} size={56} fill={P.slate} />
+							<FText text="Szczęście Pieniędzy Nie Daje" x={1400} y={170} size={50} fill={P.slate} />
 							<G x={1720} y={300 + breathe} s={0.35}>
 								<Brick w={200} shell={NBLUE} />
 							</G>

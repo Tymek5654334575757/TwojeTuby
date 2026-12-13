@@ -12,9 +12,9 @@ Propozycje tytułów:
 3. Zaznaczone okienko, opłata przy kasie i karta. Jak sklep internetowy podnosi rachunek
 
 Miniatury: out/thumbs/PlThumbA.jpg („SKĄD +46 ZŁ?”), PlThumbB.jpg („KTO KLIKNĄŁ?”), PlThumbC.jpg („NIE TY TO ZAZNACZYŁEŚ”).
-Ekran końcowy: {PL_END} do końca (ok. 20 s); po lewej miejsce na film „5 sztuczek w sklepie”, po prawej subskrypcja.
+Ekran końcowy: od 9:39 do końca (ok. 20 s); po lewej miejsce na film „5 sztuczek w sklepie”, po prawej subskrypcja.
 
-## Film ({PL_LEN})
+## Film (10:00)
 
 Okienko, które ktoś zaznaczył za ciebie. Opłata, która pojawia się dopiero przy kasie.
 
@@ -28,7 +28,13 @@ Pięć sztuczek, które naukowcy sprawdzili na tysiącach, a czasem na milionach
 📦 FTC i Amazon: ugoda na 2,5 mld dolarów (1 mld kary i 1,5 mld zwrotów); firma nie przyznała się do złamania prawa
 
 ⏱️ Rozdziały
-{PL_CH}
+0:00 Okienko, opłata, karta
+0:26 1. Opcja domyślna
+2:18 2. Dowód społeczny
+4:17 3. Ukryte opłaty
+5:52 4. Płacenie kartą
+7:24 5. Pułapka subskrypcji
+9:05 Jedno pytanie przed zapłatą
 
 ❓ Która z tych sztuczek złapała cię ostatnio? Napisz w komentarzu.
 
@@ -98,9 +104,9 @@ Propozycje tytułów:
 3. Najcenniejsza firma w Europie sprzedała telefony za ułamek wartości. Historia Nokii
 
 Miniatury: out/thumbs/NkThumbA.jpg („KRÓL UPADŁ”), NkThumbB.jpg („OD KALOSZY DO 5G”), NkThumbC.jpg („PŁONĄCA PLATFORMA”).
-Ekran końcowy: {NK_END} do końca (ok. 20 s); po lewej miejsce na film „Historia CD Projektu”, po prawej subskrypcja.
+Ekran końcowy: od 9:50 do końca (ok. 20 s); po lewej miejsce na film „Historia CD Projektu”, po prawej subskrypcja.
 
-## Film ({NK_LEN})
+## Film (10:11)
 
 W 2000 roku była najcenniejszą firmą w Europie. Trzynaście lat później sprzedała dział telefonów za ułamek tej wartości.
 
@@ -115,7 +121,15 @@ Nokia zaczynała od papierni, robiła kalosze, opony, kable i telewizory, a pote
 📡 2016: przejęcie Alcatel-Lucent za 15,6 mld euro; 2025: Nvidia inwestuje w Nokię 1 mld dolarów
 
 ⏱️ Rozdziały
-{NK_CH}
+0:00 Najcenniejsza firma w Europie
+0:33 1. Papier, guma i kable
+1:48 2. Kryzys i pierwsza rozmowa GSM
+2:59 3. Numer jeden na świecie
+4:15 4. Snake, dzwonek i marka
+5:28 5. iPhone i płonąca platforma
+6:44 6. Sprzedaż Microsoftowi
+7:56 7. Druga przemiana
+9:45 Jaki był twój pierwszy telefon?
 
 ❓ Jaki był twój pierwszy telefon? Napisz w komentarzu.
 
@@ -156,7 +170,7 @@ W 1998 roku Nokia wyprzedza Motorolę. W 2000 jest najcenniejszą firmą w Europ
 #Nokia #HistoriaFirm #Shorts
 
 ## Short 3: Snake, dzwonek i marka (out/nokia_s3_final.mp4)
-Pierwsza gra w komórce i najbardziej znany dzwonek świata.
+Dla wielu ludzi pierwsza gra w komórce i jeden z najbardziej znanych dzwonków.
 🐍 Snake: Taneli Armanto, inżynier Nokii
 🎸 dzwonek: fragment „Gran Vals” Francisca Tárregi z 1902 roku
 Źródło: https://en.wikipedia.org/wiki/Nokia_tune

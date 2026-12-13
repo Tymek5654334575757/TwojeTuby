@@ -123,7 +123,7 @@ const R3: NR = ({f, l}) => {
 					<G x={v ? 300 : 460} y={FL} s={pk(f, T(9, 'Stephen') - 6) * (v ? 0.75 : 1)}>
 						<Adult look={ELOP} talk={f >= T(10) && f < T(11)} armR={f >= T(10) ? 50 : 8} />
 					</G>
-					<FText text="Stephen Elop" x={v ? 300 : 460} y={FL + 70} size={46} fill={P.slate} />
+					{f >= T(9, 'Stephen') - 6 && <FText text="Stephen Elop" x={v ? 300 : 460} y={FL + 70} size={46} fill={P.slate} />}
 					{f >= T(9, 'Microsofcie') - 6 && (
 						<G x={v ? 760 : 1100} y={v ? 420 : 240} s={pk(f, T(9, 'Microsofcie') - 6)}>
 							<Tag text="wcześniej: Microsoft" w={420} />
