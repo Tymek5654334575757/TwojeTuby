@@ -68,3 +68,19 @@ export const NkThumbC: React.FC = () => (
 		<Big text="PLATFORMA" x={930} y={450} size={120} fill={P.bg} />
 	</Frame>
 );
+
+// D (czytelna na telefonie): duży telefon z pęknięciem, spadająca korona, dwa wielkie słowa.
+export const NkThumbD: React.FC = () => (
+	<Frame bg="#1B2636">
+		<circle cx={330} cy={380} r={300} fill={NBLUE} opacity={0.45} />
+		<G x={300} y={430} s={1.4} r={-10}>
+			<Brick w={200} shell={NBLUE} />
+			<path d="M -60 -150 L -10 -90 L -40 -40 L 20 20 L -5 70" stroke={P.white} strokeWidth={9} fill="none" strokeLinejoin="round" />
+		</G>
+		<G x={250} y={110} s={1.2} r={-28}>
+			<path d="M -80 0 L -90 -90 L -40 -40 L 0 -110 L 40 -40 L 90 -90 L 80 0 Z" fill={P.gold} stroke={P.navy} strokeWidth={7} strokeLinejoin="round" />
+		</G>
+		<Big text="KRÓL" x={900} y={300} size={200} fill={P.gold} />
+		<Big text="UPADŁ" x={880} y={520} size={200} fill={P.white} />
+	</Frame>
+);
