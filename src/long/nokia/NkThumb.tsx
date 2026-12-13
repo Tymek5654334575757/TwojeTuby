@@ -84,3 +84,20 @@ export const NkThumbD: React.FC = () => (
 		<Big text="UPADŁ" x={880} y={520} size={200} fill={P.white} />
 	</Frame>
 );
+
+// E: jak D, z podpisem „NOKIA / OD KALOSZY DO 5G”.
+export const NkThumbE: React.FC = () => (
+	<Frame bg="#1B2636">
+		<circle cx={300} cy={390} r={290} fill={NBLUE} opacity={0.45} />
+		<G x={340} y={430} s={1.35} r={-10}>
+			<Brick w={200} shell={NBLUE} />
+			<path d="M -60 -150 L -10 -90 L -40 -40 L 20 20 L -5 70" stroke={P.white} strokeWidth={9} fill="none" strokeLinejoin="round" />
+		</G>
+		<G x={120} y={690} s={1.3} r={-8}>
+			<Boot w={120} />
+		</G>
+		<Big text="NOKIA" x={880} y={330} size={210} fill={P.gold} />
+		<Big text="OD KALOSZY" x={880} y={470} size={96} fill={P.white} />
+		<Big text="DO 5G" x={880} y={580} size={96} fill={P.white} />
+	</Frame>
+);

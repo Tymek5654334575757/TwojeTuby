@@ -1,6 +1,6 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
-import {NkThumbA, NkThumbB, NkThumbC, NkThumbD} from './NkThumb';
+import {NkThumbA, NkThumbB, NkThumbC, NkThumbD, NkThumbE} from './NkThumb';
 import {CTA_FRAMES} from './nkit';
 import {Nk1, N1_FRAMES} from './Nk1';
 import {Nk2, Nk2S, N2_FRAMES, N2S_SCENE} from './Nk2';
@@ -35,5 +35,6 @@ export const NkRoot: React.FC = () => (
 		<Still id="NkThumbB" component={NkThumbB} width={1280} height={720} />
 		<Still id="NkThumbC" component={NkThumbC} width={1280} height={720} />
 		<Still id="NkThumbD" component={NkThumbD} width={1280} height={720} />
+		<Still id="NkThumbE" component={NkThumbE} width={1280} height={720} />
 	</>
 );
