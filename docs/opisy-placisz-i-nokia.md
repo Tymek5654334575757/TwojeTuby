@@ -103,7 +103,7 @@ Propozycje tytułów:
 2. Od kaloszy do 5G. Historia Nokii
 3. Najcenniejsza firma w Europie sprzedała telefony za ułamek wartości. Historia Nokii
 
-Miniatury: out/thumbs/NkThumbA.jpg („KRÓL UPADŁ”), NkThumbB.jpg („OD KALOSZY DO 5G”), NkThumbC.jpg („PŁONĄCA PLATFORMA”).
+Miniatury: **out/thumbs/NkThumbD.jpg („KRÓL UPADŁ”, wersja czytelna na telefonie, główna)**; warianty: NkThumbA.jpg, NkThumbB.jpg („OD KALOSZY DO 5G”), NkThumbC.jpg („PŁONĄCA PLATFORMA”).
 Ekran końcowy: od 9:50 do końca (ok. 20 s); po lewej miejsce na film „Historia CD Projektu”, po prawej subskrypcja.
 
 ## Film (10:11)
