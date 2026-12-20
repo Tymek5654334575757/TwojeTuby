@@ -185,7 +185,7 @@ export const LFinal: React.FC = () => (
 								</g>
 							)}
 							{f >= T8(5) - 4 && (
-								<G x={960} y={900} s={pk(f, T8(5) - 4)}>
+								<G x={1450} y={600} s={pk(f, T8(5) - 4) * 0.8}>
 									<rect x={-360} y={-60} width={720} height={110} rx={50} fill={P.white} stroke={P.navy} strokeWidth={6} />
 									<FText text="napisz w komentarzu" x={0} y={18} size={56} />
 								</G>

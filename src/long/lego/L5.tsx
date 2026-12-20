@@ -98,7 +98,7 @@ const R1: NR = ({f, l}) => {
 						{k === 1 && <Shirt w={180} />}
 						{k === 2 && <Watch r={60} />}
 						{k === 3 && (
-							<G y={110} s={0.55}>
+							<G y={110} s={0.9}>
 								<Tv w={400} />
 							</G>
 						)}
@@ -227,24 +227,24 @@ const R4: NR = ({f, l}) => {
 		<g>
 			<Room w={W} h={l.H} floor={FL} tone="#E6D6CF" />
 			<FloorDeco l={l} />
-			<G x={v ? 300 : 360} y={v ? 470 : 160} s={pk(f, T(14) - 4) * (v ? 0.8 : 1)}>
+			<G x={v ? 250 : 360} y={v ? 440 : 160} s={pk(f, T(14) - 4) * (v ? 0.7 : 1)}>
 				<YearFlip to="2003" w={200} />
 			</G>
 			<G x={v ? 150 : 300} y={v ? 980 : FL - 60}>
 				<StockChart w={v ? 780 : 1300} h={v ? 380 : 440} pts={[0.85, 0.8, 0.82, 0.55]} p={prog(f, drop - 6, 20)} color={P.red} />
 			</G>
 			{f >= T(14, 'ok') - 4 && (
-				<G x={v ? 720 : 1500} y={v ? 600 : 300} s={pk(f, T(14, 'ok') - 4) * (v ? 0.8 : 1)}>
+				<G x={v ? 700 : 1500} y={v ? 440 : 300} s={pk(f, T(14, 'ok') - 4) * (v ? 0.7 : 1)}>
 					<Tag text="sprzedaż: ok. −30%" w={420} color={P.red} />
 				</G>
 			)}
 			{f >= loss - 4 && (
-				<G x={v ? 540 : 900} y={v ? 470 : 170} s={pk(f, loss - 4) * (v ? 0.7 : 1)}>
-					<Tag text="strata: prawie 1,5 mld koron" w={560} color={P.navy} />
+				<G x={v ? 540 : 900} y={v ? 580 : 170} s={pk(f, loss - 4) * (v ? 0.7 : 1)}>
+					<Tag text="strata: prawie 1,5 mld koron" w={560} color={P.gold} />
 				</G>
 			)}
 			{f >= debt - 4 && (
-				<G x={v ? 540 : 960} y={v ? 740 : 470} s={pk(f, debt - 4) * (v ? 0.75 : 1)}>
+				<G x={v ? 540 : 960} y={v ? 720 : 470} s={pk(f, debt - 4) * (v ? 0.7 : 1)}>
 					<Tag text="długi: ok. 5 mld koron" w={480} color={P.slate} />
 				</G>
 			)}

@@ -25,7 +25,7 @@ const R0: NR = ({f, l}) => {
 			</G>
 			{f >= T(0, 'szkoły') - 6 && (
 				<G x={v ? 400 : 620} y={v ? 470 : 170} s={pk(f, T(0, 'szkoły') - 6) * (v ? 0.75 : 1)}>
-					<Tag text="przypadek dla szkół biznesu" w={560} color={P.navy} />
+					<Tag text="przypadek dla szkół biznesu" w={560} color={P.gold} />
 				</G>
 			)}
 			{f >= T(1) - 4 && <FText text="sprzedaż rośnie rok po roku" x={W / 2} y={v ? 600 : 290} size={v ? 50 : 64} fill={LGRN} opacity={prog(f, T(1) - 4, 8)} />}
@@ -90,7 +90,7 @@ const R2: NR = ({f, l}) => {
 				<FilmCam f={f} />
 			</G>
 			{f >= money - 6 && (
-				<G x={v ? 720 : 1500} y={v ? 980 : 680} s={pk(f, money - 6) * (v ? 0.75 : 1)}>
+				<G x={v ? 640 : 1380} y={v ? 980 : 680} s={pk(f, money - 6) * (v ? 0.7 : 1)}>
 					<Tag text="69 mln $ w 1. weekend (USA)" w={540} color={P.gold} />
 				</G>
 			)}

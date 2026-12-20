@@ -36,7 +36,7 @@ const R0: NR = ({f, l}) => {
 			)}
 			{f >= T(2, 'doradcą') - 4 && (
 				<G x={v ? 540 : 1360} y={v ? 470 : 200} s={pk(f, T(2, 'doradcą') - 4) * (v ? 0.75 : 1)}>
-					<Tag text="wcześniej: doradca" w={400} color={P.navy} />
+					<Tag text="wcześniej: doradca" w={400} color={P.slate} />
 				</G>
 			)}
 		</g>
@@ -57,9 +57,9 @@ const R1: NR = ({f, l}) => {
 			<G x={v ? 700 : 1280} y={v ? 980 : 720} s={pk(f, burn - 8) * (v ? 0.8 : 1)}>
 				<Rig w={420} f={f} fire={prog(f, burn - 2, 14)} />
 			</G>
-			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 470 : 150} size={v ? 48 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
+			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 400 : 150} size={v ? 48 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
 			{f >= T(4) - 4 && (
-				<G x={v ? 700 : 1280} y={v ? 560 : 260} s={pk(f, T(4) - 4) * (v ? 0.75 : 1)}>
+				<G x={v ? 700 : 900} y={v ? 500 : 300} s={pk(f, T(4) - 4) * (v ? 0.7 : 1)}>
 					<Tag text="kończą się pieniądze" w={440} color={P.red} />
 				</G>
 			)}
@@ -103,7 +103,7 @@ const R2: NR = ({f, l}) => {
 				))}
 			{f >= half - 6 && (
 				<g>
-					<FText text="liczba różnych części" x={W / 2} y={v ? 470 : 160} size={v ? 56 : 70} fill={P.navy} />
+					{f < rule - 6 && <FText text="liczba różnych części" x={W / 2} y={v ? 470 : 160} size={v ? 56 : 70} fill={P.navy} />}
 					{Array.from({length: n0}, (_, k) => (
 						<G key={k} x={(v ? 200 : 460) + (k % 6) * (v ? 135 : 200)} y={(v ? 680 : 380) + Math.floor(k / 6) * 140} s={(k < n ? 1 : 1 - prog(f, half - 4 + (k - 6) * 2, 8)) * (v ? 0.4 : 0.55)}>
 							<Brick2 w={220} studs={(k % 3) + 2} color={BRICKS[k % 4]} />
@@ -113,7 +113,7 @@ const R2: NR = ({f, l}) => {
 				</g>
 			)}
 			{f >= rule - 6 && (
-				<G x={W / 2} y={v ? 600 : 300} s={pk(f, rule - 6) * (v ? 0.75 : 1)}>
+				<G x={W / 2} y={v ? 470 : 170} s={pk(f, rule - 6) * (v ? 0.7 : 1)}>
 					<Tag text="nowy element tylko, gdy naprawdę potrzebny" w={760} color={P.green} />
 				</G>
 			)}
@@ -144,8 +144,8 @@ const R3: NR = ({f, l}) => {
 // 4: 2004 strata, 2005 zysk
 const R4: NR = ({f, l}) => {
 	const {W, FL, v} = l;
-	const base = v ? 860 : 560;
-	const hm = v ? 260 : 300;
+	const base = v ? 740 : 470;
+	const hm = v ? 220 : 240;
 	const a = prog(f, T(12, 'prawie') - 6, 16);
 	const b = prog(f, T(14) - 6, 16);
 	const xa = v ? 360 : 700;

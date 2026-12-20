@@ -62,8 +62,9 @@ export const LThumbC: React.FC = () => (
 		<G x={330} y={250} s={0.9} r={10}>
 			<Brick2 w={240} color={LYEL} />
 		</G>
-		<Big text="−1 MLN $" x={900} y={300} size={170} fill={LRED} />
-		<Big text="DZIENNIE" x={900} y={430} size={110} fill={P.white} />
-		<Big text="historia LEGO" x={900} y={560} size={80} fill={LYEL} />
+		<Big text="PRAWIE" x={900} y={190} size={80} fill={P.white} />
+		<Big text="−1 MLN $" x={900} y={340} size={160} fill={LRED} />
+		<Big text="STRATY DZIENNIE" x={900} y={460} size={84} fill={P.white} />
+		<Big text="historia LEGO" x={900} y={590} size={80} fill={LYEL} />
 	</Frame>
 );
