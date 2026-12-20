@@ -1,0 +1,17 @@
+0 0.0 1.04 *5 zdań.
+1 1.28 1.68 Bo.
+2 2.0 2.96 Ale nie musisz.
+3 3.12 4.48 Nawet grosz pomoże.
+4 4.64 6.48 *300 groszy, to okazja.
+5 6.88 8.56 I ale to nie wszystko.
+6 9.04 13.69 Każde z nich działa w tej samej chwili: zanim zdążysz pomyśleć.
+7 13.89 17.57 Dlatego przeciwko wszystkim pięciu działa jedna prosta rzecz.
+8 17.81 18.53 Pauza.
+9 18.77 21.33 Kilka sekund, zanim powiesz tak.
+10 21.57 28.1 W tym czasie zadaj sobie pytanie: czy zgodziłbym się, gdyby ktoś poprosił mnie wprost, bez tych słów?
+11 28.79 30.31 Jeśli tak, zgódź się.
+12 30.71 32.99 Jeśli nie, masz prawo odmówić.
+13 33.27 35.39 Które z tych zdań słyszysz najczęściej?
+14 36.04 37.28 Napisz w komentarzu.
+15 37.48 44.6 A jeśli chcesz wiedzieć, jak sklepy internetowe sprawiają, że płacisz więcej, obejrzyj film o pięciu sztuczkach przy kasie.
+dur 44.52

@@ -1,0 +1,85 @@
+{
+ "raw": "audio/nz2_raw.mp3",
+ "words": "audio/nz2_words.json",
+ "wav": "public/nz2_vo.wav",
+ "ts": "src/long/zdania/nz2.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   2.6,
+   0.45
+  ],
+  [
+   18.76,
+   0.45
+  ],
+  [
+   32.64,
+   0.45
+  ],
+  [
+   49.72,
+   0.45
+  ],
+  [
+   85.22,
+   0.45
+  ],
+  [
+   89.28,
+   0.45
+  ],
+  [
+   91.84,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "ponad dwadzieścia dwa tysiące osób",
+   "shown": "ponad 22 000 osób"
+  },
+  {
+   "spoken": "prawie czterdzieści osiem procent",
+   "shown": "prawie 48%"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestego pierwszego",
+   "shown": "2021"
+  },
+  {
+   "spoken": "dwa tysiące trzynastego",
+   "shown": "2013"
+  },
+  {
+   "spoken": "czterdzieści dwa badania",
+   "shown": "42 badania"
+  },
+  {
+   "spoken": "czterdzieści dwa",
+   "shown": "42%"
+  },
+  {
+   "spoken": "dziesięć procent",
+   "shown": "10%"
+  },
+  {
+   "spoken": "nicolas guéguen",
+   "shown": "Nicolas Guéguen"
+  },
+  {
+   "spoken": "dwutysięcznym",
+   "shown": "2000"
+  }
+ ],
+ "keys": [
+  "ponad 22 000 osób",
+  "prawie 48%",
+  "2021",
+  "2013",
+  "42 badania",
+  "42%",
+  "10%",
+  "2000"
+ ]
+}

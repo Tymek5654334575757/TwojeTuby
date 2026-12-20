@@ -1,0 +1,17 @@
+{
+ "raw": "audio/lg2_raw.mp3",
+ "words": "audio/lg2_words.json",
+ "wav": "public/lg2_vo.wav",
+ "ts": "src/long/lego/lg2.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset czterdziestym dziewiątym",
+   "shown": "1949"
+  }
+ ],
+ "keys": [
+  "1949"
+ ]
+}

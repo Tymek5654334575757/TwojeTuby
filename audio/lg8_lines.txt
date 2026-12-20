@@ -1,0 +1,8 @@
+0 0.0 2.2 Ta historia ma prosty morał.
+1 2.48 6.2 LEGO prawie upadło nie dlatego, że miało za mało pomysłów.
+2 6.4 8.96 Upadało, bo miało ich za dużo.
+3 9.2 16.57 Uratowało je to, od czego zaczęło: jeden mały klocek, który pasuje do każdego innego.
+4 17.01 22.49 Jak myślisz, która firma powinna dziś zrobić to samo i wrócić do jednej rzeczy?
+5 23.22 24.5 Napisz w komentarzu.
+6 24.74 31.7 A jeśli chcesz zobaczyć firmę, która miała podobny problem, ale skończyła inaczej, obejrzyj historię Nokii.
+dur 31.62

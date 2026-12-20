@@ -1,0 +1,10 @@
+{
+ "raw": "audio/lgcta_raw.mp3",
+ "words": "audio/lgcta_words.json",
+ "wav": "public/lgcta_vo.wav",
+ "ts": "src/long/lego/lgcta.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

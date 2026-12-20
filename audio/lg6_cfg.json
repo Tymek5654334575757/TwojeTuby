@@ -1,0 +1,56 @@
+{
+ "raw": "audio/lg6_raw.mp3",
+ "words": "audio/lg6_words.json",
+ "wav": "public/lg6_vo.wav",
+ "ts": "src/long/lego/lg6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   14.4,
+   0.45
+  ],
+  [
+   38.74,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "prawie dwa miliardy koron",
+   "shown": "prawie 2 mld koron"
+  },
+  {
+   "spoken": "ponad pięćset milionów koron",
+   "shown": "ponad 500 mln koron"
+  },
+  {
+   "spoken": "dwa tysiące czwartym",
+   "shown": "2004"
+  },
+  {
+   "spoken": "dwa tysiące czwarty",
+   "shown": "2004"
+  },
+  {
+   "spoken": "trzydzieści pięć lat",
+   "shown": "35 lat"
+  },
+  {
+   "spoken": "dwa tysiące piątym",
+   "shown": "2005"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "prawie 2 mld koron",
+  "ponad 500 mln koron",
+  "2004",
+  "2004",
+  "35 lat",
+  "2005",
+  "5"
+ ]
+}

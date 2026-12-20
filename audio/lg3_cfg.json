@@ -1,0 +1,22 @@
+{
+ "raw": "audio/lg3_raw.mp3",
+ "words": "audio/lg3_words.json",
+ "wav": "public/lg3_vo.wav",
+ "ts": "src/long/lego/lg3.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   11.88,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwudziestego ósmego stycznia tysiąc dziewięćset pięćdziesiątego ósmego",
+   "shown": "28.01.1958"
+  }
+ ],
+ "keys": [
+  "28.01.1958"
+ ]
+}

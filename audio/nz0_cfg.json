@@ -1,0 +1,17 @@
+{
+ "raw": "audio/nz0_raw.mp3",
+ "words": "audio/nz0_words.json",
+ "wav": "public/nz0_vo.wav",
+ "ts": "src/long/zdania/nz0.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "5"
+ ]
+}

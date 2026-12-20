@@ -1,0 +1,19 @@
+0 0.0 4.33 Piąte zdanie znasz z telezakupów: ale to nie wszystko.
+1 4.53 10.13 W *1986 roku Jerry Burger postawił na uczelni stoisko z ciastkami.
+2 10.53 12.61 Na stole leżały babeczki bez cen.
+3 13.09 20.66 Gdy ktoś pytał o cenę, w jednej wersji od razu słyszał: babeczka i dwa ciasteczka za *75 centów.
+4 20.74 25.3 W drugiej wersji słyszał, że babeczka kosztuje *75 centów.
+5 25.34 31.03 A po chwili sprzedawca dodawał: ale to nie wszystko, do tego dostaje pan dwa ciasteczka.
+6 31.59 33.59 Oferta była dokładnie taka sama.
+7 34.07 36.79 W pierwszej wersji kupiło *40% ludzi.
+8 37.11 39.67 W drugiej *73%.
+9 39.75 40.51 Dlaczego?
+10 41.24 45.8 Gdy oferta poprawia się na naszych oczach, czujemy, że sprzedawca robi nam ustępstwo.
+11 46.2 48.96 A na ustępstwo chcemy odpowiedzieć tym samym.
+12 49.24 55.49 To dlatego w reklamach tyle razy słyszysz: ale zaczekaj, dorzucamy jeszcze jeden zestaw gratis.
+13 55.77 60.37 Ta technika działa najlepiej wtedy, gdy decyzja jest szybka, a kwota niewielka.
+14 60.65 66.01 Kupujemy coś, czego przed chwilą wcale nie planowaliśmy, bo oferta zmieniła się w trakcie rozmowy.
+15 66.57 67.53 Jak to rozpoznać?
+16 68.54 72.62 Gdy oferta rośnie, zanim zdążysz odpowiedzieć, połącz wszystko w jedno.
+17 73.02 78.27 Zapytaj: czy kupiłbym ten zestaw, gdyby od początku był jedną ofertą?
+dur 78.19

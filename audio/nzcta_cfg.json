@@ -1,0 +1,10 @@
+{
+ "raw": "audio/nzcta_raw.mp3",
+ "words": "audio/nzcta_words.json",
+ "wav": "public/nzcta_vo.wav",
+ "ts": "src/long/zdania/nzcta.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

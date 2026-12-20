@@ -1,0 +1,5 @@
+// AUTO-GENERATED przez tools/voice_post.py. Nie edytować ręcznie.
+export type VoWord={w:string;s:number;e:number;key:boolean};
+export type VoLine={s:number;e:number;words:VoWord[]};
+export const VO_DURATION=6.32;
+export const LINES: VoLine[] = [{"s": 0.0, "e": 1.04, "words": [{"w": "Krótka", "s": 0.0, "e": 0.32, "key": false}, {"w": "przerwa.", "s": 0.4, "e": 1.04, "key": false}]}, {"s": 1.28, "e": 4.84, "words": [{"w": "Możesz", "s": 1.28, "e": 1.68, "key": false}, {"w": "zasubskrybować", "s": 1.76, "e": 2.56, "key": false}, {"w": "ten", "s": 2.64, "e": 2.72, "key": false}, {"w": "kanał,", "s": 2.8, "e": 3.36, "key": false}, {"w": "bo", "s": 3.44, "e": 3.52, "key": false}, {"w": "to", "s": 3.6, "e": 3.68, "key": false}, {"w": "nic", "s": 3.76, "e": 3.92, "key": false}, {"w": "nie", "s": 4.0, "e": 4.08, "key": false}, {"w": "kosztuje.", "s": 4.16, "e": 4.84, "key": false}]}, {"s": 5.04, "e": 6.4, "words": [{"w": "Ale", "s": 5.04, "e": 5.28, "key": false}, {"w": "nie", "s": 5.52, "e": 5.6, "key": false}, {"w": "musisz.", "s": 5.68, "e": 6.4, "key": false}]}];

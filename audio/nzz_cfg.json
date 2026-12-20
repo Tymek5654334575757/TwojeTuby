@@ -1,0 +1,10 @@
+{
+ "raw": "audio/nzz_raw.mp3",
+ "words": "audio/nzz_words.json",
+ "wav": "public/nzz_vo.wav",
+ "ts": "src/long/zdania/nzz.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

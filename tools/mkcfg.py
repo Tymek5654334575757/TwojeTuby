@@ -19,6 +19,24 @@ G={
  'miliard sześćset pięćdziesiąt milionów':'1,65 mld €','pięć miliardów czterysta czterdzieści milionów euro':'5,44 mld €',
  'siedmiu miliardów sześciuset milionów dolarów':'7,6 mld $','siedmiu tysięcy ośmiuset':'7800','piętnaście miliardów sześćset milionów euro':'15,6 mld €',
  'miliard dolarów':'1 mld $','trzech procent':'3%','stiwen elop':'Stephen Elop','alkatela-lusenta':'Alcatel-Lucenta','iphonea':'iPhone’a','iphoneem':'iPhone’em',
+ # 5 zdań
+ 'tysiąc dziewięćset siedemdziesiątym ósmym':'1978','sześćdziesiąt procent':'60%','dziewięćdziesiąt cztery procent':'94%','dziewięćdziesiąt trzy procent':'93%',
+ 'dwadzieścia stron':'20 stron','dwadzieścia cztery procent':'24%','dziesięć procent':'10%','prawie czterdzieści osiem procent':'prawie 48%',
+ 'czterdzieści dwa badania':'42 badania','ponad dwadzieścia dwa tysiące osób':'ponad 22 000 osób','dwa tysiące dwudziestego pierwszego':'2021',
+ 'tysiąc dziewięćset siedemdziesiątym szóstym':'1976','dwadzieścia osiem i sześć dziesiątych procent':'28,6%','pięćdziesiąt procent':'50%',
+ 'tysiąc dziewięćset dziewięćdziesiątym dziewiątym':'1999','trzy dolary':'3 $','trzysta centów':'300 centów','trzysta groszy':'300 groszy',
+ 'trzystu sześćdziesięciu pięciu złotych':'365 zł','tysiąc dziewięćset osiemdziesiątym szóstym':'1986','siedemdziesiąt pięć centów':'75 centów',
+ 'siedemdziesiąt trzy procent':'73%','ośmiu kartek':'8 kartek','ellen langer':'Ellen Langer','nicolas guéguen':'Nicolas Guéguen',
+ # LEGO
+ 'tysiąc dziewięćset trzydziesty drugi':'1932','tysiąc dziewięćset trzydziestym czwartym':'1934','tysiąc dziewięćset czterdziestym dziewiątym':'1949',
+ 'dwudziestego ósmego stycznia tysiąc dziewięćset pięćdziesiątego ósmego':'28.01.1958','tysiąc dziewięćset sześćdziesiątym czwartym':'1964',
+ 'tysiąc dziewięćset sześćdziesiątym ósmym':'1968','trzystu tysięcy':'300 000','ponad sześćset tysięcy':'ponad 600 000',
+ 'ponad osiemset milionów koron':'ponad 800 mln koron','mniej więcej trzydzieści procent':'ok. 30%','prawie półtora miliarda koron':'prawie 1,5 mld koron',
+ 'około pięciu miliardów koron':'ok. 5 mld koron','dwa tysiące czwartym':'2004','dwa tysiące czwarty':'2004','trzydzieści pięć lat':'35 lat',
+ 'prawie dwa miliardy koron':'prawie 2 mld koron','dwa tysiące piątym':'2005','ponad pięćset milionów koron':'ponad 500 mln koron',
+ 'dziesięć tysięcy głosów':'10 000 głosów','jeden procent':'1%','dwa tysiące czternastym':'2014','sześćdziesiąt dziewięć milionów dolarów':'69 mln $',
+ 'dwa tysiące dwudziestym piątym':'2025','osiemdziesiąt trzy i pół miliarda koron':'83,5 mld koron','ponad jedenaście miliardów euro':'ponad 11 mld €',
+ 'szesnaście i siedem dziesiątych miliarda koron':'16,7 mld koron','czterech synów':'4 synów','kilkunastu tysięcy':'kilkunastu tysięcy',
 }
 strip=lambda x: x.lower().strip(',.?:!„”"')
 d,gen=sys.argv[1],sys.argv[2]

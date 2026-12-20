@@ -1,0 +1,69 @@
+{
+ "raw": "audio/nz4_raw.mp3",
+ "words": "audio/nz4_words.json",
+ "wav": "public/nz4_vo.wav",
+ "ts": "src/long/zdania/nz4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   3.62,
+   0.45
+  ],
+  [
+   25.52,
+   0.45
+  ],
+  [
+   28.8,
+   0.45
+  ],
+  [
+   81.04,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym dziewiątym",
+   "shown": "1999"
+  },
+  {
+   "spoken": "trzystu sześćdziesięciu pięciu złotych",
+   "shown": "365 zł"
+  },
+  {
+   "spoken": "trzydzieści pięć procent",
+   "shown": "35%"
+  },
+  {
+   "spoken": "trzy dolary",
+   "shown": "3 $"
+  },
+  {
+   "spoken": "trzysta centów",
+   "shown": "300 centów"
+  },
+  {
+   "spoken": "trzysta groszy",
+   "shown": "300 groszy"
+  },
+  {
+   "spoken": "ośmiu kartek",
+   "shown": "8 kartek"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "1999",
+  "365 zł",
+  "35%",
+  "3 $",
+  "300 centów",
+  "300 groszy",
+  "8 kartek",
+  "5"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "raw": "audio/lg4_raw.mp3",
+ "words": "audio/lg4_words.json",
+ "wav": "public/lg4_vo.wav",
+ "ts": "src/long/lego/lg4.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   5.94,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset sześćdziesiątym czwartym",
+   "shown": "1964"
+  },
+  {
+   "spoken": "tysiąc dziewięćset sześćdziesiątym ósmym",
+   "shown": "1968"
+  },
+  {
+   "spoken": "ponad sześćset tysięcy",
+   "shown": "ponad 600 000"
+  },
+  {
+   "spoken": "trzystu tysięcy",
+   "shown": "300 000"
+  }
+ ],
+ "keys": [
+  "1964",
+  "1968",
+  "ponad 600 000",
+  "300 000"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "raw": "audio/lg1_raw.mp3",
+ "words": "audio/lg1_words.json",
+ "wav": "public/lg1_vo.wav",
+ "ts": "src/long/lego/lg1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   25.64,
+   0.45
+  ],
+  [
+   39.8,
+   0.45
+  ],
+  [
+   73.44,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset trzydziesty drugi",
+   "shown": "1932"
+  },
+  {
+   "spoken": "tysiąc dziewięćset trzydziestym czwartym",
+   "shown": "1934"
+  },
+  {
+   "spoken": "czterech synów",
+   "shown": "4 synów"
+  }
+ ],
+ "keys": [
+  "1932",
+  "1934",
+  "4 synów"
+ ]
+}

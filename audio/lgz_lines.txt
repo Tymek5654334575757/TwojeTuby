@@ -1,0 +1,4 @@
+0 0.0 1.44 Zanim pójdziemy dalej.
+1 1.68 5.0 Jeśli lubisz historie firm, zasubskrybuj kanał.
+2 5.2 7.28 Co tydzień nowa historia.
+dur 7.2

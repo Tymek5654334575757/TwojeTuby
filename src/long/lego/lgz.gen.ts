@@ -1,0 +1,5 @@
+// AUTO-GENERATED przez tools/voice_post.py. Nie edytować ręcznie.
+export type VoWord={w:string;s:number;e:number;key:boolean};
+export type VoLine={s:number;e:number;words:VoWord[]};
+export const VO_DURATION=7.20;
+export const LINES: VoLine[] = [{"s": 0.0, "e": 1.44, "words": [{"w": "Zanim", "s": 0.0, "e": 0.32, "key": false}, {"w": "pójdziemy", "s": 0.4, "e": 0.72, "key": false}, {"w": "dalej.", "s": 0.8, "e": 1.44, "key": false}]}, {"s": 1.68, "e": 5.0, "words": [{"w": "Jeśli", "s": 1.68, "e": 2.0, "key": false}, {"w": "lubisz", "s": 2.08, "e": 2.4, "key": false}, {"w": "historie", "s": 2.6, "e": 2.88, "key": false}, {"w": "firm,", "s": 3.04, "e": 3.6, "key": false}, {"w": "zasubskrybuj", "s": 3.72, "e": 4.32, "key": false}, {"w": "kanał.", "s": 4.4, "e": 5.0, "key": false}]}, {"s": 5.2, "e": 7.28, "words": [{"w": "Co", "s": 5.2, "e": 5.36, "key": false}, {"w": "tydzień", "s": 5.44, "e": 6.0, "key": false}, {"w": "nowa", "s": 6.08, "e": 6.32, "key": false}, {"w": "historia.", "s": 6.4, "e": 7.28, "key": false}]}];

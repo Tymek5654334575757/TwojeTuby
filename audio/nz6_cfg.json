@@ -1,0 +1,39 @@
+{
+ "raw": "audio/nz6_raw.mp3",
+ "words": "audio/nz6_words.json",
+ "wav": "public/nz6_vo.wav",
+ "ts": "src/long/zdania/nz6.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   11.56,
+   0.45
+  ],
+  [
+   23.0,
+   0.45
+  ],
+  [
+   27.32,
+   0.45
+  ],
+  [
+   34.14,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "trzysta groszy",
+   "shown": "300 groszy"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "300 groszy",
+  "5"
+ ]
+}

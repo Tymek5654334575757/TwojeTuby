@@ -1,0 +1,68 @@
+{
+ "raw": "audio/nz1_raw.mp3",
+ "words": "audio/nz1_words.json",
+ "wav": "public/nz1_vo.wav",
+ "ts": "src/long/zdania/nz1.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   2.26,
+   0.45
+  ],
+  [
+   32.12,
+   0.45
+  ],
+  [
+   35.32,
+   0.45
+  ],
+  [
+   88.36,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset siedemdziesiątym ósmym",
+   "shown": "1978"
+  },
+  {
+   "spoken": "dziewięćdziesiąt cztery procent",
+   "shown": "94%"
+  },
+  {
+   "spoken": "dziewięćdziesiąt trzy procent",
+   "shown": "93%"
+  },
+  {
+   "spoken": "dwadzieścia cztery procent",
+   "shown": "24%"
+  },
+  {
+   "spoken": "cztery procent",
+   "shown": "4%"
+  },
+  {
+   "spoken": "sześćdziesiąt procent",
+   "shown": "60%"
+  },
+  {
+   "spoken": "dwadzieścia stron",
+   "shown": "20 stron"
+  },
+  {
+   "spoken": "ellen langer",
+   "shown": "Ellen Langer"
+  }
+ ],
+ "keys": [
+  "1978",
+  "94%",
+  "93%",
+  "24%",
+  "4%",
+  "60%",
+  "20 stron"
+ ]
+}

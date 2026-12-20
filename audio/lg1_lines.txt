@@ -1,0 +1,18 @@
+0 0.0 4.56 Billund, Dania, *1932 rok.
+1 4.64 7.56 Ole Kirk Christiansen jest stolarzem.
+2 7.76 10.8 Robi drabiny, deski do prasowania i meble.
+3 11.04 16.16 Ale trwa wielki kryzys i rolnicy z okolicy nie mają pieniędzy na nowe meble.
+4 16.64 20.88 Stolarz ma *4 synów, a w tym samym roku umiera jego żona.
+5 21.36 28.73 Wtedy wpada na pomysł, który wydaje się dziwny w czasach biedy: zaczyna robić drewniane zabawki.
+6 28.93 31.81 Kaczki na kółkach, jo-jo, samochodziki.
+7 32.21 36.05 Klienci często nie mają gotówki, więc czasem płacą jedzeniem.
+8 36.45 43.94 Christiansen ma jedną zasadę i powtarza ją synom: tylko najlepsze jest wystarczająco dobre.
+9 44.26 46.42 Firma opowiada o tym historię.
+10 46.66 54.82 Pewnego dnia syn Godtfred chwali się, że zaoszczędził, bo kaczki pomalował tylko dwiema warstwami lakieru zamiast trzech.
+11 55.22 62.1 Ojciec każe mu wrócić na stację kolejową, odebrać paczkę i polakierować wszystkie kaczki jeszcze raz.
+12 62.26 62.98 Tej nocy.
+13 63.46 66.3 Godtfred zapamiętał to na całe życie.
+14 66.58 70.7 W *1934 roku firma dostaje nazwę.
+15 70.9 77.75 Christiansen składa ją z dwóch duńskich słów: leg godt, czyli baw się dobrze.
+16 77.99 80.07 Tak powstaje LEGO.
+dur 79.99

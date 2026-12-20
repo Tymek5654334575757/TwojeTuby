@@ -1,0 +1,61 @@
+{
+ "raw": "audio/lg5_raw.mp3",
+ "words": "audio/lg5_words.json",
+ "wav": "public/lg5_vo.wav",
+ "ts": "src/long/lego/lg5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym ósmym",
+   "shown": "1998"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym dziewiątym",
+   "shown": "1999"
+  },
+  {
+   "spoken": "ponad osiemset milionów koron",
+   "shown": "ponad 800 mln koron"
+  },
+  {
+   "spoken": "mniej więcej trzydzieści procent",
+   "shown": "ok. 30%"
+  },
+  {
+   "spoken": "prawie półtora miliarda koron",
+   "shown": "prawie 1,5 mld koron"
+  },
+  {
+   "spoken": "około pięciu miliardów koron",
+   "shown": "ok. 5 mld koron"
+  },
+  {
+   "spoken": "dwa tysiące trzecim",
+   "shown": "2003"
+  },
+  {
+   "spoken": "półtora miliarda",
+   "shown": "1,5 mld"
+  },
+  {
+   "spoken": "kilkunastu tysięcy",
+   "shown": "kilkunastu tysięcy"
+  },
+  {
+   "spoken": "dwutysięcznym",
+   "shown": "2000"
+  }
+ ],
+ "keys": [
+  "1998",
+  "1999",
+  "ponad 800 mln koron",
+  "ok. 30%",
+  "prawie 1,5 mld koron",
+  "ok. 5 mld koron",
+  "2003",
+  "1,5 mld",
+  "2000"
+ ]
+}

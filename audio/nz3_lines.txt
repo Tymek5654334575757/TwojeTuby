@@ -1,0 +1,22 @@
+0 0.0 6.45 Trzecie zdanie zmienia małą kwotę w coś, czego trudno odmówić: nawet grosz pomoże.
+1 6.77 16.81 W *1976 roku Robert Cialdini i David Schroeder chodzili od drzwi do drzwi i zbierali pieniądze na Amerykańskie Towarzystwo do Walki z Rakiem.
+2 17.09 19.73 Połowa domów słyszała zwykłą prośbę o datek.
+3 20.13 25.18 Druga połowa słyszała jedno zdanie więcej: nawet grosz pomoże.
+4 25.46 30.42 Przy zwykłej prośbie datek dało *28,6% osób.
+5 30.66 33.3 Ze zdaniem o groszu *50%.
+6 33.34 34.74 Prawie dwa razy więcej.
+7 35.22 37.74 A najciekawsze jest to, ile dawali.
+8 38.02 39.3 Nikt nie dawał grosza.
+9 39.7 42.66 Średni datek był prawie taki sam w obu grupach.
+10 42.9 46.1 Zdanie nie obniżyło kwoty, zabrało tylko wymówkę.
+11 46.58 50.1 Trudno powiedzieć, że nie mam pieniędzy, gdy ktoś prosi o grosz.
+12 50.26 54.06 A gdy już zdecydujemy się dać, wstyd nam dać tylko grosz.
+13 54.34 57.94 Badacze opisali to jako uprawomocnienie małych datków.
+14 58.18 63.06 Gdy mały datek staje się czymś normalnym, odmowa przestaje wyglądać rozsądnie.
+15 63.3 70.51 Podobny efekt sprawdzano później w innych zbiórkach i z podobnym wynikiem: więcej ludzi decyduje się pomóc.
+16 70.79 75.24 W internecie wygląda to tak: wesprzyj nas choćby złotówką.
+17 75.4 78.01 Albo: wystarczy *5 minut.
+18 78.65 79.89 Jak to rozpoznać?
+19 80.62 85.42 Gdy ktoś prosi o bardzo mało, zapytaj, czy dałbyś coś, gdyby poprosił normalnie.
+20 85.9 89.82 Jeśli nie, to nie kwota cię przekonuje, tylko brak wymówki.
+dur 89.74

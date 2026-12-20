@@ -1,0 +1,9 @@
+0 0.0 2.28 Jedno krótkie słowo przed prośbą.
+1 2.48 4.16 Jedno zdanie po prośbie.
+2 4.4 6.12 Jedna dziwna cena.
+3 6.4 11.84 Badacze sprawdzili, że takie drobiazgi potrafią podwoić liczbę ludzi, którzy mówią tak.
+4 12.16 15.0 Dziś *5 zdań, po których trudno odmówić.
+5 15.2 21.88 Każde zostało sprawdzone w eksperymencie na prawdziwych ludziach, na ulicy, w bibliotece i pod drzwiami domów.
+6 22.08 24.36 Przy każdym powiem, jak je rozpoznać.
+7 24.56 28.72 A na końcu jedna rzecz, która działa przeciwko wszystkim pięciu.
+dur 28.64

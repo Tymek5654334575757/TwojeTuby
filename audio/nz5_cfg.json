@@ -1,0 +1,66 @@
+{
+ "raw": "audio/nz5_raw.mp3",
+ "words": "audio/nz5_words.json",
+ "wav": "public/nz5_vo.wav",
+ "ts": "src/long/zdania/nz5.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   2.52,
+   0.45
+  ],
+  [
+   16.04,
+   0.45
+  ],
+  [
+   26.24,
+   0.45
+  ],
+  [
+   39.3,
+   0.45
+  ],
+  [
+   49.68,
+   0.45
+  ],
+  [
+   65.56,
+   0.45
+  ],
+  [
+   71.22,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "tysiąc dziewięćset osiemdziesiątym szóstym",
+   "shown": "1986"
+  },
+  {
+   "spoken": "siedemdziesiąt pięć centów",
+   "shown": "75 centów"
+  },
+  {
+   "spoken": "siedemdziesiąt trzy procent",
+   "shown": "73%"
+  },
+  {
+   "spoken": "czterdzieści procent",
+   "shown": "40%"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "1986",
+  "75 centów",
+  "73%",
+  "40%",
+  "5"
+ ]
+}

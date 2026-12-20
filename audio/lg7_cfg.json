@@ -1,0 +1,57 @@
+{
+ "raw": "audio/lg7_raw.mp3",
+ "words": "audio/lg7_words.json",
+ "wav": "public/lg7_vo.wav",
+ "ts": "src/long/lego/lg7.gen.ts",
+ "tempo": 1.0,
+ "cuts": [
+  [
+   52.96,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "osiemdziesiąt trzy i pół miliarda koron",
+   "shown": "83,5 mld koron"
+  },
+  {
+   "spoken": "szesnaście i siedem dziesiątych miliarda koron",
+   "shown": "16,7 mld koron"
+  },
+  {
+   "spoken": "sześćdziesiąt dziewięć milionów dolarów",
+   "shown": "69 mln $"
+  },
+  {
+   "spoken": "dwa tysiące dwudziestym piątym",
+   "shown": "2025"
+  },
+  {
+   "spoken": "ponad jedenaście miliardów euro",
+   "shown": "ponad 11 mld €"
+  },
+  {
+   "spoken": "dziesięć tysięcy głosów",
+   "shown": "10 000 głosów"
+  },
+  {
+   "spoken": "dwa tysiące czternastym",
+   "shown": "2014"
+  },
+  {
+   "spoken": "jeden procent",
+   "shown": "1%"
+  }
+ ],
+ "keys": [
+  "83,5 mld koron",
+  "16,7 mld koron",
+  "69 mln $",
+  "2025",
+  "ponad 11 mld €",
+  "10 000 głosów",
+  "2014",
+  "1%"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "raw": "audio/lgz_raw.mp3",
+ "words": "audio/lgz_words.json",
+ "wav": "public/lgz_vo.wav",
+ "ts": "src/long/lego/lgz.gen.ts",
+ "tempo": 1.0,
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}
