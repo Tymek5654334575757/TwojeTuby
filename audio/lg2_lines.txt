@@ -1,11 +1,11 @@
-0 0.0 3.24 Po wojnie Christiansen robi coś odważnego.
-1 3.52 6.32 Kupuje maszynę do wtryskiwania plastiku.
-2 6.56 10.4 Kosztuje ogromne pieniądze, jak na małą firmę z wioski.
-3 10.44 16.4 W *1949 roku z tej maszyny wychodzą pierwsze plastikowe klocki.
-4 16.64 22.08 Nazywają się Automatic Binding Bricks, czyli samozatrzaskujące się klocki.
-5 22.56 26.2 Wzorowano je na klockach brytyjskiej firmy Kiddicraft.
-6 26.56 28.24 I sprzedają się słabo.
-7 28.72 34.72 Sklepy oddają je z powrotem, a handlowcy mówią, że plastik nigdy nie zastąpi drewna.
-8 35.04 37.04 Klocki mają też poważną wadę.
-9 37.44 41.68 Trzymają się słabo i budowla rozpada się, gdy się ją podniesie.
-dur 41.6
+0 0.0 3.06 Po wojnie Christiansen robi coś odważnego.
+1 3.26 5.91 Kupuje maszynę do wtryskiwania plastiku.
+2 6.13 9.76 Kosztuje ogromne pieniądze, jak na małą firmę z wioski.
+3 9.79 15.41 W *1949 roku z tej maszyny wychodzą pierwsze plastikowe klocki.
+4 15.62 20.74 Nazywają się Automatic Binding Bricks, czyli samozatrzaskujące się klocki.
+5 20.94 24.38 Wzorowano je na klockach brytyjskiej firmy Kiddicraft.
+6 24.59 26.17 I sprzedają się słabo.
+7 26.38 32.04 Sklepy oddają je z powrotem, a handlowcy mówią, że plastik nigdy nie zastąpi drewna.
+8 32.24 34.13 Klocki mają też poważną wadę.
+9 34.34 38.32 Trzymają się słabo i budowla rozpada się, gdy się ją podniesie.
+dur 38.246417

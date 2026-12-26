@@ -208,3 +208,16 @@ export const ShortWithCta: React.FC<{sceneFrames: number; i: number; children: R
 		</Sequence>
 	</AbsoluteFill>
 );
+
+// 27.12: krótsza plansza zdania (1 s zamiast 1,6 s) dla lepszego tempa.
+export const CARD = 30;
+export const WithCard: React.FC<{card: React.ReactNode; children: React.ReactNode}> = ({card, children}) => (
+	<AbsoluteFill>
+		<Sequence durationInFrames={CARD} layout="none">
+			{card}
+		</Sequence>
+		<Sequence from={CARD} layout="none">
+			{children}
+		</Sequence>
+	</AbsoluteFill>
+);

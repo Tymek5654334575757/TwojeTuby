@@ -3,11 +3,11 @@
  "words": "audio/lg3_words.json",
  "wav": "public/lg3_vo.wav",
  "ts": "src/long/lego/lg3.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [
   [
    11.88,
-   0.45
+   0.3
   ]
  ],
  "groups": [
@@ -18,5 +18,6 @@
  ],
  "keys": [
   "28.01.1958"
- ]
+ ],
+ "gap": 0.22
 }

@@ -3,7 +3,7 @@
  "words": "audio/lg2_words.json",
  "wav": "public/lg2_vo.wav",
  "ts": "src/long/lego/lg2.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [],
  "groups": [
   {
@@ -13,5 +13,6 @@
  ],
  "keys": [
   "1949"
- ]
+ ],
+ "gap": 0.22
 }

@@ -2,11 +2,23 @@
 import json,subprocess,sys,re
 cfg=json.load(open(sys.argv[1]))
 T=cfg['tempo']; cuts=cfg['cuts']; src=cfg['raw']
+# 27.12 (dynamika): 'gap' = najdłuższa dozwolona przerwa między słowami (s); dłuższe przerwy są skracane.
+GAP=cfg.get('gap'); dels=[]
+if GAP:
+    _W=json.load(open(cfg['words']))
+    for k in range(len(_W)-1):
+        b0,a1=_W[k][2],_W[k+1][1]
+        if a1-b0>GAP+0.02:
+            mid=(b0+a1)/2; half=(a1-b0-GAP)/2
+            if not any(abs(c-mid)<0.05 for c,_ in cuts): dels.append([round(mid-half,3),round(mid+half,3)])
+ev=sorted([(c,'i',s) for c,s in cuts]+[(s,'d',e) for s,e in dels])
 fc=[];parts=[];prev=0;i=0
-for c,sil in cuts:
-    fc.append(f"[0:a]atrim={prev}:{c},asetpts=PTS-STARTPTS[a{i}]"); parts.append(f"[a{i}]")
-    fc.append(f"anullsrc=r=44100:cl=mono,atrim=0:{sil}[s{i}]"); parts.append(f"[s{i}]")
-    prev=c;i+=1
+for pos,kind,val in ev:
+    fc.append(f"[0:a]atrim={prev}:{pos},asetpts=PTS-STARTPTS[a{i}]"); parts.append(f"[a{i}]")
+    if kind=='i':
+        fc.append(f"anullsrc=r=44100:cl=mono,atrim=0:{val}[s{i}]"); parts.append(f"[s{i}]"); prev=pos
+    else: prev=val
+    i+=1
 fc.append(f"[0:a]atrim={prev},asetpts=PTS-STARTPTS[a{i}]"); parts.append(f"[a{i}]")
 # 21.11: stara obróbka (de-esser, -3 dB przy 6,5 kHz, dynamiczny loudnorm) dawała głuchy, dudniący i ściśnięty głos.
 # Teraz: cięcia i ewentualne tempo tutaj, cała barwa i głośność w tools/voice_chain.py.
@@ -19,7 +31,7 @@ subprocess.run(['ffmpeg','-y','-loglevel','error','-i',src,'-filter_complex',';'
 process(tmp, cfg['wav'], lufs=cfg.get('lufs', -16.0))
 os.remove(tmp)
 W=json.load(open(cfg['words']))
-m=lambda t: round((t+sum(s for c,s in cuts if t>=c))/T,3)
+m=lambda t: round((t+sum(s for c,s in cuts if t>=c)-sum(min(e,max(t,s))-s for s,e in dels))/T,3)
 W=[[w,m(a),m(b)] for w,a,b in W]
 groups=[(g['spoken'].split(),g['shown']) for g in cfg['groups']]
 Q='„”"'

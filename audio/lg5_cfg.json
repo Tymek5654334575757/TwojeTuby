@@ -3,7 +3,7 @@
  "words": "audio/lg5_words.json",
  "wav": "public/lg5_vo.wav",
  "ts": "src/long/lego/lg5.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [],
  "groups": [
   {
@@ -57,5 +57,6 @@
   "2003",
   "1,5 mld",
   "2000"
- ]
+ ],
+ "gap": 0.22
 }

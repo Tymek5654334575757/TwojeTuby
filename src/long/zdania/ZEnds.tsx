@@ -101,7 +101,7 @@ const HAK_SHOTS: Shot[] = [
 	[T0(7) + 6, 1, [0, 40, 1.04], [0, 0, 1], 18],
 ];
 export const ZHak: React.FC = () => (
-	<Stage lines={L0} vo="nz0_vo.wav" keys={shots(false, HAK_SHOTS)} hits={hitsAt([[T0(0, 'słowo'), 0.6], [T0(3, 'podwoić'), 0.7], [T0(4, '5'), 0.6]])}>
+	<Stage beat lines={L0} vo="nz0_vo.wav" keys={shots(false, HAK_SHOTS)} hits={hitsAt([[T0(0, 'słowo'), 0.6], [T0(3, 'podwoić'), 0.7], [T0(4, '5'), 0.6]])}>
 		{(f) => (
 			<g>
 				{on(f, 0, T0(4)) && <Hak0 f={f} />}
@@ -271,7 +271,7 @@ const FIN_SHOTS: Shot[] = [
 	[T6(15) + 6, 3, [0, 0, 1.0], [0, 0, 1], 16],
 ];
 export const ZFinal: React.FC = () => (
-	<Stage lines={L6} vo="nz6_vo.wav" keys={shots(false, FIN_SHOTS)} hits={hitsAt([[T6(8), 0.7], [T6(12, 'odmówić'), 0.5]])}>
+	<Stage beat lines={L6} vo="nz6_vo.wav" keys={shots(false, FIN_SHOTS)} hits={hitsAt([[T6(8), 0.7], [T6(12, 'odmówić'), 0.5]])}>
 		{(f) => (
 			<g>
 				{on(f, 0, T6(8)) && <Fin0 f={f} />}

@@ -18,6 +18,7 @@ export const LHak: React.FC = () => {
 	const hits: Hit[] = [T0(0, 'milion'), T0(2, 'największym'), T0(4, 'LEGO')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.6}));
 	return (
 		<Stage
+			beat
 			lines={L0}
 			vo="lg0_vo.wav"
 			keys={[
@@ -136,7 +137,7 @@ const T8 = makeT(L8);
 export const FINAL_FRAMES = Math.max(endOf(L8) + 30, T8(6) + 640);
 const Shirt: React.FC = () => <path d="M -40 -70 L -80 -50 L -70 -10 L -50 -20 L -50 60 L 50 60 L 50 -20 L 70 -10 L 80 -50 L 40 -70 Q 0 -40 -40 -70 Z" fill="#2F5D9A" stroke={P.navy} strokeWidth={6} strokeLinejoin="round" />;
 export const LFinal: React.FC = () => (
-	<Stage lines={L8} vo="lg8_vo.wav" keys={[{f: 0, x: 960, y: 470, z: 1.04}, {f: T8(6) + 10, x: 960, y: 470, z: 1}, {f: FINAL_FRAMES, x: 960, y: 470, z: 1}]}>
+	<Stage beat lines={L8} vo="lg8_vo.wav" keys={[{f: 0, x: 960, y: 470, z: 1.04}, {f: T8(6) + 10, x: 960, y: 470, z: 1}, {f: FINAL_FRAMES, x: 960, y: 470, z: 1}]}>
 		{(f) => {
 			const end = prog(f, T8(6) + 10, 16);
 			const many = live(f, T8(1) - 4, T8(3) + 10, 8);

@@ -3,23 +3,23 @@
  "words": "audio/nz6_words.json",
  "wav": "public/nz6_vo.wav",
  "ts": "src/long/zdania/nz6.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [
   [
    11.56,
-   0.45
+   0.3
   ],
   [
    23.0,
-   0.45
+   0.3
   ],
   [
    27.32,
-   0.45
+   0.3
   ],
   [
    34.14,
-   0.45
+   0.3
   ]
  ],
  "groups": [
@@ -35,5 +35,6 @@
  "keys": [
   "300 groszy",
   "5"
- ]
+ ],
+ "gap": 0.22
 }

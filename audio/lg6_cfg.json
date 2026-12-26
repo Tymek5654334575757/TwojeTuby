@@ -3,15 +3,15 @@
  "words": "audio/lg6_words.json",
  "wav": "public/lg6_vo.wav",
  "ts": "src/long/lego/lg6.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [
   [
    14.4,
-   0.45
+   0.3
   ],
   [
    38.74,
-   0.45
+   0.3
   ]
  ],
  "groups": [
@@ -52,5 +52,6 @@
   "35 lat",
   "2005",
   "5"
- ]
+ ],
+ "gap": 0.22
 }

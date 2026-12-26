@@ -264,7 +264,7 @@ const ROOMS: [number, number, React.FC<{f: number; v: boolean}>][] = [
 const HITS = [T(0, 'ale'), T(4, 'ale'), T(6, 'prawie'), T(7, 'dwa'), T(10, 'wolni'), T(13, 'podwaja'), T(23, 'rozpoznać')].map((t) => [t, 0.75] as [number, number]);
 
 const Scene: React.FC<{v?: boolean}> = ({v = false}) => (
-	<Stage v={v} lines={LINES} vo="nz2_vo.wav" keys={shots(v, SHOTS(v))} hits={hitsAt(HITS)} head={<VHead i={1} />}>
+	<Stage beat v={v} lines={LINES} vo="nz2_vo.wav" keys={shots(v, SHOTS(v))} hits={hitsAt(HITS)} head={<VHead i={1} />}>
 		{(f) => (
 			<g>
 				{ROOMS.map(([a, b, R], i) =>

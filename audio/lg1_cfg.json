@@ -3,19 +3,19 @@
  "words": "audio/lg1_words.json",
  "wav": "public/lg1_vo.wav",
  "ts": "src/long/lego/lg1.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [
   [
    25.64,
-   0.45
+   0.3
   ],
   [
    39.8,
-   0.45
+   0.3
   ],
   [
    73.44,
-   0.45
+   0.3
   ]
  ],
  "groups": [
@@ -36,5 +36,6 @@
   "1932",
   "1934",
   "4 synów"
- ]
+ ],
+ "gap": 0.22
 }

@@ -26,16 +26,16 @@ CFG = {
         shorts=[(1, 'nk2', 's1', []), (2, 'nk3', 's2', [5, 6]), (3, 'nk3b', 's3', []), (4, 'nk4', 's4', [2, 3]), (5, 'nk5', 's5', [])],
     ),
     'zdania': dict(
-        src='src/long/zdania', out='out/zdania', card=48, final='out/zdania_film.mp4', shorts_out='out/zdania_s{n}_final.mp4',
-        bed=dict(bed='media/music/bed-psy-curious.wav', outro='media/music/bed-psy-outro.wav'), bed_db=-19, psy=True,
+        src='src/long/zdania', out='out/zdania', card=30, final='out/zdania_film.mp4', shorts_out='out/zdania_s{n}_final.mp4', sfx_db=-6, target=-18.0,
+        bed=dict(bed='media/music/bed-psy-curious.wav', outro='media/music/bed-psy-outro.wav'), bed_db=-23, psy=True,
         parts=[('hak', 'nz0', False, [4]), ('c1', 'nz1', True, [1, 3, 12, 17, 22]), ('c2', 'nz2', True, [1, 5, 8, 11, 16, 23]), ('z', 'nzz', False, []),
                ('c3', 'nz3', True, [1, 4, 7, 13, 16, 18]), ('c4', 'nz4', True, [1, 3, 7, 11, 15, 19]), ('c5', 'nz5', True, [1, 3, 7, 9, 12, 15]), ('fin', 'nz6', False, [8, 13, 15])],
         end_line=('nz6', 15),
         shorts=[(1, 'nz1', 's1', [1] + list(range(12, 22))), (2, 'nz2', 's2', list(range(11, 23))), (3, 'nz3', 's3', [13, 14, 15, 16, 17]), (4, 'nz4', 's4', [15, 16, 17, 18]), (5, 'nz5', 's5', [12, 13, 14])],
     ),
     'lego': dict(
-        src='src/long/lego', out='out/lego', card=54, final='out/lego_film.mp4', shorts_out='out/lego_s{n}_final.mp4',
-        bed=dict(bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav'), bed_db=-17, psy=False,
+        src='src/long/lego', out='out/lego', card=36, final='out/lego_film.mp4', shorts_out='out/lego_s{n}_final.mp4', sfx_db=-6, target=-18.0,
+        bed=dict(bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav'), bed_db=-21, psy=False,
         parts=[('hak', 'lg0', False, []), ('c1', 'lg1', True, [4, 8, 14]), ('c2', 'lg2', True, [3, 6]), ('c3', 'lg3', True, [2, 5, 9]),
                ('c4', 'lg4', True, [3, 4, 7]), ('z', 'lgz', False, []), ('c5', 'lg5', True, [3, 6, 9, 14]), ('c6', 'lg6', True, [3, 5, 11, 12]),
                ('c7', 'lg7', True, [2, 7, 9, 12]), ('fin', 'lg8', False, [])],
@@ -113,6 +113,8 @@ def film(c, tag):
     parts = []
     for n, gen, card, rooms in c['parts']:
         parts.append(build(c, gen, f"{c['out']}/{n}.mp4", card, rooms))
+    for p in parts:
+        p.ev = [(s, tt, g + c.get('sfx_db', 0)) for s, tt, g in p.ev]
     wavs = [render_part(p, f'{tag}_{k}') for k, p in enumerate(parts)]
     lst = f'{TMP}/{tag}_concat.txt'
     open(lst, 'w').write(''.join(f"file '{os.path.abspath(p.video)}'\n" for p in parts))
@@ -124,7 +126,7 @@ def film(c, tag):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', alst, '-c', 'pcm_s16le', mix], check=True)
     eg, el = c['end_line']
     end_from = sum(dur(p.video) for p in parts[:-1]) + lines(c['src'], eg)[el]['s']
-    bed_and_master(mix, vid, c['final'], dur(vid), outro_at=end_from, bed_db=c['bed_db'], **c['bed'])
+    bed_and_master(mix, vid, c['final'], dur(vid), outro_at=end_from, bed_db=c['bed_db'], target=c.get('target', -15.0), **c['bed'])
     return [p.video for p in parts]
 
 
@@ -139,8 +141,9 @@ def shorts(c, tag):
         p.ev.append(('whoosh-soft', max(0, cta - 0.1), -11))
         for k in range(5):
             p.ev.append(('pop-soft', cta + (4 + k * 3) / FPS, -15))
+        p.ev = [(s, tt, g + c.get('sfx_db', 0)) for s, tt, g in p.ev]
         w = render_part(p, f'{tag}_s{n}v')
-        bed_and_master(w, p.video, c['shorts_out'].format(n=n), dur(p.video), bed_db=c['bed_db'], **c['bed'])
+        bed_and_master(w, p.video, c['shorts_out'].format(n=n), dur(p.video), bed_db=c['bed_db'], target=c.get('target', -15.0), **c['bed'])
 
 
 if __name__ == '__main__':

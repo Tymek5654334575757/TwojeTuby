@@ -1,26 +1,26 @@
-0 0.0 3.49 Pierwsze słowo brzmi niewinnie: bo.
-1 3.81 12.57 W *1978 roku psycholożka Ellen Langer z zespołem zrobiła eksperyment przy kserokopiarce w bibliotece w Nowym Jorku.
-2 12.85 18.33 Ktoś podchodził do osoby, która właśnie miała kopiować, i prosił, żeby puściła go pierwszego.
-3 18.61 22.85 Gdy pytał bez żadnego powodu, zgodziło się *60% ludzi.
-4 23.33 29.05 Gdy dodał prawdziwy powód, że bardzo się spieszy, zgodziło się *94%.
-5 29.33 30.69 A teraz najciekawsze.
-6 30.93 36.1 Trzecia wersja brzmiała: czy mogę skorzystać z ksero, bo muszę zrobić kopie?
-7 36.79 38.23 To przecież żaden powód.
-8 38.39 40.91 Każdy przy kserokopiarce musi zrobić kopie.
-9 41.19 44.39 A mimo to zgodziło się *93%.
-10 44.71 47.47 Prawie tyle samo, co przy prawdziwym powodzie.
-11 47.75 50.39 Słowo bo zadziałało samo.
-12 50.71 53.63 Ale jest drugi wynik, o którym mówi się rzadziej.
-13 53.91 60.07 Gdy prośba była duża, czyli ktoś chciał skopiować *20 stron, pusty powód przestał działać.
-14 60.31 65.27 Zgodziło się tylko *24%, dokładnie tyle samo, co bez powodu.
-15 65.83 68.63 Przy drobnych sprawach nie słuchamy, co ktoś mówi.
-16 68.79 71.51 Słyszymy tylko, że jakiś powód jest.
-17 71.83 73.71 Na co dzień słyszymy to wszędzie.
-18 73.99 76.71 Proszę podpisać tutaj, bo taka jest procedura.
-19 77.19 79.91 Musimy to załatwić dzisiaj, bo tak będzie lepiej.
-20 80.55 83.55 Często pod tym słowem kryje się prawdziwy powód.
-21 83.75 87.83 Ale czasem jest tam tylko dźwięk, który brzmi jak uzasadnienie.
-22 88.47 89.43 Jak to rozpoznać?
-23 90.44 94.76 Gdy ktoś mówi bo, zatrzymaj się na tym, co jest po tym słowie.
-24 95.24 98.28 Czy to naprawdę powód, czy tylko jego dźwięk?
-dur 98.2
+0 0.0 3.15 Pierwsze słowo brzmi niewinnie: bo.
+1 3.36 11.6 W *1978 roku psycholożka Ellen Langer z zespołem zrobiła eksperyment przy kserokopiarce w bibliotece w Nowym Jorku.
+2 11.81 16.98 Ktoś podchodził do osoby, która właśnie miała kopiować, i prosił, żeby puściła go pierwszego.
+3 17.19 21.17 Gdy pytał bez żadnego powodu, zgodziło się *60% ludzi.
+4 21.38 26.77 Gdy dodał prawdziwy powód, że bardzo się spieszy, zgodziło się *94%.
+5 26.98 28.26 A teraz najciekawsze.
+6 28.47 33.21 Trzecia wersja brzmiała: czy mogę skorzystać z ksero, bo muszę zrobić kopie?
+7 33.72 35.08 To przecież żaden powód.
+8 35.23 37.6 Każdy przy kserokopiarce musi zrobić kopie.
+9 37.81 40.81 A mimo to zgodziło się *93%.
+10 41.02 43.62 Prawie tyle samo, co przy prawdziwym powodzie.
+11 43.83 46.13 Słowo bo zadziałało samo.
+12 46.34 49.09 Ale jest drugi wynik, o którym mówi się rzadziej.
+13 49.3 55.11 Gdy prośba była duża, czyli ktoś chciał skopiować *20 stron, pusty powód przestał działać.
+14 55.32 60.0 Zgodziło się tylko *24%, dokładnie tyle samo, co bez powodu.
+15 60.21 62.85 Przy drobnych sprawach nie słuchamy, co ktoś mówi.
+16 63.0 65.57 Słyszymy tylko, że jakiś powód jest.
+17 65.77 67.55 Na co dzień słyszymy to wszędzie.
+18 67.75 70.32 Proszę podpisać tutaj, bo taka jest procedura.
+19 70.53 73.09 Musimy to załatwić dzisiaj, bo tak będzie lepiej.
+20 73.3 76.13 Często pod tym słowem kryje się prawdziwy powód.
+21 76.32 80.17 Ale czasem jest tam tylko dźwięk, który brzmi jak uzasadnienie.
+22 80.38 81.28 Jak to rozpoznać?
+23 82.09 86.08 Gdy ktoś mówi bo, zatrzymaj się na tym, co jest po tym słowie.
+24 86.28 89.15 Czy to naprawdę powód, czy tylko jego dźwięk?
+dur 89.077563

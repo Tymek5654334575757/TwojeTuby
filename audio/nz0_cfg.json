@@ -3,7 +3,7 @@
  "words": "audio/nz0_words.json",
  "wav": "public/nz0_vo.wav",
  "ts": "src/long/zdania/nz0.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [],
  "groups": [
   {
@@ -13,5 +13,6 @@
  ],
  "keys": [
   "5"
- ]
+ ],
+ "gap": 0.22
 }

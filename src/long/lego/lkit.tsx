@@ -3,7 +3,7 @@
 // klocki ogólne (bez napisu na wypustkach), bez minifigurek i bez postaci z licencji. Prawdziwe osoby jako ogólne postacie.
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
-import {Stage, ip, pk, prog, EIO, P, G, FText, Room, CutShort, keepLen, endOf} from '../nokia/nkit';
+import {Stage, ip, pk, prog, EIO, P, G, FText, Room, CutShort, keepLen, endOf, WithCard} from '../nokia/nkit';
 import {LINES as CTA_LINES} from './lgcta.gen';
 
 export * from '../nokia/nkit';
@@ -162,7 +162,7 @@ export const Mold: React.FC<{w?: number; color?: string}> = ({w = 140, color = P
 );
 
 // --- plansza rozdziału ----------------------------------------------------------------------------------
-export const LCARD = 54;
+export const LCARD = 36;
 export const LgCard: React.FC<{num: number; name: string; year: string}> = ({num, name, year}) => {
 	const f = useCurrentFrame();
 	const drop = ip(f, 0, 18, -500, 0, EIO);
@@ -223,3 +223,10 @@ export const OLE = {suit: '#7A5A3E', hair: '#B8B0A2', shirt: '#E4DBCB', hairStyl
 export const GODT = {suit: '#3E5A7A', hair: '#5A4A3A', shirt: '#E4DBCB', tie: '#C8413A', hairStyle: 'short' as const};
 export const KJELD = {suit: '#2F3B4E', hair: '#8A7A6A', shirt: '#E4DBCB', tie: '#E8B62E', hairStyle: 'side' as const, glasses: true};
 export const CEO = {suit: '#2E3B4E', hair: '#3B2A20', shirt: '#E4DBCB', tie: '#4C8A55', hairStyle: 'short' as const, glasses: true};
+
+// 27.12: krótsza plansza rozdziału (1,2 s zamiast 1,8 s) dla lepszego tempa.
+export const Chapter: React.FC<{card: React.ReactNode; children: React.ReactNode}> = ({card, children}) => (
+	<WithCard cardFrames={LCARD} card={card}>
+		{children}
+	</WithCard>
+);

@@ -75,6 +75,21 @@ export const camAt = (keys: CK[], f: number, dips: [number, number, number][] = 
 
 // --- scena ------------------------------------------------------------------------------
 // v = układ pionowy (short). Napisy: biały tekst z granatowym obrysem, w strefie wolnej od panelu YouTube.
+// 27.12 (dynamika): delikatny „puls” kamery na początku każdego zdania lektora: naprzemienny zoom ±3,5% i przesunięcie.
+export const beatCam = (lines: {s: number}[], f: number, fps = 30) => {
+	let k = -1;
+	for (let i = 0; i < lines.length; i++) if (lines[i].s * fps - 4 <= f) k = i;
+	if (k < 0) return {m: 1, dx: 0};
+	const t0 = lines[k].s * fps - 4;
+	const p = Math.min(1, Math.max(0, (f - t0) / 10));
+	const e = 1 - Math.pow(1 - p, 3);
+	const val = (j: number) => (j < 0 ? 0 : j % 2 ? 1 : 0);
+	const cur = val(k - 1) + (val(k) - val(k - 1)) * e;
+	const side = (j: number) => (j < 0 ? 0 : (j % 4 < 2 ? 1 : -1) * (j % 2));
+	const sx = side(k - 1) + (side(k) - side(k - 1)) * e;
+	return {m: 1 + 0.035 * cur, dx: 22 * sx};
+};
+
 export const AmberStage: React.FC<{
 	v?: boolean;
 	lines: VoLine[];
@@ -85,8 +100,9 @@ export const AmberStage: React.FC<{
 	bg?: string;
 	defs?: React.ReactNode;
 	extra?: React.ReactNode;
+	beat?: boolean;
 	children: (f: number, cam: {x: number; y: number; z: number}) => React.ReactNode;
-}> = ({v = false, lines, vo, keys, dips = [], hits = [], bg = P.paper, defs, extra, children}) => {
+}> = ({v = false, lines, vo, keys, dips = [], hits = [], bg = P.paper, defs, extra, beat = false, children}) => {
 	const f = useCurrentFrame();
 	const [handle] = useState(() => delayRender('Ładowanie fontu Baloo 2'));
 	useEffect(() => {
@@ -96,7 +112,9 @@ export const AmberStage: React.FC<{
 	const H = v ? VH : HH;
 	const vcx = W / 2;
 	const vcy = v ? 760 : 470;
-	const cam = camAt(keys, f, dips);
+	const cam0 = camAt(keys, f, dips);
+	const bt = beat ? beatCam(lines, f) : {m: 1, dx: 0};
+	const cam = {x: cam0.x + bt.dx, y: cam0.y, z: cam0.z * bt.m};
 	return (
 		<AbsoluteFill style={{backgroundColor: bg}}>
 			<Camera shots={[{from: 0, to: 99999, ox: vcx, oy: vcy, zoom: 1}]} hits={hits}>

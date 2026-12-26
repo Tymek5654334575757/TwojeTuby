@@ -194,12 +194,12 @@ const KV = keysFor(true);
 
 export const L3: React.FC = () => (
 	<Chapter card={<LgCard num={3} name="Klocek, który trzyma" year="1958" />}>
-		<NkScene id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
+		<NkScene beat id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
 	</Chapter>
 );
 export const L3S: React.FC = () => (
 	<ShortOf keep={KEEP}>
-		<NkScene v id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
+		<NkScene beat v id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
 	</ShortOf>
 );
-export const L3V: React.FC = () => <NkScene v id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;
+export const L3V: React.FC = () => <NkScene beat v id="lg3" lines={LINES} vo="lg3_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;

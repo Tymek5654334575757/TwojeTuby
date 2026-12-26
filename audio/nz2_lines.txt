@@ -1,27 +1,27 @@
-0 0.0 4.41 Drugie zdanie brzmi jak zachęta do odmowy: ale nie musisz.
-1 4.69 11.09 Francuscy psycholodzy Nicolas Guéguen i Alexandre Pascual w *2000 roku sprawdzili je w centrum handlowym.
-2 11.41 15.05 Ich pomocnicy prosili przechodniów o kilka monet na autobus.
-3 15.25 17.13 Połowa słyszała tylko prośbę.
-4 17.33 22.5 Druga połowa słyszała na końcu: ale może pan odmówić albo się zgodzić.
-5 22.82 25.62 Bez tego zdania monety dało *10% ludzi.
-6 25.94 28.82 Z tym zdaniem *prawie 48%.
-7 29.14 32.3 I dawali więcej, średnio ponad dwa razy tyle.
-8 32.58 33.38 Dlaczego?
-9 34.15 36.91 Nikt nie lubi, gdy ktoś ogranicza jego wybór.
-10 37.11 40.43 Gdy słyszymy, że jesteśmy wolni, przestajemy się bronić.
-11 40.71 43.27 Później sprawdzono to w wielu kolejnych badaniach.
-12 43.59 49.95 Przegląd z *2013 roku objął *42 badania i *ponad 22 000 osób.
-13 50.23 54.72 Wniosek: to zdanie mniej więcej podwaja szansę zgody.
-14 55.08 60.72 Uczciwie trzeba dodać, że nowsza analiza z *2021 roku jest ostrożniejsza.
-15 60.92 65.76 W najlepiej przeprowadzonych badaniach efekt był słaby albo nie było go wcale.
-16 66.12 67.96 To zdanie ma wiele wersji.
-17 68.2 70.36 Oczywiście decyzja należy do ciebie.
-18 70.76 72.76 Nic nie musisz, tylko zobacz.
-19 73.0 76.12 Spokojnie, możesz zrezygnować w każdej chwili.
-20 76.44 79.4 Każda z nich brzmi jak szacunek dla twojej wolności.
-21 79.72 81.88 I często naprawdę nim jest.
-22 82.12 85.44 Ale bywa też sposobem, żeby obniżyć twoją czujność.
-23 85.72 86.88 Jak to rozpoznać?
-24 87.61 94.3 Gdy ktoś bardzo wyraźnie mówi, że nie musisz, zapytaj siebie: a czego by chciał, gdybym nie musiał?
-25 95.23 97.79 To pytanie przywraca prawdziwy wybór.
-dur 97.71
+0 0.0 4.02 Drugie zdanie brzmi jak zachęta do odmowy: ale nie musisz.
+1 4.23 10.24 Francuscy psycholodzy Nicolas Guéguen i Alexandre Pascual w *2000 roku sprawdzili je w centrum handlowym.
+2 10.45 13.89 Ich pomocnicy prosili przechodniów o kilka monet na autobus.
+3 14.07 15.85 Połowa słyszała tylko prośbę.
+4 16.04 20.77 Druga połowa słyszała na końcu: ale może pan odmówić albo się zgodzić.
+5 20.98 23.62 Bez tego zdania monety dało *10% ludzi.
+6 23.83 26.55 Z tym zdaniem *prawie 48%.
+7 26.75 29.74 I dawali więcej, średnio ponad dwa razy tyle.
+8 29.94 30.7 Dlaczego?
+9 31.28 33.89 Nikt nie lubi, gdy ktoś ogranicza jego wybór.
+10 34.08 37.21 Gdy słyszymy, że jesteśmy wolni, przestajemy się bronić.
+11 37.41 39.83 Później sprawdzono to w wielu kolejnych badaniach.
+12 40.04 46.04 Przegląd z *2013 roku objął *42 badania i *ponad 22 000 osób.
+13 46.24 50.34 Wniosek: to zdanie mniej więcej podwaja szansę zgody.
+14 50.55 55.87 Uczciwie trzeba dodać, że nowsza analiza z *2021 roku jest ostrożniejsza.
+15 56.06 60.53 W najlepiej przeprowadzonych badaniach efekt był słaby albo nie było go wcale.
+16 60.74 62.47 To zdanie ma wiele wersji.
+17 62.68 64.72 Oczywiście decyzja należy do ciebie.
+18 64.92 66.81 Nic nie musisz, tylko zobacz.
+19 67.02 69.96 Spokojnie, możesz zrezygnować w każdej chwili.
+20 70.17 72.96 Każda z nich brzmi jak szacunek dla twojej wolności.
+21 73.17 75.21 I często naprawdę nim jest.
+22 75.43 78.57 Ale bywa też sposobem, żeby obniżyć twoją czujność.
+23 78.77 79.87 Jak to rozpoznać?
+24 80.42 86.58 Gdy ktoś bardzo wyraźnie mówi, że nie musisz, zapytaj siebie: a czego by chciał, gdybym nie musiał?
+25 87.32 89.74 To pytanie przywraca prawdziwy wybór.
+dur 89.6605

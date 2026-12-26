@@ -3,23 +3,23 @@
  "words": "audio/nz1_words.json",
  "wav": "public/nz1_vo.wav",
  "ts": "src/long/zdania/nz1.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [
   [
    2.26,
-   0.45
+   0.3
   ],
   [
    32.12,
-   0.45
+   0.3
   ],
   [
    35.32,
-   0.45
+   0.3
   ],
   [
    88.36,
-   0.45
+   0.3
   ]
  ],
  "groups": [
@@ -64,5 +64,6 @@
   "4%",
   "60%",
   "20 stron"
- ]
+ ],
+ "gap": 0.22
 }

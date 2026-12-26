@@ -1,19 +1,19 @@
-0 0.0 2.24 Aż przychodzą lata dziewięćdziesiąte.
-1 2.8 8.4 Dzieci zaczynają grać w gry wideo, a LEGO się boi, że klocki to przeszłość.
-2 8.64 13.92 W *1998 roku firma pierwszy raz w historii ma stratę.
-3 14.48 16.88 Zarząd odpowiada nowymi pomysłami.
-4 17.28 22.96 Gry komputerowe, ubrania, zegarki, programy telewizyjne, nowe parki rozrywki.
-5 23.36 25.72 Projektanci dostają wolną rękę.
-6 25.92 29.8 Każdy nowy zestaw ma swoje własne, specjalne elementy.
-7 30.0 33.48 Liczba różnych części rośnie do kilkunastu tysięcy.
-8 33.68 38.4 Każda z nich potrzebuje własnej formy, a forma jest bardzo droga.
-9 38.64 44.92 W *1999 roku LEGO podpisuje umowę na zestawy Gwiezdne Wojny.
-10 45.12 48.72 To strzał w dziesiątkę, ale nie ratuje reszty.
-11 48.96 55.16 W *2000 roku firma znów jest na minusie, *ponad 800 mln koron straty.
-12 55.44 59.52 Kolejne lata przynoszą chwilę oddechu, ale problem nie znika.
-13 59.76 64.32 Nikt nie wie dokładnie, które produkty zarabiają, a które tylko kosztują.
-14 64.56 69.44 W *2003 roku sprzedaż spada o *ok. 30%.
-15 69.68 73.44 Strata przed podatkiem to *prawie 1,5 mld koron.
-16 73.68 77.04 Długi rosną do *ok. 5 mld koron.
-17 77.28 81.2 LEGO jest bliżej bankructwa niż kiedykolwiek wcześniej.
-dur 81.12
+0 0.0 2.11 Aż przychodzą lata dziewięćdziesiąte.
+1 2.32 7.6 Dzieci zaczynają grać w gry wideo, a LEGO się boi, że klocki to przeszłość.
+2 7.81 12.77 W *1998 roku firma pierwszy raz w historii ma stratę.
+3 12.98 15.24 Zarząd odpowiada nowymi pomysłami.
+4 15.45 20.81 Gry komputerowe, ubrania, zegarki, programy telewizyjne, nowe parki rozrywki.
+5 21.02 23.25 Projektanci dostają wolną rękę.
+6 23.43 27.09 Każdy nowy zestaw ma swoje własne, specjalne elementy.
+7 27.28 30.57 Liczba różnych części rośnie do kilkunastu tysięcy.
+8 30.75 35.19 Każda z nich potrzebuje własnej formy, a forma jest bardzo droga.
+9 35.4 41.3 W *1999 roku LEGO podpisuje umowę na zestawy Gwiezdne Wojny.
+10 41.49 44.89 To strzał w dziesiątkę, ale nie ratuje reszty.
+11 45.09 50.94 W *2000 roku firma znów jest na minusie, *ponad 800 mln koron straty.
+12 51.15 55.0 Kolejne lata przynoszą chwilę oddechu, ale problem nie znika.
+13 55.23 59.53 Nikt nie wie dokładnie, które produkty zarabiają, a które tylko kosztują.
+14 59.74 64.34 W *2003 roku sprzedaż spada o *ok. 30%.
+15 64.55 68.09 Strata przed podatkiem to *prawie 1,5 mld koron.
+16 68.3 71.47 Długi rosną do *ok. 5 mld koron.
+17 71.7 75.4 LEGO jest bliżej bankructwa niż kiedykolwiek wcześniej.
+dur 75.322833

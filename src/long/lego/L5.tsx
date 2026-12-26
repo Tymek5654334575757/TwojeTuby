@@ -140,7 +140,7 @@ const R2: NR = ({f, l}) => {
 					})}
 					<FText text="specjalne elementy" x={W / 2} y={v ? 470 : 170} size={v ? 60 : 72} fill={P.navy} opacity={prog(f, T(6) - 2, 8)} />
 					{f >= many - 6 && (
-						<G x={W / 2} y={v ? 1060 : FL - 20} s={pk(f, many - 6) * (v ? 0.8 : 1)}>
+						<G x={W / 2} y={v ? 980 : FL - 20} s={pk(f, many - 6) * (v ? 0.8 : 1)}>
 							<Tag text="kilkanaście tysięcy części" w={540} color={P.red} />
 						</G>
 					)}
@@ -155,7 +155,7 @@ const R2: NR = ({f, l}) => {
 					))}
 					<FText text="każda część = własna forma" x={W / 2} y={v ? 470 : 170} size={v ? 54 : 70} fill={P.navy} />
 					{f >= cost - 4 && (
-						<G x={W / 2} y={v ? 1060 : FL - 20} s={pk(f, cost - 4) * (v ? 0.8 : 1)}>
+						<G x={W / 2} y={v ? 980 : FL - 20} s={pk(f, cost - 4) * (v ? 0.8 : 1)}>
 							<Tag text="forma = duży koszt" w={420} color={P.red} />
 						</G>
 					)}
@@ -278,12 +278,12 @@ const KV = keysFor(true);
 
 export const L5: React.FC = () => (
 	<Chapter card={<LgCard num={5} name="Za dużo pomysłów" year="1998" />}>
-		<NkScene id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
+		<NkScene beat id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
 	</Chapter>
 );
 export const L5S: React.FC = () => (
 	<ShortOf keep={KEEP}>
-		<NkScene v id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
+		<NkScene beat v id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
 	</ShortOf>
 );
-export const L5V: React.FC = () => <NkScene v id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;
+export const L5V: React.FC = () => <NkScene beat v id="lg5" lines={LINES} vo="lg5_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;

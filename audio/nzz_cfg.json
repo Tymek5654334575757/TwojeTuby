@@ -3,8 +3,9 @@
  "words": "audio/nzz_words.json",
  "wav": "public/nzz_vo.wav",
  "ts": "src/long/zdania/nzz.gen.ts",
- "tempo": 1.0,
+ "tempo": 1.06,
  "cuts": [],
  "groups": [],
- "keys": []
+ "keys": [],
+ "gap": 0.22
 }

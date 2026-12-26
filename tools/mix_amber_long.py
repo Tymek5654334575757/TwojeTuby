@@ -229,7 +229,7 @@ def dur(path):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True).stdout)
 
 
-def bed_and_master(mix_wav, video, out, total, outro_at=None, bed_db=-15, bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav'):
+def bed_and_master(mix_wav, video, out, total, outro_at=None, bed_db=-15, bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav', target=-15.0):
     # podkład w pętli pod całością (cichszy pod głosem: sidechain), na końcu outro; potem -15 LUFS
     ins = ['-i', mix_wav, '-stream_loop', '-1', '-i', bed]
     fc = [f'[1:a]atrim=0:{total:.3f},volume={bed_db}dB,afade=t=in:d=2,afade=t=out:st={max(0, total - (16 if outro_at else 3)):.3f}:d={14 if outro_at else 3}[bed]',
@@ -250,14 +250,14 @@ def bed_and_master(mix_wav, video, out, total, outro_at=None, bed_db=-15, bed='m
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *ins, '-filter_complex', ';'.join(fc), '-map', '[a]', '-ar', '48000', '-ac', '2', '-c:a', 'pcm_f32le', pre], check=True)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from voice_chain import measure
-    gain = -15.0 - float(measure(pre, 'anull')['input_i'])
+    gain = target - float(measure(pre, 'anull')['input_i'])
     for _ in range(3):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', pre, '-af', f'volume={gain:.2f}dB,alimiter=limit=0.79:attack=3:release=80:level=false',
                         '-ar', '48000', '-ac', '2', master], check=True)
         got = float(measure(master, 'anull')['input_i'])
-        if abs(got + 15.0) < 0.3:
+        if abs(got - target) < 0.3:
             break
-        gain += -15.0 - got
+        gain += target - got
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video, '-i', master, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
     print('gotowe', out)
 

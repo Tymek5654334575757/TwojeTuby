@@ -66,10 +66,10 @@ export const ShortWithCta: React.FC<{sceneFrames: number; children: React.ReactN
 
 // --- wspólna scena rozdziału: pokoje obok siebie, kamera z kluczy ------------------------------------------
 export type NR = React.FC<{f: number; l: GLay}>;
-export const NkScene: React.FC<{v?: boolean; id: string; lines: VoLine[]; vo: string; rooms: NR[]; keys: CK[]; hits?: Hit[]; dips?: [number, number, number][]}> = ({v = false, id, lines, vo, rooms, keys, hits = [], dips = []}) => {
+export const NkScene: React.FC<{v?: boolean; id: string; lines: VoLine[]; vo: string; rooms: NR[]; keys: CK[]; hits?: Hit[]; dips?: [number, number, number][]; beat?: boolean}> = ({v = false, id, lines, vo, rooms, keys, hits = [], dips = [], beat = false}) => {
 	const l = LAY(v);
 	return (
-		<Stage v={v} lines={lines} vo={vo} keys={keys} dips={dips} hits={hits} defs={<clipPath id={`${id}c${v ? 'v' : 'h'}`}><rect x={0} y={0} width={l.W} height={l.H} /></clipPath>}>
+		<Stage v={v} lines={lines} vo={vo} keys={keys} dips={dips} hits={hits} beat={beat} defs={<clipPath id={`${id}c${v ? 'v' : 'h'}`}><rect x={0} y={0} width={l.W} height={l.H} /></clipPath>}>
 			{(f, cam) => (
 				<g>
 					<rect x={-3000} y={-2000} width={rooms.length * l.W + 6000} height={l.H + 4000} fill={P.navy} />

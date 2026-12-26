@@ -57,9 +57,9 @@ const R1: NR = ({f, l}) => {
 			<G x={v ? 700 : 1280} y={v ? 980 : 720} s={pk(f, burn - 8) * (v ? 0.8 : 1)}>
 				<Rig w={420} f={f} fire={prog(f, burn - 2, 14)} />
 			</G>
-			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 400 : 150} size={v ? 48 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
+			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 340 : 150} size={v ? 48 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
 			{f >= T(4) - 4 && (
-				<G x={v ? 700 : 900} y={v ? 500 : 300} s={pk(f, T(4) - 4) * (v ? 0.7 : 1)}>
+				<G x={v ? 540 : 900} y={v ? 420 : 300} s={pk(f, T(4) - 4) * (v ? 0.7 : 1)}>
 					<Tag text="kończą się pieniądze" w={440} color={P.red} />
 				</G>
 			)}
@@ -109,11 +109,11 @@ const R2: NR = ({f, l}) => {
 							<Brick2 w={220} studs={(k % 3) + 2} color={BRICKS[k % 4]} />
 						</G>
 					))}
-					{f >= half && <FText text="≈ ½" x={W / 2} y={v ? 1000 : 700} size={100} fill={LRED} opacity={prog(f, half, 8)} />}
+					{f >= half && f < rule - 6 && <FText text="≈ ½" x={W / 2} y={v ? 1000 : 700} size={100} fill={LRED} opacity={prog(f, half, 8)} />}
 				</g>
 			)}
 			{f >= rule - 6 && (
-				<G x={W / 2} y={v ? 470 : 170} s={pk(f, rule - 6) * (v ? 0.7 : 1)}>
+				<G x={W / 2} y={v ? 1000 : 170} s={pk(f, rule - 6) * (v ? 0.7 : 1)}>
 					<Tag text="nowy element tylko, gdy naprawdę potrzebny" w={760} color={P.green} />
 				</G>
 			)}
@@ -148,7 +148,7 @@ const R4: NR = ({f, l}) => {
 	const hm = v ? 220 : 240;
 	const a = prog(f, T(12, 'prawie') - 6, 16);
 	const b = prog(f, T(14) - 6, 16);
-	const xa = v ? 360 : 700;
+	const xa = v ? 330 : 700;
 	const xb = v ? 720 : 1220;
 	return (
 		<g>
@@ -156,11 +156,11 @@ const R4: NR = ({f, l}) => {
 			<FloorDeco l={l} />
 			<line x1={v ? 160 : 400} y1={base} x2={v ? 920 : 1520} y2={base} stroke={P.navy} strokeWidth={6} />
 			<rect x={xa - 90} y={base} width={180} height={hm * a} fill={P.red} stroke={P.navy} strokeWidth={6} />
-			<FText text="2004" x={xa} y={base - 30} size={56} fill={P.navy} opacity={prog(f, T(12) - 4, 8)} />
-			{a > 0 && <FText text="prawie −2 mld koron" x={xa} y={base + hm * a + 60} size={v ? 40 : 50} fill={P.red} />}
+			<FText text="2004" x={xa} y={v ? base - 30 : base - 30} size={56} fill={P.navy} opacity={prog(f, T(12) - 4, 8)} />
+			{a > 0 && <FText text="prawie −2 mld koron" x={xa} y={v ? base - 90 : base + hm * a + 60} size={v ? 36 : 50} fill={P.red} />}
 			{f >= T(13) - 6 && <FText text="2005" x={xb} y={base + 60} size={56} fill={P.navy} opacity={prog(f, T(13) - 6, 8)} />}
 			<rect x={xb - 90} y={base - hm * 0.26 * b} width={180} height={hm * 0.26 * b} fill={LGRN} stroke={P.navy} strokeWidth={6} />
-			{b > 0 && <FText text="ponad +500 mln koron" x={xb} y={base - hm * 0.26 * b - 30} size={v ? 40 : 50} fill={LGRN} />}
+			{b > 0 && <FText text="ponad +500 mln koron" x={xb} y={base - hm * 0.26 * b - 30} size={v ? 34 : 50} fill={LGRN} />}
 			{f >= T(15, 'kierunek') - 6 && (
 				<G x={W / 2} y={v ? 470 : 160} s={pk(f, T(15, 'kierunek') - 6) * (v ? 0.8 : 1)}>
 					<Tag text="kierunek: w górę" w={380} color={P.green} />
@@ -190,12 +190,12 @@ const KV = keysFor(true);
 
 export const L6: React.FC = () => (
 	<Chapter card={<LgCard num={6} name="Płonąca platforma" year="2004" />}>
-		<NkScene id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
+		<NkScene beat id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
 	</Chapter>
 );
 export const L6S: React.FC = () => (
 	<ShortOf keep={KEEP}>
-		<NkScene v id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
+		<NkScene beat v id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />
 	</ShortOf>
 );
-export const L6V: React.FC = () => <NkScene v id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;
+export const L6V: React.FC = () => <NkScene beat v id="lg6" lines={LINES} vo="lg6_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;

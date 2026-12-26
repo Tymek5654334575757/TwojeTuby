@@ -65,6 +65,22 @@ export const ck = (v: boolean, f: number, i: number, h: [number, number, number]
 export const pv = <T,>(v: boolean, h: T, vv: T): T => (v ? vv : h);
 export const hitsAt = (list: [number, number][], kind: Hit['kind'] = 'punch'): Hit[] => list.map(([fr, amp]) => ({t: fr / FPS, kind, amp}));
 
+
+// 27.12 (dynamika): delikatny „puls” kamery na początku każdego zdania lektora: naprzemienny zoom ±3,5% i przesunięcie.
+export const beatCam = (lines: {s: number}[], f: number, fps = 30) => {
+	let k = -1;
+	for (let i = 0; i < lines.length; i++) if (lines[i].s * fps - 4 <= f) k = i;
+	if (k < 0) return {m: 1, dx: 0};
+	const t0 = lines[k].s * fps - 4;
+	const p = Math.min(1, Math.max(0, (f - t0) / 10));
+	const e = 1 - Math.pow(1 - p, 3);
+	const val = (j: number) => (j < 0 ? 0 : j % 2 ? 1 : 0);
+	const cur = val(k - 1) + (val(k) - val(k - 1)) * e;
+	const side = (j: number) => (j < 0 ? 0 : (j % 4 < 2 ? 1 : -1) * (j % 2));
+	const sx = side(k - 1) + (side(k) - side(k - 1)) * e;
+	return {m: 1 + 0.035 * cur, dx: 22 * sx};
+};
+
 // --- scena -------------------------------------------------------------------------------
 const VCY = 780;
 export const Stage: React.FC<{
@@ -75,8 +91,9 @@ export const Stage: React.FC<{
 	hits?: Hit[];
 	head?: React.ReactNode;
 	caps?: boolean;
+	beat?: boolean;
 	children: (f: number) => React.ReactNode;
-}> = ({v = false, lines, vo, keys, hits = [], head, caps, children}) => {
+}> = ({v = false, lines, vo, keys, hits = [], head, caps, beat = false, children}) => {
 	const f = useCurrentFrame();
 	const [handle] = useState(() => delayRender('Ładowanie fontu Caveat'));
 	useEffect(() => {
@@ -86,7 +103,9 @@ export const Stage: React.FC<{
 	const H = v ? VH : HH;
 	const vcx = W / 2;
 	const vcy = v ? VCY : HH / 2;
-	const cam = camAt(keys, f);
+	const cam0 = camAt(keys, f);
+	const bt = beat ? beatCam(lines, f) : {m: 1, dx: 0};
+	const cam = {x: cam0.x + bt.dx, y: cam0.y, z: cam0.z * bt.m};
 	return (
 		<AbsoluteFill style={{backgroundColor: C.paper}}>
 			<svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>

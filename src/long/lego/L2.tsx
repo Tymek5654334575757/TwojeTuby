@@ -161,7 +161,7 @@ const KV = keysFor(true);
 
 export const L2: React.FC = () => (
 	<Chapter card={<LgCard num={2} name="Plastik" year="1949" />}>
-		<NkScene id="lg2" lines={LINES} vo="lg2_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
+		<NkScene beat id="lg2" lines={LINES} vo="lg2_vo.wav" rooms={ROOMS} keys={KH} dips={DIPS} hits={HITS} />
 	</Chapter>
 );
-export const L2V: React.FC = () => <NkScene v id="lg2" lines={LINES} vo="lg2_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;
+export const L2V: React.FC = () => <NkScene beat v id="lg2" lines={LINES} vo="lg2_vo.wav" rooms={ROOMS} keys={KV} dips={DIPS} hits={HITS} />;
