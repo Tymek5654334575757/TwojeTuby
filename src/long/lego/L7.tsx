@@ -28,7 +28,7 @@ const R0: NR = ({f, l}) => {
 					<Tag text="przypadek dla szkół biznesu" w={560} color={P.gold} />
 				</G>
 			)}
-			{f >= T(1) - 4 && <FText text="sprzedaż rośnie rok po roku" x={W / 2} y={v ? 590 : 310} size={v ? 50 : 64} fill={LGRN} opacity={prog(f, T(1) - 4, 8)} />}
+			{f >= T(1) - 4 && <FText text="sprzedaż rośnie rok po roku" x={v ? W / 2 : 900} y={v ? 590 : 350} size={v ? 50 : 60} fill={LGRN} opacity={prog(f, T(1) - 4, 8)} />}
 		</g>
 	);
 };
@@ -116,8 +116,8 @@ const R3: NR = ({f, l}) => {
 			<FText text="I połowa 2014: przychody" x={W / 2} y={v ? 470 : 140} size={v ? 46 : 56} fill={P.slate} opacity={prog(f, T(9) - 4, 8)} />
 			<rect x={xa - 100} y={FL - lh} width={200} height={lh} fill={LYEL} stroke={P.navy} strokeWidth={6} />
 			<rect x={xb - 100} y={FL - mh} width={200} height={mh} fill={P.grey} stroke={P.navy} strokeWidth={6} />
-			<FText text="LEGO" x={xa} y={FL + 60} size={56} fill={P.navy} />
-			<FText text="Mattel" x={xb} y={FL + 60} size={56} fill={P.slate} />
+			<FText text="LEGO" x={xa} y={FL - 30} size={52} fill={P.navy} />
+			<FText text="Mattel" x={xb} y={FL - 30} size={52} fill={P.navy} />
 			{f >= top - 6 && (
 				<G x={xa} y={FL - lh - 30} s={pk(f, top - 6)}>
 					<Crown s={0.9} />

@@ -65,11 +65,11 @@ const R1: NR = ({f, l}) => {
 				<YearFlip to="1964" w={200} />
 			</G>
 			{[0, 1, 2].map((k) => (
-				<G key={k} x={(v ? 330 : 760) + k * (v ? 220 : 340)} y={v ? 780 : 480} s={pk(f, T(3, 'instrukcje') - 4 + k * 6) * (v ? 0.7 : 1)} r={(k - 1) * 4}>
+				<G key={k} x={(v ? 330 : 760) + k * (v ? 220 : 340)} y={v ? 780 : 480} s={pk(f, T(3) + 8 + k * 12) * (v ? 0.7 : 1)} r={(k - 1) * 4}>
 					<Manual w={240} step={k + 1} />
 				</G>
 			))}
-			<FText text="instrukcje budowy" x={W / 2} y={v ? 1060 : FL + 70} size={56} fill={P.navy} opacity={prog(f, T(3, 'instrukcje'), 8)} />
+			<FText text="instrukcje budowy" x={v ? W / 2 : 1100} y={v ? 1060 : FL - 45} size={60} fill={P.navy} opacity={prog(f, T(3, 'instrukcje'), 8)} />
 		</g>
 	);
 };
@@ -94,7 +94,7 @@ const R2: NR = ({f, l}) => {
 				<Sign text="LEGOLAND, Billund" w={520} fill={LYEL} />
 			</G>
 			{f < exp - 6 && (
-				<G x={W / 2} y={FL} s={pk(f, T(4, 'park') - 2) * (v ? 0.8 : 1)}>
+				<G x={W / 2} y={FL} s={pk(f, T(4) + 2) * (v ? 0.8 : 1)}>
 					<Stack n={4} w={240} />
 					<G x={-300} y={0}>
 						<Stack n={3} w={200} seed={2} />
@@ -114,7 +114,7 @@ const R2: NR = ({f, l}) => {
 							<FText text="ponad 600 000" x={bx[1]} y={FL - h2 - 30} size={v ? 48 : 56} fill={LGRN} />
 						</g>
 					)}
-					<FText text="gości w 1. sezonie" x={W / 2} y={v ? 1060 : FL + 70} size={50} fill={P.navy} />
+					<FText text="gości w 1. sezonie" x={v ? W / 2 : 1540} y={v ? 1060 : 560} size={50} fill={P.navy} />
 				</g>
 			)}
 		</g>
@@ -156,9 +156,9 @@ const R3: NR = ({f, l}) => {
 						</G>
 					))}
 					{looks.map((_, k) => (
-						<FText key={k} text={`${k + 1}. pokolenie`} x={(v ? 250 : 560) + k * (v ? 290 : 400)} y={v ? 1070 : FL + 60} size={v ? 36 : 44} fill={k === 2 ? LRED : P.slate} opacity={prog(f, gen - 6 + k * 6, 8)} />
+						<FText key={k} text={`${k + 1}. pokolenie`} x={(v ? 250 : 560) + k * (v ? 290 : 400)} y={v ? 1070 : 310} size={v ? 36 : 44} fill={k === 2 ? LRED : P.slate} opacity={prog(f, gen - 6 + k * 6, 8) * (1 - prog(f, nl - 14, 8))} />
 					))}
-					{f >= T(8, 'Kjelda') - 4 && <FText text="Kjeld Kirk Kristiansen" x={v ? 830 : 1360} y={v ? 600 : 300} size={v ? 40 : 52} fill={P.navy} opacity={prog(f, T(8, 'Kjelda') - 4, 8)} />}
+					{f >= T(8, 'Kjelda') - 4 && <FText text="Kjeld Kirk Kristiansen" x={v ? 830 : 1360} y={v ? 600 : 240} size={v ? 40 : 52} fill={P.navy} opacity={prog(f, T(8, 'Kjelda') - 4, 8)} />}
 					{f >= nl - 6 && (
 						<G x={v ? W / 2 : 700} y={v ? 470 : 170} s={pk(f, nl - 6) * (v ? 0.8 : 1)}>
 							<Tag text="strata? prawie nieznana" w={500} color={P.green} />

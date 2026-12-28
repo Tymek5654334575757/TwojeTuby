@@ -17,7 +17,7 @@ const R0: NR = ({f, l}) => {
 		<g>
 			<Room w={W} h={l.H} floor={FL} tone="#E2DACB" />
 			<FloorDeco l={l} />
-			<FText text="po wojnie" x={W / 2} y={v ? 430 : 150} size={80} fill={P.slate} opacity={live(f, 4, T(1) + 10, 8)} />
+			<FText text="po wojnie" x={W / 2} y={v ? 430 : 150} size={80} fill={P.slate} opacity={live(f, 4, T(1) + 4, 8)} />
 			<G x={v ? 260 : 460} y={FL} s={v ? 0.8 : 1}>
 				<Adult look={OLE} mood="smile" armR={f >= mach ? 60 : 8} talk={f < T(1)} />
 			</G>
@@ -26,7 +26,7 @@ const R0: NR = ({f, l}) => {
 					<Press w={520} f={f} />
 				</G>
 			)}
-			{f >= T(1, 'plastiku') - 4 && <FText text="wtryskarka do plastiku" x={v ? 680 : 1200} y={v ? 560 : 260} size={v ? 46 : 56} fill={P.navy} opacity={prog(f, T(1, 'plastiku') - 4, 8)} />}
+			{f >= T(1, 'plastiku') - 4 && <FText text="wtryskarka do plastiku" x={v ? 680 : 1130} y={v ? 560 : 150} size={v ? 46 : 60} fill={P.navy} opacity={prog(f, T(1, 'plastiku') - 4, 8)} />}
 			{f >= cost - 6 && (
 				<G x={v ? 300 : 1650} y={v ? 470 : 300} s={pk(f, cost - 6) * (v ? 0.8 : 1)}>
 					<Tag text="ogromny koszt" w={340} color={P.red} />
@@ -65,7 +65,7 @@ const R1: NR = ({f, l}) => {
 			{f >= name - 6 && (
 				<G x={v ? 540 : 1340} y={v ? 640 : 300} s={pk(f, name - 6) * (v ? 0.75 : 1)}>
 					<Sign text="Automatic Binding Bricks" w={620} />
-					<FText text="samozatrzaskujące się klocki" x={0} y={90} size={46} fill={P.slate} opacity={prog(f, T(4, 'samozatrzaskujące') - 4, 8)} />
+					<FText text="samozatrzaskujące się klocki" x={0} y={175} size={46} fill={P.slate} opacity={prog(f, T(4, 'samozatrzaskujące') - 4, 8)} />
 				</G>
 			)}
 			{f >= kid - 8 && (
@@ -111,7 +111,7 @@ const R2: NR = ({f, l}) => {
 							<G x={v ? 780 : 1440} y={FL} s={pk(f, say - 8) * (v ? 0.75 : 1)}>
 								<Adult look={{suit: '#8C7A5E', hair: '#2B2420', shirt: '#CFC7B8', hairStyle: 'short'}} talk mood="angry" armL={50} />
 							</G>
-							<G x={v ? 640 : 1200} y={v ? 650 : 300} s={pk(f, say - 4) * (v ? 0.8 : 1)}>
+							<G x={v ? 640 : 1080} y={v ? 650 : 215} s={pk(f, say - 4) * (v ? 0.8 : 1)}>
 								<rect x={-330} y={-70} width={660} height={130} rx={60} fill={P.white} stroke={P.navy} strokeWidth={6} />
 								<FText text="plastik nie zastąpi drewna" x={0} y={18} size={44} fill={P.navy} />
 							</G>
@@ -124,7 +124,7 @@ const R2: NR = ({f, l}) => {
 			)}
 			{f >= flaw - 6 && (
 				<g>
-					<FText text="poważna wada" x={W / 2} y={v ? 470 : 170} size={80} fill={P.red} opacity={prog(f, flaw - 6, 8)} />
+					<FText text="poważna wada" x={v ? W / 2 : 480} y={v ? 470 : 340} size={80} fill={P.red} opacity={prog(f, flaw - 6, 8)} />
 					<G x={W / 2} y={FL - up * (v ? 220 : 260)} s={v ? 0.9 : 1}>
 						{fall <= 0 ? (
 							<Stack n={5} w={200} />
@@ -136,7 +136,7 @@ const R2: NR = ({f, l}) => {
 							))
 						)}
 					</G>
-					{f >= T(9) - 4 && <FText text="trzymają się słabo" x={W / 2} y={v ? 560 : 260} size={60} fill={P.navy} opacity={prog(f, T(9) - 4, 8)} />}
+					{f >= T(9) - 4 && <FText text="trzymają się słabo" x={v ? W / 2 : 480} y={v ? 560 : 440} size={60} fill={P.navy} opacity={prog(f, T(9) - 4, 8)} />}
 				</g>
 			)}
 		</g>

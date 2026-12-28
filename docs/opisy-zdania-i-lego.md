@@ -12,9 +12,9 @@ Propozycje tytułów:
 3. „Bo”, „ale nie musisz” i „300 groszy”. Jak zdania zmieniają twoją odpowiedź
 
 Miniatury: out/thumbs/ZThumbA.jpg („1 SŁOWO I MÓWISZ TAK”), ZThumbB.jpg („TRUDNO ODMÓWIĆ”), ZThumbC.jpg („CZEMU KUPIŁEŚ?”).
-Ekran końcowy: od 8:13 do końca (ok. 21 s); po lewej miejsce na film „5 sztuczek, przez które płacisz więcej”, po prawej subskrypcja.
+Ekran końcowy: od 7:06 do końca (ok. 21 s); po lewej miejsce na film „5 sztuczek, przez które płacisz więcej”, po prawej subskrypcja.
 
-## Film (ok. 8:34)
+## Film (ok. 7:28)
 
 Jedno słowo przed prośbą. Jedno zdanie po prośbie. Jedna dziwna cena.
 
@@ -29,12 +29,12 @@ Pięć zdań, które psycholodzy sprawdzili w eksperymentach na prawdziwych ludz
 
 ⏱️ Rozdziały
 0:00 Słowo, zdanie, dziwna cena
-0:27 1. „Bo”
-1:58 2. „Ale nie musisz”
-3:37 3. „Nawet grosz pomoże”
-5:01 4. „300 groszy, to okazja”
-6:26 5. „Ale to nie wszystko”
-7:39 Jedna rzecz przeciwko wszystkim pięciu
+0:23 1. „Bo”
+1:41 2. „Ale nie musisz”
+3:10 3. „Nawet grosz pomoże”
+4:23 4. „300 groszy, to okazja”
+5:37 5. „Ale to nie wszystko”
+6:39 Jedna rzecz przeciwko wszystkim pięciu
 
 ❓ Które z tych zdań słyszysz najczęściej? Napisz w komentarzu.
 
@@ -105,9 +105,9 @@ Propozycje tytułów:
 3. LEGO traciło prawie milion dolarów dziennie. Co je uratowało?
 
 Miniatury: out/thumbs/LThumbA.jpg („LEGO PRAWIE ZBANKRUTOWAŁO”), LThumbB.jpg („OD STOLARZA DO NR 1”), LThumbC.jpg („PRAWIE −1 MLN $ STRATY DZIENNIE”).
-Ekran końcowy: od 7:59 do końca (ok. 21 s); po lewej miejsce na film „Historia Nokii”, po prawej subskrypcja.
+Ekran końcowy: od 6:34 do końca (ok. 21 s); po lewej miejsce na film „Historia Nokii”, po prawej subskrypcja.
 
-## Film (ok. 8:20)
+## Film (ok. 6:55)
 
 Na początku lat dwutysięcznych LEGO traciło prawie milion dolarów dziennie. Dziesięć lat później było największą firmą zabawkarską na świecie.
 
@@ -123,14 +123,14 @@ Opowiadamy, jak stolarz z Billund zaczął robić drewniane zabawki w czasie wie
 
 ⏱️ Rozdziały
 0:00 Milion dolarów dziennie
-0:21 1. Stolarz z Billund (1932)
-1:37 2. Plastik (1949)
-2:17 3. Klocek, który trzyma (1958)
-3:13 4. Wszystko pasuje do wszystkiego (1964)
-4:06 5. Za dużo pomysłów (1998)
-5:24 6. Płonąca platforma (2004)
-6:28 7. Wielki powrót (2014)
-7:36 Morał
+0:17 1. Stolarz z Billund (1932)
+1:19 2. Plastik (1949)
+1:53 3. Klocek, który trzyma (1958)
+2:40 4. Wszystko pasuje do wszystkiego (1964)
+3:25 5. Za dużo pomysłów (1998)
+4:31 6. Płonąca platforma (2004)
+5:22 7. Wielki powrót (2014)
+6:17 Morał
 
 ❓ Która firma powinna dziś wrócić do jednej rzeczy? Napisz w komentarzu.
 

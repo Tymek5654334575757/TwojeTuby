@@ -192,8 +192,8 @@ const R3: NR = ({f, l}) => {
 			<G x={W / 2} y={v ? 450 : 170} s={pk(f, T(14) - 4) * (v ? 0.8 : 1)}>
 				<YearFlip to="1934" w={200} />
 			</G>
-			{f < leg + 14 && (
-				<G x={W / 2} y={FL} s={pk(f, T(14) - 8) * (v ? 0.8 : 1) * (1 - prog(f, leg - 2, 12))}>
+			{f < leg - 2 && (
+				<G x={W / 2} y={FL} s={pk(f, T(14) - 8) * (v ? 0.8 : 1) * (1 - prog(f, leg - 14, 12))}>
 					<G x={v ? -190 : -330}>
 						<Adult look={OLE} mood="smile" talk armR={50} />
 					</G>

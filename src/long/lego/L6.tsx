@@ -87,7 +87,7 @@ const R2: NR = ({f, l}) => {
 					<Adult look={CEO} mood="neutral" armR={f >= cut ? 80 : 8} armL={f >= cut ? 80 : 8} />
 				</G>
 			)}
-			{f < cut + 30 && f >= T(5) - 4 && <FText text="brzmi prosto, boli" x={W / 2} y={v ? 480 : 170} size={v ? 60 : 80} fill={P.navy} opacity={live(f, T(5) - 4, cut + 20, 8)} />}
+			{f < cut + 30 && f >= T(5) - 4 && <FText text="brzmi prosto, boli" x={W / 2} y={v ? 480 : 170} size={v ? 60 : 80} fill={P.navy} opacity={live(f, T(5) - 4, cut - 10, 8)} />}
 			{f >= cut - 4 && f < cut + 30 && (
 				<line x1={v ? 120 : 200} y1={(v ? 600 : 300) + 30} x2={(v ? 120 : 200) + (W - (v ? 240 : 400)) * prog(f, cut - 2, 10)} y2={(v ? 600 : 300) - 30} stroke={LRED} strokeWidth={16} strokeLinecap="round" />
 			)}

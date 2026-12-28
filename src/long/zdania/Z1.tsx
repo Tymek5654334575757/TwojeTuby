@@ -98,8 +98,8 @@ const R2: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 				<Bar key={k} x={xs[k]} base={base} v={val} f={f} a={a[k] - 6} hMax={pv(v, 500, 420)} color={k === 0 ? LIGHT : k === 1 ? SC[1] : Y} under={['bez powodu', 'prawdziwy powód', 'pusty powód'][k]} seed={5130 + k * 3} />
 			))}
 			{f >= none - 2 && f < T(9) + 4 && (
-				<G x={pv(v, xs[2] + 20, xs[2])} y={pv(v, base - 90, base - 70)} s={pk(f, none - 2)}>
-					<Stamp text="żaden powód" rot={-8} s={pv(v, 0.9, 0.8)} />
+				<G x={pv(v, xs[2] + 20, xs[2] - 70)} y={pv(v, base - 90, base - 70)} s={pk(f, none - 2)}>
+					<Stamp text="żaden powód" rot={-8} s={pv(v, 0.9, 0.66)} />
 				</G>
 			)}
 			{f >= same - 4 && (
