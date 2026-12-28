@@ -8,9 +8,9 @@ Propozycje tytułów:
 3. Jedno zdanie i ufasz obcemu. Co mówią eksperymenty
 
 Miniatury: out/thumbs/BThumbA.jpg („CZEMU JĄ LUBISZ?”), BThumbB.jpg („NIE UFAJ SYMPATII”), BThumbC.jpg („OBCY STERUJE TOBĄ”).
-Ekran końcowy: od 10:03 do końca (ok. 21 s); po lewej miejsce na film „5 zdań, po których trudno odmówić”, po prawej subskrypcja.
+Ekran końcowy: od 9:59 do końca (ok. 21 s); po lewej miejsce na film „5 zdań, po których trudno odmówić”, po prawej subskrypcja.
 
-## Film (ok. 10:24)
+## Film (ok. 10:20)
 
 Wspólna data urodzin, twoje imię albo pytanie, jak się czujesz. Tyle wystarczy, żeby obcy zyskał twoją sympatię, a z nią twoją zgodę.
 
@@ -25,12 +25,12 @@ Pokazujemy pięć sztuczek, które psycholodzy sprawdzili na uczelni, w restaura
 
 ⏱️ Rozdziały
 0:00 Obcy, którego lubisz
-0:35 1. „Ja też!”
-2:28 2. Twoje imię
+0:36 1. „Ja też!”
+2:31 2. Twoje imię
 4:19 3. Echo
-6:00 4. Komplement
-7:31 5. „Jak się pan czuje?”
-9:14 Jedno pytanie na wszystkie pięć
+5:58 4. Komplement
+7:27 5. „Jak się pan czuje?”
+9:11 Jedno pytanie na wszystkie pięć
 
 ❓ Która z tych sztuczek zadziałała na ciebie? Napisz numer w komentarzu.
 
