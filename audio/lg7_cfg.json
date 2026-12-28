@@ -3,13 +3,8 @@
  "words": "audio/lg7_words.json",
  "wav": "public/lg7_vo.wav",
  "ts": "src/long/lego/lg7.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   52.96,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "osiemdziesiąt trzy i pół miliarda koron",
@@ -53,6 +48,5 @@
   "10 000 głosów",
   "2014",
   "1%"
- ],
- "gap": 0.22
+ ]
 }

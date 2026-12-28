@@ -24,11 +24,11 @@ const R0: NR = ({f, l}) => {
 				<StockChart w={v ? 780 : 1300} h={v ? 420 : 500} pts={[0.1, 0.18, 0.28, 0.4, 0.55, 0.7, 0.85, 0.95]} p={prog(f, 4, 140)} color={LGRN} />
 			</G>
 			{f >= T(0, 'szkoły') - 6 && (
-				<G x={v ? 400 : 620} y={v ? 470 : 170} s={pk(f, T(0, 'szkoły') - 6) * (v ? 0.75 : 1)}>
+				<G x={v ? 540 : 620} y={v ? 430 : 150} s={pk(f, T(0, 'szkoły') - 6) * (v ? 0.75 : 1)}>
 					<Tag text="przypadek dla szkół biznesu" w={560} color={P.gold} />
 				</G>
 			)}
-			{f >= T(1) - 4 && <FText text="sprzedaż rośnie rok po roku" x={W / 2} y={v ? 600 : 290} size={v ? 50 : 64} fill={LGRN} opacity={prog(f, T(1) - 4, 8)} />}
+			{f >= T(1) - 4 && <FText text="sprzedaż rośnie rok po roku" x={W / 2} y={v ? 590 : 310} size={v ? 50 : 64} fill={LGRN} opacity={prog(f, T(1) - 4, 8)} />}
 		</g>
 	);
 };
@@ -43,7 +43,7 @@ const R1: NR = ({f, l}) => {
 		<g>
 			<Room w={W} h={l.H} floor={FL} tone="#E4DACB" />
 			<FloorDeco l={l} />
-			<G x={v ? 540 : 760} y={v ? 760 : 430} s={pk(f, T(3) - 6) * (v ? 0.75 : 1)}>
+			<G x={v ? 540 : 760} y={v ? 760 : 430} s={pk(f, T(2)) * (v ? 0.75 : 1.1)}>
 				<rect x={-420} y={-280} width={840} height={560} rx={18} fill={P.white} stroke={P.navy} strokeWidth={7} />
 				<rect x={-420} y={-280} width={840} height={64} rx={18} fill={P.grey} stroke={P.navy} strokeWidth={7} />
 				<FText text="LEGO Ideas" x={0} y={-232} size={40} fill={P.navy} />
@@ -126,7 +126,7 @@ const R3: NR = ({f, l}) => {
 			<FlatBurst x={xa} y={FL - lh} at={pass + 20} r={180} />
 			{f >= top - 4 && <FText text="nr 1 wśród firm zabawkarskich" x={W / 2} y={v ? 560 : 240} size={v ? 46 : 60} fill={LRED} opacity={live(f, top - 4, T(11) - 2, 8)} />}
 			{f >= ago - 8 && (
-				<G x={W / 2} y={v ? 560 : 240} s={pk(f, ago - 8) * (v ? 0.75 : 1)}>
+				<G x={W / 2} y={v ? 560 : 240} s={pk(f, ago - 8) * (v ? 0.6 : 1)}>
 					<Tag text="< 10 lat wcześniej: Mattel miał kupić LEGO?" w={760} color={P.slate} />
 				</G>
 			)}
@@ -180,17 +180,17 @@ const R4: NR = ({f, l}) => {
 const ROOMS = [R0, R1, R2, R3, R4];
 const keysFor = (v: boolean): CK[] => [
 	kk(v, 0, 0, [0, -40, 1.06], [0, -40, 1.2]),
-	kk(v, T(2) - 12, 0, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(2) + 14, v ? 0 : 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(7) - 12, v ? 0 : 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(7) + 14, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(9) - 12, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(9) + 14, 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(12) - 12, 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(12) + 14, 4, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(2) - 6, 0, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(2) + 7, v ? 0 : 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(7) - 6, v ? 0 : 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(7) + 7, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) - 6, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) + 7, 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(12) - 6, 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(12) + 7, 4, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, END, 4, [0, -40, 1.06], [0, -40, 1.22]),
 ];
-const DIPS: [number, number, number][] = [T(2), T(7), T(9), T(12)].map((b) => [b - 12, b + 14, 0.1]);
+const DIPS: [number, number, number][] = [T(2), T(7), T(9), T(12)].map((b) => [b - 6, b + 7, 0.08]);
 const HITS: Hit[] = [T(4, '10'), T(7, 'kin'), T(9, 'wyprzedza') + 20, T(13, '83,5'), T(15, 'rodziny')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.55}));
 const KH = keysFor(false);
 const KV = keysFor(true);

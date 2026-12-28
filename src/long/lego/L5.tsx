@@ -49,7 +49,7 @@ const R0: NR = ({f, l}) => {
 					<G x={v ? 300 : 560} y={FL} s={(v ? 0.8 : 1) * (1 - 0.3 * prog(f, past - 4, 14))} o={1 - 0.5 * prog(f, past - 4, 14)}>
 						<Stack n={3} w={200} />
 					</G>
-					{f >= past - 4 && <FText text="klocki = przeszłość?" x={v ? 300 : 560} y={v ? 600 : 320} size={v ? 46 : 58} fill={LRED} opacity={prog(f, past - 4, 8)} />}
+					{f >= past - 4 && <FText text="klocki = przeszłość?" x={v ? 400 : 560} y={v ? 600 : 320} size={v ? 46 : 58} fill={LRED} opacity={prog(f, past - 4, 8)} />}
 				</g>
 			)}
 			{f >= T(2) - 6 && (
@@ -88,7 +88,7 @@ const R1: NR = ({f, l}) => {
 			<G x={W / 2} y={FL} s={v ? 0.75 : 0.95}>
 				<Adult look={KJELD} talk={f >= T(3) && f < T(5)} mood="smile" armR={60} armL={60} />
 			</G>
-			<FText text="nowe pomysły" x={W / 2} y={v ? 470 : 140} size={v ? 64 : 80} fill={P.navy} opacity={prog(f, T(3) - 2, 8)} />
+			<FText text="nowe pomysły" x={W / 2} y={v ? 470 : 140} size={v ? 64 : 80} fill={P.navy} opacity={live(f, T(3) - 2, it[1] - 10, 8)} />
 			{it.map((a, k) => {
 				const [x, y] = pos(k);
 				if (f < a - 6) return null;
@@ -107,7 +107,7 @@ const R1: NR = ({f, l}) => {
 				);
 			})}
 			{f >= free - 4 && (
-				<G x={W / 2} y={v ? 600 : 300} s={pk(f, free - 4) * (v ? 0.8 : 1)}>
+				<G x={W / 2} y={v ? 420 : 90} s={pk(f, free - 4) * (v ? 0.8 : 1)}>
 					<Tag text="projektanci: wolna ręka" w={480} color={P.gold} />
 				</G>
 			)}
@@ -168,7 +168,7 @@ const R2: NR = ({f, l}) => {
 // 3 [tylko film]: Gwiezdne Wojny 1999, strata 2000, nikt nie wie, co zarabia
 const R3: NR = ({f, l}) => {
 	const {W, FL, v} = l;
-	const sw = T(9, 'Gwiezdne');
+	const sw = T(9, 'umowę');
 	const hit = T(10, 'strzał');
 	const y2k = T(11, '2000');
 	const q = T(13, 'zarabiają');
@@ -200,9 +200,9 @@ const R3: NR = ({f, l}) => {
 					<G x={v ? 700 : 960} y={v ? 470 : 170} s={pk(f, T(11, 'ponad') - 4) * (v ? 0.75 : 1)}>
 						<Tag text="−800 mln koron" w={380} color={P.red} />
 					</G>
-					{f >= T(13) - 6 &&
+					{f >= T(11) + 6 &&
 						[0, 1, 2, 3].map((k) => (
-							<G key={k} x={(v ? 250 : 520) + k * (v ? 190 : 290)} y={FL} s={pk(f, T(13) - 6 + k * 4) * (v ? 0.6 : 0.85)}>
+							<G key={k} x={(v ? 250 : 520) + k * (v ? 190 : 290)} y={FL} s={pk(f, T(11) + 6 + k * 5) * (v ? 0.6 : 1.15)}>
 								{k === 0 && <Gamepad w={220} />}
 								{k === 1 && <Shirt w={160} />}
 								{k === 2 && <Stack n={2} w={180} />}
@@ -239,17 +239,17 @@ const R4: NR = ({f, l}) => {
 				</G>
 			)}
 			{f >= loss - 4 && (
-				<G x={v ? 540 : 900} y={v ? 580 : 170} s={pk(f, loss - 4) * (v ? 0.7 : 1)}>
+				<G x={v ? 540 : 900} y={v ? 540 : 170} s={pk(f, loss - 4) * (v ? 0.7 : 1)}>
 					<Tag text="strata: prawie 1,5 mld koron" w={560} color={P.gold} />
 				</G>
 			)}
 			{f >= debt - 4 && (
-				<G x={v ? 540 : 960} y={v ? 720 : 470} s={pk(f, debt - 4) * (v ? 0.7 : 1)}>
+				<G x={v ? 540 : 960} y={v ? 800 : 560} s={pk(f, debt - 4) * (v ? 0.7 : 1)}>
 					<Tag text="długi: ok. 5 mld koron" w={480} color={P.slate} />
 				</G>
 			)}
 			{f >= brink - 6 && (
-				<G x={W / 2} y={v ? 620 : 380} s={pk(f, brink - 6) * (v ? 0.9 : 1.2)} r={-6}>
+				<G x={W / 2} y={v ? 740 : 440} s={pk(f, brink - 6) * (v ? 0.9 : 1.2)} r={-6}>
 					<Stamp lines={['krok od bankructwa']} w={560} />
 				</G>
 			)}
@@ -260,18 +260,18 @@ const R4: NR = ({f, l}) => {
 const ROOMS = [R0, R1, R2, R3, R4];
 const keysFor = (v: boolean): CK[] => [
 	kk(v, 0, 0, [0, -40, 1.06], [0, -40, 1.2]),
-	kk(v, T(3) - 12, 0, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(3) + 14, 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(6) - 12, 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(6) + 14, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(9) - 12, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(9) + 14, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(14) - 12, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(14) + 14, 4, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(3) - 6, 0, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(3) + 7, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(6) - 6, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(6) + 7, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) - 6, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) + 7, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(14) - 6, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(14) + 7, 4, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, T(17), 4, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, END, 4, [0, -20, 1.1], [0, -20, 1.25]),
 ];
-const DIPS: [number, number, number][] = [T(3), T(6), T(9), T(14)].map((b) => [b - 12, b + 14, 0.1]);
+const DIPS: [number, number, number][] = [T(3), T(6), T(9), T(14)].map((b) => [b - 6, b + 7, 0.08]);
 const HITS: Hit[] = [T(2, 'stratę'), T(7, 'kilkunastu'), T(10, 'strzał'), T(14, 'spada'), T(17, 'bankructwa')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.55}));
 const KH = keysFor(false);
 const KV = keysFor(true);

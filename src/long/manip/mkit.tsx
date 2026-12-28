@@ -67,18 +67,22 @@ export const hitsAt = (list: [number, number][], kind: Hit['kind'] = 'punch'): H
 
 
 // 27.12 (dynamika): delikatny „puls” kamery na początku każdego zdania lektora: naprzemienny zoom ±3,5% i przesunięcie.
-export const beatCam = (lines: {s: number}[], f: number, fps = 30) => {
+export const beatCam = (lines: {s: number}[], f: number, amp = 0.08, fps = 30) => {
+	// 28.12: szybkie dojazdy (6 klatek) na przemian na początku zdań + ciągły, wolny najazd w trakcie zdania; kadr nigdy nie stoi.
 	let k = -1;
-	for (let i = 0; i < lines.length; i++) if (lines[i].s * fps - 4 <= f) k = i;
+	for (let i = 0; i < lines.length; i++) if (lines[i].s * fps - 3 <= f) k = i;
 	if (k < 0) return {m: 1, dx: 0};
-	const t0 = lines[k].s * fps - 4;
-	const p = Math.min(1, Math.max(0, (f - t0) / 10));
+	const t0 = lines[k].s * fps - 3;
+	const p = Math.min(1, Math.max(0, (f - t0) / 6));
 	const e = 1 - Math.pow(1 - p, 3);
-	const val = (j: number) => (j < 0 ? 0 : j % 2 ? 1 : 0);
-	const cur = val(k - 1) + (val(k) - val(k - 1)) * e;
+	const drift = (t: number) => Math.min(0.35, (Math.max(0, t) / fps) * 0.09);
+	const lvl = (j: number, t: number) => (j < 0 ? 0 : (j % 2 ? 0.65 : 0) + drift(t));
+	const tPrev = k > 0 ? t0 - (lines[k - 1].s * fps - 3) : 0;
+	const a = lvl(k - 1, tPrev);
+	const cur = a + (lvl(k, f - t0) - a) * e;
 	const side = (j: number) => (j < 0 ? 0 : (j % 4 < 2 ? 1 : -1) * (j % 2));
 	const sx = side(k - 1) + (side(k) - side(k - 1)) * e;
-	return {m: 1 + 0.035 * cur, dx: 22 * sx};
+	return {m: 1 + amp * cur, dx: 260 * amp * sx};
 };
 
 // --- scena -------------------------------------------------------------------------------
@@ -104,7 +108,7 @@ export const Stage: React.FC<{
 	const vcx = W / 2;
 	const vcy = v ? VCY : HH / 2;
 	const cam0 = camAt(keys, f);
-	const bt = beat ? beatCam(lines, f) : {m: 1, dx: 0};
+	const bt = beat ? beatCam(lines, f, v ? 0.05 : 0.09) : {m: 1, dx: 0};
 	const cam = {x: cam0.x + bt.dx, y: cam0.y, z: cam0.z * bt.m};
 	return (
 		<AbsoluteFill style={{backgroundColor: C.paper}}>
@@ -497,7 +501,7 @@ export const ExpCard: React.FC<{year: string; who: string; f: number; a: number;
 	const p = prog(f, a - 10, 14);
 	const o = 1 - prog(f, out, 10);
 	if (p <= 0 || o <= 0) return null;
-	const h = w * 0.5;
+	const h = Math.min(w * 0.5, 330);
 	return (
 		<g opacity={o} transform={`translate(${(1 - p) * -700} ${(1 - p) * 60}) rotate(${tilt * p + (1 - p) * -14})`}>
 			<Rough shape={{t: 'rect', x: -w / 2, y: -h / 2, w, h}} o={{fill: C.paper, fillStyle: 'solid', strokeWidth: 7}} seed={730} />

@@ -1,4 +1,4 @@
-0 0.0 0.98 Krótka przerwa.
-1 1.21 4.57 Możesz zasubskrybować ten kanał, bo to nic nie kosztuje.
-2 4.75 6.04 Ale nie musisz.
-dur 5.96375
+0 0.07 0.8 Krótka przerwa.
+1 0.98 3.65 Możesz zasubskrybować ten kanał, bo to nic nie kosztuje.
+2 3.69 4.52 Ale nie musisz.
+dur 4.519125

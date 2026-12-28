@@ -5,7 +5,7 @@ import {LINES as LZ} from './nzz.gen';
 import {LINES as L6} from './nz6.gen';
 import {
 	C, Rough, Txt, G, makeT, endOf, ip, pk, live, swing, prog, on, shots, hitsAt, Stage, Hero, IconBox, Aha, Say, Floor, Heart, Thought, Clock,
-	RW, SC, GREY, type Shot, Row, Cursor, PriceTag, Padlock, Dots,
+	RW, SC, GREY, type Shot, Row, Cursor, PriceTag, Padlock, Dots, Other,
 } from './zkit';
 
 const FL = 900;
@@ -40,12 +40,14 @@ const Hak0: React.FC<{f: number}> = ({f}) => {
 	return (
 		<g>
 			<Floor x0={200} x1={1720} y={FL} />
-			{f >= a[0] - 4 && (
-				<G x={480} y={300} s={pk(f, a[0] - 4) * 1.3}>
+			<Other x={290} y={FL} s={1.25} seed={5801} arms="reach" mood="smile" hair="long" />
+			<Hero x={1540} y={FL} s={1.25} seed={540} mood={f >= yes ? 'smile' : f >= a[2] ? 'wow' : 'flat'} arms={f >= yes ? 'reach' : f >= a[2] ? 'shrug' : 'down'} look={-0.7} />
+			{(
+				<G x={480} y={300} s={Math.max(0.55, pk(f, -5)) * 1.3 * (1 + 0.12 * live(f, a[0] - 4, a[0] + 6, 4))}>
 					<G x={-75} y={-75}>
 						<IconBox i={0} />
 					</G>
-					<Txt text="słowo przed" x={0} y={150} size={52} color={GREY} seed={5710} />
+					<Txt text="słowo przed" x={0} y={150} size={52} color={GREY} draw={prog(f, a[0] - 4, 8)} seed={5710} />
 				</G>
 			)}
 			{f >= a[1] - 4 && (
@@ -78,10 +80,14 @@ const Hak1: React.FC<{f: number}> = ({f}) => {
 	const pl = [T0(5, 'ulicy'), T0(5, 'bibliotece'), T0(5, 'drzwiami')];
 	return (
 		<g>
-			<Txt text="5 zdań" x={960} y={150} size={130} draw={prog(f, a, 12)} seed={5720} />
-			<IconRow f={f} a={a} y={400} lit={lit} s={1.2} />
+			<Txt text="5 zdań" x={960} y={215} size={130} draw={prog(f, a, 12)} seed={5720} />
+			<IconRow f={f} a={a} y={430} lit={lit} s={1.2} />
+			{f >= T0(4) + 10 && f < T0(6) - 4 &&
+				[0, 1, 2, 3, 4].map((k) => (
+					<Other key={k} x={260 + ((k * 300 + f * 6) % 1500)} y={1000} s={0.95 * pk(f, T0(4) + 10 + k * 4)} seed={5810 + k * 9} walk={f + k * 5} arms="down" mood="smile" hair={k % 3 === 1 ? 'long' : k % 3 === 2 ? 'bun' : undefined} coat={k === 3} />
+				))}
 			{['ulica', 'biblioteka', 'drzwi domów'].map((t, k) =>
-				f >= pl[k] - 4 ? <Txt key={k} text={t} x={600 + k * 360} y={640} size={68} color={GREY} draw={prog(f, pl[k] - 4, 10)} seed={5721 + k} /> : null,
+				f >= pl[k] - 4 && f < T0(6, 'rozpoznać') - 4 ? <Txt key={k} text={t} x={600 + k * 360} y={650} size={68} color={GREY} draw={prog(f, pl[k] - 4, 10)} seed={5721 + k} /> : null,
 			)}
 			{f >= T0(6) - 4 && f < T0(7) + 6 && <Aha x={960} y={1000} s={1} a={T0(6)} b={T0(6, 'rozpoznać')} until={T0(7) - 2} />}
 			{f >= T0(7, 'jedna') - 6 && (

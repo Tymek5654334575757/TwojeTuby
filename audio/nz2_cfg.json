@@ -3,37 +3,8 @@
  "words": "audio/nz2_words.json",
  "wav": "public/nz2_vo.wav",
  "ts": "src/long/zdania/nz2.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   2.6,
-   0.3
-  ],
-  [
-   18.76,
-   0.3
-  ],
-  [
-   32.64,
-   0.3
-  ],
-  [
-   49.72,
-   0.3
-  ],
-  [
-   85.22,
-   0.3
-  ],
-  [
-   89.28,
-   0.3
-  ],
-  [
-   91.84,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "ponad dwadzieścia dwa tysiące osób",
@@ -81,6 +52,5 @@
   "42%",
   "10%",
   "2000"
- ],
- "gap": 0.22
+ ]
 }

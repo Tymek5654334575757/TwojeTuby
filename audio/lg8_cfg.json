@@ -3,18 +3,8 @@
  "words": "audio/lg8_words.json",
  "wav": "public/lg8_vo.wav",
  "ts": "src/long/lego/lg8.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   11.92,
-   0.3
-  ],
-  [
-   22.18,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [],
- "keys": [],
- "gap": 0.22
+ "keys": []
 }

@@ -1,6 +1,6 @@
-0 0.0 4.68 Na początku lat dwutysięcznych ta firma traciła prawie milion dolarów dziennie.
-1 4.89 9.34 Banki liczyły jej długi, a w prasie pisano, że może ją kupić konkurent.
-2 9.55 13.7 Dziesięć lat później była największym producentem zabawek na świecie.
-3 13.91 18.55 A zaczęło się od stolarza z duńskiej wioski, który stracił prawie wszystko.
-4 18.75 20.57 To jest historia LEGO.
-dur 20.492958
+0 0.07 3.8 Na początku lat dwutysięcznych ta firma traciła prawie milion dolarów dziennie.
+1 4.01 7.58 Banki liczyły jej długi, a w prasie pisano, że może ją kupić konkurent.
+2 7.79 11.3 Dziesięć lat później była największym producentem zabawek na świecie.
+3 11.32 14.93 A zaczęło się od stolarza z duńskiej wioski, który stracił prawie wszystko.
+4 14.97 16.39 To jest historia LEGO.
+dur 16.319125

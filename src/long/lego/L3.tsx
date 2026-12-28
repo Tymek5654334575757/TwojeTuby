@@ -84,8 +84,8 @@ const R2: NR = ({f, l}) => {
 	const {W, FL, v} = l;
 	const pat = T(5, 'patentowy');
 	const key = T(6, 'najważniejsza');
-	const old = T(7, 'Każdy');
-	const neu = T(8, 'wczoraj');
+	const old = T(6) + 4;
+	const neu = T(7, 'pasuje');
 	const join = ip(f, neu - 4, neu + 18, 0, 1, EIO);
 	return (
 		<g>
@@ -108,17 +108,18 @@ const R2: NR = ({f, l}) => {
 			)}
 			{f >= key - 4 && (
 				<g>
+					<FText text="najważniejsza część" x={W / 2} y={v ? 470 : 200} size={v ? 64 : 90} fill={LRED} opacity={live(f, key - 4, T(7) - 5, 6)} />
 					<FText text="każdy pasuje do każdego" x={W / 2} y={v ? 470 : 160} size={v ? 60 : 76} fill={P.navy} opacity={prog(f, T(7) - 4, 8)} />
 					{f >= old - 6 && (
-						<G x={W / 2 - (1 - join) * (v ? 200 : 360)} y={v ? 980 - join * 0 : FL - 40} s={pk(f, old - 6) * (v ? 0.9 : 1.1)}>
+						<G x={W / 2 - (1 - join) * (v ? 200 : 360)} y={v ? 980 : FL - 110} s={pk(f, old - 6) * (v ? 1.05 : 1.5)}>
 							<Brick2 w={240} color={LBLUE} />
-							<FText text="lata 60." x={0} y={60} size={46} fill={P.slate} />
+							<FText text="lata 60." x={0} y={60} size={46} fill={P.slate} opacity={prog(f, T(8) - 2, 8)} />
 						</G>
 					)}
 					{f >= neu - 6 && (
-						<G x={W / 2 + (1 - join) * (v ? 200 : 360)} y={(v ? 980 : FL - 40) - join * (v ? 91 : 111)} s={pk(f, neu - 6) * (v ? 0.9 : 1.1)}>
+						<G x={W / 2 + (1 - join) * (v ? 200 : 360)} y={(v ? 980 : FL - 110) - join * (v ? 106 : 151)} s={pk(f, neu - 6) * (v ? 1.05 : 1.5)}>
 							<Brick2 w={240} color={LYEL} />
-							<FText text="wczoraj" x={0} y={join > 0.9 ? -170 : 60} size={46} fill={P.slate} />
+							<FText text="wczoraj" x={0} y={-170} size={46} fill={P.slate} opacity={prog(f, T(8, 'wczoraj') - 4, 8)} />
 						</G>
 					)}
 				</g>
@@ -177,17 +178,17 @@ const R3: NR = ({f, l}) => {
 const ROOMS = [R0, R1, R2, R3];
 const keysFor = (v: boolean): CK[] => [
 	kk(v, 0, 0, [0, -40, 1.06], [0, -40, 1.2]),
-	kk(v, T(2) - 12, 0, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(2) + 14, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(2) - 6, 0, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(2) + 7, 1, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, T(3) + 10, 1, [0, 0, 1.1], [0, 20, 1.25]),
-	kk(v, T(5) - 12, 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(5) + 14, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(5) - 6, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(5) + 7, 2, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, T(8) + 10, 2, [0, 0, 1.08], [0, 0, 1.22]),
-	kk(v, T(9) - 12, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(9) + 14, 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) - 6, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(9) + 7, 3, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, END, 3, [0, -40, 1.06], [0, -40, 1.22]),
 ];
-const DIPS: [number, number, number][] = [T(2), T(5), T(9)].map((b) => [b - 12, b + 14, 0.1]);
+const DIPS: [number, number, number][] = [T(2), T(5), T(9)].map((b) => [b - 6, b + 7, 0.08]);
 const HITS: Hit[] = [T(2, 'rurki'), T(3, 'Wypustki') + 28, T(5, 'patentowy'), T(8, 'wczoraj') + 16, T(11, 'pożar'), T(13, 'plastik')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.5}));
 const KH = keysFor(false);
 const KV = keysFor(true);

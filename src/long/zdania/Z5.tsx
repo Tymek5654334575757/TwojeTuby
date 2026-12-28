@@ -4,7 +4,7 @@ import {LINES} from './nz5.gen';
 import {
 	C, Rough, Txt, G, makeT, pk, swing, prog, pv, on, shots, hitsAt, Stage, Hero, Other, Aha, ExpCard, MarkTitle, Floor, Thought, Bar, Say,
 	CutShort, keepFrom, keepLen, RW, GREY, LIGHT, SC, FPS, WithCard, type Shot, PriceTag, Gift, Win, Clock, Sign,
-	VHead, TrickCard, ShortWithCta, Cupcake, Biscuit, Coin,
+	VHead, TrickCard, ShortWithCta, Cupcake, Biscuit, Coin, Asker, RecTitle,
 } from './zkit';
 
 const T = makeT(LINES);
@@ -18,8 +18,8 @@ const R0: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			{[0, 1, 2].map((k) =>
-				f >= 4 + k * 14 ? (
-					<G key={k} x={960 + (k - 1) * pv(v, 260, 220)} y={pv(v, 620, 640) - (k === 1 ? 40 : 0)} s={pk(f, 4 + k * 14) * pv(v, 1.1, 0.9)} r={swing(f, 4 + k * 14, 8)}>
+				f >= k * 9 - 10 ? (
+					<G key={k} x={960 + (k - 1) * pv(v, 360, 260)} y={pv(v, 680, 690) - (k === 1 ? 40 : 0) - Math.abs(Math.sin(f / 9 + k)) * 24} s={pk(f, k * 9 - 10) * pv(v, 1.6, 1.15)} r={swing(f, k * 9 - 10, 8)}>
 						<Gift w={200} color={SC[k]} />
 					</G>
 				) : null,
@@ -50,13 +50,13 @@ const R1: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 				<ExpCard year="1986" who="Jerry Burger" f={f} a={card} out={T(2) - 4} w={600} />
 			</G>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL + 260 - 260, 1060)} />
-			{f >= stall - 8 && (
+			{f >= T(1) - 2 && (
 				<g>
 					<Other x={pv(v, 1260, 1240)} y={pv(v, FL, 1060)} s={pv(v, 1.15, 0.9)} seed={5615} arms="hold" mood="smile" hair="long" />
-					<G x={pv(v, 820, 820)} y={pv(v, FL - 260, 1060 - 220)} s={pk(f, stall - 8) * pv(v, 1, 0.85)}>
+					<G x={pv(v, 820, 820)} y={pv(v, FL - 260, 1060 - 220)} s={pk(f, T(1) - 2) * pv(v, 1, 0.85)}>
 						<Table />
 						{[-220, 0, 220].map((x, k) => (
-							<G key={k} x={x} y={0} s={0.7 * pk(f, stall + k * 5)}>
+							<G key={k} x={x} y={0} s={0.7 * pk(f, T(1) + 14 + k * 12)}>
 								<Cupcake seed={5620 + k * 3} />
 							</G>
 						))}
@@ -149,6 +149,13 @@ const R3: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<Rough shape={{t: 'line', x1: pv(v, 380, 470), y1: base, x2: pv(v, 1540, 1450), y2: base}} o={{strokeWidth: 6}} seed={5660} />
+			{[0, 1].map((k) => (
+				<Asker key={k} f={f} from={T(7) - 24 + k * 6} to={(k ? T(8, '73%') : T(7, '40%')) - 8} x={k ? xb : xa} y={base} s={pv(v, 1.4, 1)} seed={6200 + k * 12} hair={k ? 'long' : undefined}>
+					<G x={100} y={-130} s={0.42}>
+						<Cupcake seed={6230 + k * 4} />
+					</G>
+				</Asker>
+			))}
 			<Bar x={xa} base={base} v={40} f={f} a={T(7, '40%') - 6} hMax={pv(v, 600, 520)} color={LIGHT} under="wszystko od razu" seed={5661} />
 			<Bar x={xb} base={base} v={73} f={f} a={T(8, '73%') - 6} hMax={pv(v, 600, 520)} color={Y} under="„ale to nie wszystko”" seed={5664} />
 		</g>
@@ -166,17 +173,17 @@ const R4: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const hx = pv(v, 500, 660);
 	return (
 		<g>
-			{f < T(10) + 4 && (
-				<G x={960} y={pv(v, 520, 600)} s={pk(f, q - 2)} r={swing(f, q, 8)}>
+			{f < T(10) - 2 && (
+				<G x={960} y={pv(v, 420, 520)} s={pk(f, q - 2)} r={swing(f, q, 8)}>
 					<Txt text="?" x={0} y={110} size={320} color={C.blue} seed={5670} />
 				</G>
 			)}
-			{f >= T(10) - 4 && (
+			{f >= T(9) - 16 && (
 				<g>
 					<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
 					<Other x={sx} y={pv(v, FL, 1060)} s={pv(v, 1.2, 0.9)} seed={5671} arms="reach" mood="smile" hair="long" flip />
 					<Hero x={hx} y={pv(v, FL, 1060)} s={pv(v, 1.2, 0.9)} seed={540} arms={f >= back ? 'reach' : 'down'} mood={f >= give ? 'smile' : 'flat'} />
-					<G x={sx - g1 * (sx - hx - 160)} y={pv(v, 560, 760) - Math.sin(g1 * Math.PI) * 120} s={0.6}>
+					<G x={sx - 150 - g1 * (sx - hx - 310)} y={pv(v, 590, 790) - Math.sin(g1 * Math.PI) * 120} s={0.6}>
 						<Gift w={160} color={SC[0]} />
 					</G>
 					{f >= back - 6 && (
@@ -222,14 +229,14 @@ const R5: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 			{f >= T(13) - 4 && (
 				<g>
 					<Txt text="działa najlepiej, gdy:" x={960} y={pv(v, 160, 140)} size={76} color={GREY} draw={prog(f, T(13) - 4, 14)} seed={5682} />
-					{f >= quick - 4 && (
-						<G x={pv(v, 640, 960)} y={pv(v, 500, 420)} s={pk(f, quick - 4) * pv(v, 1, 0.8)}>
-							<Clock r={120} h={3} m={(f - quick) * 2} bells={false} />
-							<Txt text="szybka decyzja" x={0} y={210} size={64} seed={5683} />
+					{f >= T(13) && (
+						<G x={pv(v, 640, 960)} y={pv(v, 500, 420)} s={pk(f, T(13)) * pv(v, 1.25, 0.85)}>
+							<Clock r={120} h={3} m={(f - T(13)) * 3} bells={false} />
+							<Txt draw={prog(f, quick - 4, 10)} text="szybka decyzja" x={0} y={210} size={64} seed={5683} />
 						</G>
 					)}
 					{f >= small - 4 && (
-						<G x={pv(v, 1280, 960)} y={pv(v, 500, 800)} s={pk(f, small - 4) * pv(v, 1, 0.8)}>
+						<G x={pv(v, 1280, 960)} y={pv(v, 500, 800)} s={pk(f, small - 4) * pv(v, 1.25, 0.85)}>
 							<Coin d={150} text="mało" seed={5684} />
 							<Txt text="mała kwota" x={0} y={170} size={64} seed={5685} />
 						</G>
@@ -256,6 +263,7 @@ const R6: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={hy} />
 			{(f < q - 2 || f > ahaEnd) && <Hero x={hx} y={hy} s={pv(v, 1.3, 0.95)} seed={540} mood={f >= ask ? 'smile' : 'flat'} arms={f >= T(16, 'połącz') ? 'point' : 'down'} />}
+			<RecTitle f={f} a={T(15) - 6} b={b - 1} v={v} />
 			<Aha x={hx} y={hy} s={pv(v, 1.3, 0.95)} a={q} b={b} until={ahaEnd} />
 			{f >= b && f < ask && (
 				<G x={ox} y={oy} s={pv(v, 1, 0.75)}>

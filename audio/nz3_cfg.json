@@ -3,33 +3,8 @@
  "words": "audio/nz3_words.json",
  "wav": "public/nz3_vo.wav",
  "ts": "src/long/zdania/nz3.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   4.36,
-   0.3
-  ],
-  [
-   22.64,
-   0.3
-  ],
-  [
-   66.92,
-   0.3
-  ],
-  [
-   71.44,
-   0.3
-  ],
-  [
-   74.16,
-   0.3
-  ],
-  [
-   77.78,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "dwadzieścia osiem i sześć dziesiątych procent",
@@ -53,6 +28,5 @@
   "1976",
   "50%",
   "5"
- ],
- "gap": 0.22
+ ]
 }

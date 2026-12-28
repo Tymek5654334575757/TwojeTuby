@@ -1,11 +1,11 @@
-0 0.0 3.21 Przez kolejne dekady firma rośnie bardzo szybko.
-1 3.42 9.06 Godtfred ma prostą zasadę: klocki to nie pojedyncze zabawki, tylko system.
-2 9.26 14.77 Wszystko pasuje do wszystkiego, więc każdy nowy zestaw sprzedaje się razem z poprzednimi.
-3 14.98 19.43 W *1964 roku pojawiają się instrukcje budowy.
-4 19.64 24.77 W *1968 w Billund otwiera się pierwszy park Legoland.
-5 25.0 27.87 Firma spodziewa się *300 000 gości w sezonie.
-6 28.07 30.38 Przychodzi *ponad 600 000.
-7 30.59 34.51 W latach siedemdziesiątych pojawiają się ludziki, czyli minifigurki.
-8 34.72 39.32 A firma przechodzi w ręce trzeciego pokolenia, wnuka założyciela, Kjelda.
-9 39.53 43.38 Przez kilkadziesiąt lat LEGO prawie nie zna słowa strata.
-dur 43.296813
+0 0.07 2.54 Przez kolejne dekady firma rośnie bardzo szybko.
+1 2.72 7.13 Godtfred ma prostą zasadę: klocki to nie pojedyncze zabawki, tylko system.
+2 7.17 11.72 Wszystko pasuje do wszystkiego, więc każdy nowy zestaw sprzedaje się razem z poprzednimi.
+3 11.76 15.68 W *1964 roku pojawiają się instrukcje budowy.
+4 15.7 20.14 W *1968 w Billund otwiera się pierwszy park Legoland.
+5 20.18 22.84 Firma spodziewa się *300 000 gości w sezonie.
+6 22.87 25.15 Przychodzi *ponad 600 000.
+7 25.18 28.87 W latach siedemdziesiątych pojawiają się ludziki, czyli minifigurki.
+8 28.91 33.12 A firma przechodzi w ręce trzeciego pokolenia, wnuka założyciela, Kjelda.
+9 33.14 36.26 Przez kilkadziesiąt lat LEGO prawie nie zna słowa strata.
+dur 36.186083

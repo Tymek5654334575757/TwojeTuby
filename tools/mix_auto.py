@@ -26,7 +26,7 @@ CFG = {
         shorts=[(1, 'nk2', 's1', []), (2, 'nk3', 's2', [5, 6]), (3, 'nk3b', 's3', []), (4, 'nk4', 's4', [2, 3]), (5, 'nk5', 's5', [])],
     ),
     'zdania': dict(
-        src='src/long/zdania', out='out/zdania', card=30, final='out/zdania_film.mp4', shorts_out='out/zdania_s{n}_final.mp4', sfx_db=-6, target=-18.0,
+        src='src/long/zdania', out='out/zdania', card=30, final='out/zdania_film.mp4', shorts_out='out/zdania_s{n}_final.mp4', sfx_db=-6, target=-18.0, clean=True,
         bed=dict(bed='media/music/bed-psy-curious.wav', outro='media/music/bed-psy-outro.wav'), bed_db=-23, psy=True,
         parts=[('hak', 'nz0', False, [4]), ('c1', 'nz1', True, [1, 3, 12, 17, 22]), ('c2', 'nz2', True, [1, 5, 8, 11, 16, 23]), ('z', 'nzz', False, []),
                ('c3', 'nz3', True, [1, 4, 7, 13, 16, 18]), ('c4', 'nz4', True, [1, 3, 7, 11, 15, 19]), ('c5', 'nz5', True, [1, 3, 7, 9, 12, 15]), ('fin', 'nz6', False, [8, 13, 15])],
@@ -34,7 +34,7 @@ CFG = {
         shorts=[(1, 'nz1', 's1', [1] + list(range(12, 22))), (2, 'nz2', 's2', list(range(11, 23))), (3, 'nz3', 's3', [13, 14, 15, 16, 17]), (4, 'nz4', 's4', [15, 16, 17, 18]), (5, 'nz5', 's5', [12, 13, 14])],
     ),
     'lego': dict(
-        src='src/long/lego', out='out/lego', card=36, final='out/lego_film.mp4', shorts_out='out/lego_s{n}_final.mp4', sfx_db=-6, target=-18.0,
+        src='src/long/lego', out='out/lego', card=36, final='out/lego_film.mp4', shorts_out='out/lego_s{n}_final.mp4', sfx_db=-6, target=-18.0, clean=True,
         bed=dict(bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav'), bed_db=-21, psy=False,
         parts=[('hak', 'lg0', False, []), ('c1', 'lg1', True, [4, 8, 14]), ('c2', 'lg2', True, [3, 6]), ('c3', 'lg3', True, [2, 5, 9]),
                ('c4', 'lg4', True, [3, 4, 7]), ('z', 'lgz', False, []), ('c5', 'lg5', True, [3, 6, 9, 14]), ('c6', 'lg6', True, [3, 5, 11, 12]),
@@ -88,9 +88,9 @@ def build(c, gen, video, has_card, rooms, keep=None):
     p = Part(video, L, off, keep)
     if has_card and keep is None:
         if c['psy']:
-            p.ev += [('pop-soft', 0.1, -12), ('pencil-scratch', 0.25, -15), ('pencil-scratch', 0.6, -15), ('whoosh-soft', 1.45, -12)]
+            p.ev += [('pop-soft', 0.1, -12), ('whoosh-soft', off - 0.25, -14)] if c.get('clean') else [('pop-soft', 0.1, -12), ('pencil-scratch', 0.25, -15), ('pencil-scratch', 0.6, -15), ('whoosh-soft', 1.45, -12)]
         else:
-            p.ev += [('whoosh-soft', 0.05, -12), ('pop-soft', 0.45, -14), ('whoosh-soft', 1.6, -13)]
+            p.ev += [('whoosh-soft', 0.05, -12), ('pop-soft', 0.45, -14), ('whoosh-soft', off - 0.25 if c.get('clean') else 1.6, -13)]
     for li in rooms:
         if li < len(L):
             p.add('whoosh-soft' if c['psy'] else 'swoosh-fast', L[li]['s'] - 0.35, -14)
@@ -104,7 +104,8 @@ def build(c, gen, video, has_card, rooms, keep=None):
                 continue
             if w['key'] and w['s'] - last > 0.8:
                 p.add('pop-soft', w['s'], -13)
-                p.add('pencil-scratch' if c['psy'] else 'paper-slide', w['s'] + 0.05, -17)
+                if not c.get('clean'):   # 28.12: szuranie pod każdym słowem kluczowym brzmiało jak syczenie głosu
+                    p.add('pencil-scratch' if c['psy'] else 'paper-slide', w['s'] + 0.05, -17)
                 last = w['s']
     return p
 

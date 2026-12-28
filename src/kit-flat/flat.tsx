@@ -430,16 +430,19 @@ export const Calendar: React.FC<{top: string; big: string; w?: number}> = ({top,
 );
 
 // Metka z kwotą na sznurku (punkt zawieszenia w 0,0).
-export const Tag: React.FC<{text: string; w?: number; color?: string; swing?: number}> = ({text, w = 240, color = P.gold, swing = 0}) => (
+export const Tag: React.FC<{text: string; w?: number; color?: string; swing?: number}> = ({text, w: w0 = 240, color = P.gold, swing = 0}) => {
+	const w = Math.max(w0, text.length * 24 + 70); // tekst zawsze mieści się na metce
+	return (
 	<g transform={`rotate(${swing})`}>
 		<line x1={0} y1={0} x2={0} y2={40} stroke={P.navy} strokeWidth={4} />
 		<path d={`M ${-w / 2} 60 L ${-w / 2 + 20} 40 L ${w / 2} 40 L ${w / 2} 120 L ${-w / 2 + 20} 120 L ${-w / 2} 100 Z`} fill={color} stroke={P.navy} strokeWidth={6} strokeLinejoin="round" />
 		<circle cx={-w / 2 + 24} cy={80} r={8} fill={P.bg} stroke={P.navy} strokeWidth={4} />
-		<text x={14} y={96} textAnchor="middle" fontFamily={FFONT} fontWeight={800} fontSize={44} fill={P.navy}>
+		<text x={14} y={96} textAnchor="middle" fontFamily={FFONT} fontWeight={800} fontSize={44} fill={color === P.gold ? P.navy : '#FFF8EA'}>
 			{text}
 		</text>
 	</g>
-);
+	);
+};
 
 // Pieczątka (środek w 0,0), wbija się od dużej skali.
 export const Stamp: React.FC<{lines: string[]; w?: number; color?: string}> = ({lines, w = 600, color = P.red}) => {

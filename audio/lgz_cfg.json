@@ -3,9 +3,8 @@
  "words": "audio/lgz_words.json",
  "wav": "public/lgz_vo.wav",
  "ts": "src/long/lego/lgz.gen.ts",
- "tempo": 1.06,
+ "tempo": 1.15,
  "cuts": [],
  "groups": [],
- "keys": [],
- "gap": 0.22
+ "keys": []
 }

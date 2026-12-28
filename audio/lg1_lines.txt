@@ -1,18 +1,18 @@
-0 0.0 4.3 Billund, Dania, *1932 rok.
-1 4.38 7.13 Ole Kirk Christiansen jest stolarzem.
-2 7.32 10.19 Robi drabiny, deski do prasowania i meble.
-3 10.41 15.24 Ale trwa wielki kryzys i rolnicy z okolicy nie mają pieniędzy na nowe meble.
-4 15.45 19.45 Stolarz ma *4 synów, a w tym samym roku umiera jego żona.
-5 19.66 26.45 Wtedy wpada na pomysł, który wydaje się dziwny w czasach biedy: zaczyna robić drewniane zabawki.
-6 26.64 29.36 Kaczki na kółkach, jo-jo, samochodziki.
-7 29.57 33.19 Klienci często nie mają gotówki, więc czasem płacą jedzeniem.
-8 33.4 40.32 Christiansen ma jedną zasadę i powtarza ją synom: tylko najlepsze jest wystarczająco dobre.
-9 40.53 42.57 Firma opowiada o tym historię.
-10 42.79 50.49 Pewnego dnia syn Godtfred chwali się, że zaoszczędził, bo kaczki pomalował tylko dwiema warstwami lakieru zamiast trzech.
-11 50.7 57.09 Ojciec każe mu wrócić na stację kolejową, odebrać paczkę i polakierować wszystkie kaczki jeszcze raz.
-12 57.24 57.92 Tej nocy.
-13 58.13 60.81 Godtfred zapamiętał to na całe życie.
-14 61.02 64.91 W *1934 roku firma dostaje nazwę.
-15 65.09 71.32 Christiansen składa ją z dwóch duńskich słów: leg godt, czyli baw się dobrze.
-16 71.55 73.34 Tak powstaje LEGO.
-dur 73.262833
+0 0.27 3.1 Billund, Dania, *1932 rok.
+1 3.27 5.6 Ole Kirk Christiansen jest stolarzem.
+2 5.63 8.19 Robi drabiny, deski do prasowania i meble.
+3 8.23 12.28 Ale trwa wielki kryzys i rolnicy z okolicy nie mają pieniędzy na nowe meble.
+4 12.32 16.03 Stolarz ma *4 synów, a w tym samym roku umiera jego żona.
+5 16.05 21.52 Wtedy wpada na pomysł, który wydaje się dziwny w czasach biedy: zaczyna robić drewniane zabawki.
+6 21.55 23.96 Kaczki na kółkach, jo-jo, samochodziki.
+7 23.98 27.3 Klienci często nie mają gotówki, więc czasem płacą jedzeniem.
+8 27.37 32.91 Christiansen ma jedną zasadę i powtarza ją synom: tylko najlepsze jest wystarczająco dobre.
+9 32.94 34.77 Firma opowiada o tym historię.
+10 34.8 40.99 Pewnego dnia syn Godtfred chwali się, że zaoszczędził, bo kaczki pomalował tylko dwiema warstwami lakieru zamiast trzech.
+11 41.02 46.49 Ojciec każe mu wrócić na stację kolejową, odebrać paczkę i polakierować wszystkie kaczki jeszcze raz.
+12 46.54 47.33 Tej nocy.
+13 47.38 49.66 Godtfred zapamiętał to na całe życie.
+14 49.68 53.2 W *1934 roku firma dostaje nazwę.
+15 53.27 58.09 Christiansen składa ją z dwóch duńskich słów: leg godt, czyli baw się dobrze.
+16 58.11 59.66 Tak powstaje LEGO.
+dur 59.595646

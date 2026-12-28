@@ -1,15 +1,15 @@
-0 0.0 3.13 Rozwiązanie przychodzi po prawie dziesięciu latach.
-1 3.34 8.24 Syn założyciela, Godtfred, szuka sposobu, żeby klocki trzymały się mocniej.
-2 8.47 13.06 Odpowiedź kryje się pod spodem klocka: puste rurki w środku.
-3 13.26 17.3 Wypustki z góry wchodzą między rurki i ścianki klocka poniżej.
-4 17.49 20.47 Trzymają mocno, ale da się je rozdzielić.
-5 20.68 26.53 *28.01.1958 roku firma składa wniosek patentowy.
-6 26.72 29.64 I tu jest najważniejsza część tej historii.
-7 29.87 34.51 Każdy klocek wyprodukowany od tamtego roku pasuje do każdego innego.
-8 34.7 38.81 Klocek z lat sześćdziesiątych zatrzaśnie się z klockiem kupionym wczoraj.
-9 39.02 41.43 W tym samym roku umiera Ole Kirk.
-10 41.66 43.4 Firmę przejmuje Godtfred.
-11 43.62 47.43 Dwa lata później w magazynie z drewnianymi zabawkami wybucha pożar.
-12 47.62 50.49 Godtfred decyduje, że nie będzie go odbudowywał.
-13 50.7 53.6 Od tej chwili LEGO to tylko plastik.
-dur 53.527313
+0 0.14 2.47 Rozwiązanie przychodzi po prawie dziesięciu latach.
+1 2.65 6.61 Syn założyciela, Godtfred, szuka sposobu, żeby klocki trzymały się mocniej.
+2 6.82 10.37 Odpowiedź kryje się pod spodem klocka: puste rurki w środku.
+3 10.58 13.72 Wypustki z góry wchodzą między rurki i ścianki klocka poniżej.
+4 13.86 16.24 Trzymają mocno, ale da się je rozdzielić.
+5 16.41 21.53 *28.01.1958 roku firma składa wniosek patentowy.
+6 21.7 24.33 I tu jest najważniejsza część tej historii.
+7 24.36 28.43 Każdy klocek wyprodukowany od tamtego roku pasuje do każdego innego.
+8 28.47 32.2 Klocek z lat sześćdziesiątych zatrzaśnie się z klockiem kupionym wczoraj.
+9 32.22 34.44 W tym samym roku umiera Ole Kirk.
+10 34.47 36.18 Firmę przejmuje Godtfred.
+11 36.21 39.85 Dwa lata później w magazynie z drewnianymi zabawkami wybucha pożar.
+12 39.88 42.56 Godtfred decyduje, że nie będzie go odbudowywał.
+13 42.6 45.1 Od tej chwili LEGO to tylko plastik.
+dur 45.029563

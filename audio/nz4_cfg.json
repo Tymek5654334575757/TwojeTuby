@@ -3,25 +3,8 @@
  "words": "audio/nz4_words.json",
  "wav": "public/nz4_vo.wav",
  "ts": "src/long/zdania/nz4.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   3.62,
-   0.3
-  ],
-  [
-   25.52,
-   0.3
-  ],
-  [
-   28.8,
-   0.3
-  ],
-  [
-   81.04,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "tysiąc dziewięćset dziewięćdziesiątym dziewiątym",
@@ -65,6 +48,5 @@
   "300 groszy",
   "8 kartek",
   "5"
- ],
- "gap": 0.22
+ ]
 }

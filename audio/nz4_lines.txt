@@ -1,23 +1,23 @@
-0 0.0 5.58 Czwarte zdanie brzmi dziwnie i właśnie o to chodzi: *300 groszy, to okazja.
-1 5.79 14.07 W *1999 roku Barbara Davis i Eric Knowles sprzedawali od drzwi do drzwi kartki świąteczne na cele charytatywne.
-2 14.3 16.79 Paczka *8 kartek kosztowała *3 $.
-3 17.0 22.47 Gdy sprzedawca mówił po prostu, że kosztują *3 $, kupiło *35% domów.
-4 22.68 25.94 W drugiej wersji mówił: kosztują *300 centów.
-5 26.13 28.45 A po chwili dodawał: to okazja.
-6 28.66 31.45 Wtedy kupowało mniej więcej dwa razy więcej domów.
-7 31.66 35.51 Badacze sprawdzili też, co się stanie, gdy użyć tylko jednej części.
-8 35.72 37.49 Sama dziwna cena nie działała.
-9 37.68 39.55 Samo to okazja też nie.
-10 39.76 41.6 Działało tylko połączenie.
-11 41.81 44.23 Dziwna informacja na chwilę zbija nas z tropu.
-12 44.43 47.45 Mózg próbuje zrozumieć, dlaczego ktoś mówi o centach.
-13 47.66 51.15 I w tej sekundzie słyszymy gotowy wniosek, że to okazja.
-14 51.36 54.0 Przyjmujemy go, zanim zdążymy pomyśleć.
-15 54.21 61.57 Później tę technikę sprawdzali inni badacze, między innymi w Holandii i we Francji, także w sklepie i przy sprzedaży losów na loterię.
-16 61.77 64.72 Nie zawsze działała tak mocno, ale kierunek się powtarzał.
-17 64.92 68.66 W codziennym życiu jej odmianą jest cena podana w dziwnej formie.
-18 68.87 73.11 Tylko złotówka dziennie zamiast *365 zł rocznie.
-19 73.32 74.23 Jak to rozpoznać?
-20 74.96 80.43 Gdy coś cię nagle zdezorientuje, a zaraz potem ktoś poda ci gotową ocenę, zrób przerwę.
-21 80.64 83.13 Najpierw zrozum, potem oceniaj.
-dur 83.056167
+0 0.07 4.34 Czwarte zdanie brzmi dziwnie i właśnie o to chodzi: *300 groszy, to okazja.
+1 4.37 11.67 W *1999 roku Barbara Davis i Eric Knowles sprzedawali od drzwi do drzwi kartki świąteczne na cele charytatywne.
+2 11.7 14.12 Paczka *8 kartek kosztowała *3 $.
+3 14.15 18.92 Gdy sprzedawca mówił po prostu, że kosztują *3 $, kupiło *35% domów.
+4 18.95 21.6 W drugiej wersji mówił: kosztują *300 centów.
+5 21.63 23.65 A po chwili dodawał: to okazja.
+6 23.68 26.44 Wtedy kupowało mniej więcej dwa razy więcej domów.
+7 26.48 30.11 Badacze sprawdzili też, co się stanie, gdy użyć tylko jednej części.
+8 30.18 31.7 Sama dziwna cena nie działała.
+9 31.72 33.73 Samo to okazja też nie.
+10 33.76 35.57 Działało tylko połączenie.
+11 35.62 37.96 Dziwna informacja na chwilę zbija nas z tropu.
+12 38.0 40.95 Mózg próbuje zrozumieć, dlaczego ktoś mówi o centach.
+13 40.99 44.22 I w tej sekundzie słyszymy gotowy wniosek, że to okazja.
+14 44.26 46.65 Przyjmujemy go, zanim zdążymy pomyśleć.
+15 46.67 53.15 Później tę technikę sprawdzali inni badacze, między innymi w Holandii i we Francji, także w sklepie i przy sprzedaży losów na loterię.
+16 53.18 56.06 Nie zawsze działała tak mocno, ale kierunek się powtarzał.
+17 56.08 59.33 W codziennym życiu jej odmianą jest cena podana w dziwnej formie.
+18 59.36 63.31 Tylko złotówka dziennie zamiast *365 zł rocznie.
+19 63.38 64.52 Jak to rozpoznać?
+20 64.54 69.44 Gdy coś cię nagle zdezorientuje, a zaraz potem ktoś poda ci gotową ocenę, zrób przerwę.
+21 69.48 71.46 Najpierw zrozum, potem oceniaj.
+dur 71.387833

@@ -4,7 +4,7 @@ import {LINES} from './nz4.gen';
 import {
 	C, Rough, Txt, G, makeT, pk, swing, prog, pv, on, shots, hitsAt, Stage, Hero, Other, Aha, ExpCard, MarkTitle, Floor, Bar, Say,
 	CutShort, keepFrom, keepLen, RW, GREY, LIGHT, SC, FPS, WithCard, type Shot, PriceTag, HeadProfile, Check, Tickets, Door,
-	VHead, TrickCard, ShortWithCta, CardPack, Swirl,
+	VHead, TrickCard, ShortWithCta, CardPack, Swirl, Asker, RecTitle, StudyCards,
 } from './zkit';
 
 const T = makeT(LINES);
@@ -18,7 +18,16 @@ const R0: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const ok = T(0, 'to', 0);
 	return (
 		<g>
-			{f < a && <Txt text="brzmi dziwnie" x={960} y={pv(v, 420, 480)} size={110} color={C.blue} draw={prog(f, 2, 14)} seed={5500} />}
+			{f < a && (
+				<g>
+					<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
+					<Hero x={960} y={pv(v, FL, 1060)} s={pv(v, 1.5, 1.1)} seed={540} mood="wow" arms="shrug" />
+					<G x={pv(v, 1360, 1240)} y={pv(v, 440, 480)} s={pv(v, 1.5, 1)}>
+						<Swirl r={110} p={prog(f, -4, 14)} rot={f * 5} />
+					</G>
+					<Txt text="brzmi dziwnie?" x={pv(v, 540, 960)} y={pv(v, 330, 220)} size={pv(v, 110, 100)} color={C.blue} draw={prog(f, -4, 14)} seed={5500} />
+				</g>
+			)}
 			{f >= a - 4 && (
 				<G x={960} y={pv(v, 470, 500)} s={pk(f, a - 4) * pv(v, 1.3, 1.1)} r={8 + swing(f, a, 8)}>
 					<PriceTag text="300 groszy" w={420} size={84} sub="okazja!" subDraw={prog(f, ok, 10)} />
@@ -87,6 +96,16 @@ const R2: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 				</G>
 			)}
 			<Rough shape={{t: 'line', x1: pv(v, 380, 470), y1: base, x2: pv(v, 1540, 1450), y2: base}} o={{strokeWidth: 6}} seed={5529} />
+			<Asker f={f} from={T(3) - 14} to={T(3, '35%') - 8} x={xa} y={base} s={pv(v, 1.4, 1)} seed={6100} coat>
+				<G x={110} y={-170} s={0.4}>
+					<CardPack w={260} seed={6110} />
+				</G>
+			</Asker>
+			<Asker f={f} from={T(4) - 6} to={dbl - 8} x={xb} y={base} s={pv(v, 1.4, 1)} seed={6120} coat>
+				<G x={110} y={-170} s={0.4}>
+					<CardPack w={260} seed={6130} />
+				</G>
+			</Asker>
 			<Bar x={xa} base={base} v={35} f={f} a={T(3, '35%') - 6} hMax={pv(v, 420, 360)} color={LIGHT} under="zwykła cena" seed={5530} />
 			<Bar x={xb} base={base} v={70} label="≈ 2×" f={f} a={dbl - 6} hMax={pv(v, 420, 360)} color={Y} under="dziwnie + okazja" seed={5533} />
 		</g>
@@ -101,10 +120,10 @@ const R3: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Txt text="która część działa?" x={960} y={pv(v, 150, 120)} size={80} color={GREY} draw={prog(f, T(7) + 4, 14)} seed={5540} />
 			{[0, 1, 2].map((k) =>
-				f >= a[k] - 6 ? (
-					<G key={k} x={pv(v, 480 + k * 480, 960)} y={pv(v, 540, 300 + k * 280)} s={pk(f, a[k] - 6) * pv(v, 1, 0.8)}>
-						<Rough shape={{t: 'rect', x: -210, y: -120, w: 420, h: 240}} o={{fill: k === 2 ? Y : C.paper, fillStyle: k === 2 ? 'hachure' : 'solid', strokeWidth: 7}} seed={5541 + k} />
-						<Txt text={lab[k]} x={0} y={-30} size={54} seed={5545 + k} />
+				f >= T(7) - 6 + k * 6 ? (
+					<G key={k} x={pv(v, 480 + k * 480, 960)} y={pv(v, 540, 300 + k * 280)} s={pk(f, f >= a[k] - 6 ? a[k] - 6 : T(7) - 6 + k * 6) * pv(v, 1.08, 0.8)}>
+						<Rough shape={{t: 'rect', x: -210, y: -120, w: 420, h: 240}} o={{fill: k === 2 && f >= a[k] - 6 ? Y : C.paper, fillStyle: k === 2 && f >= a[k] - 6 ? 'hachure' : 'solid', strokeWidth: 7}} seed={5541 + k} />
+						{f >= a[k] - 6 ? <Txt text={lab[k]} x={0} y={-30} size={54} seed={5545 + k} /> : <Txt text="?" x={0} y={55} size={170} color={C.blue} seed={5548 + k} />}
 						<G x={0} y={60}>
 							<Check ok={k === 2} draw={prog(f, a[k] + 4, 10)} s={0.9} />
 						</G>
@@ -151,12 +170,25 @@ const R5: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const year = T(18, '365');
 	return (
 		<g>
-			{f < T(17) + 6 && (
+			{f < T(17) - 4 && (
 				<g>
 					<Txt text="powtórzenia" x={960} y={pv(v, 150, 120)} size={80} color={GREY} draw={prog(f, T(15) + 4, 14)} seed={5560} />
-					{f >= place - 4 && <Txt text="Holandia · Francja" x={960} y={pv(v, 340, 320)} size={90} draw={prog(f, place - 4, 14)} seed={5561} />}
+					{f < place - 4 && (
+						<G x={960} y={pv(v, 540, 560)} s={pv(v, 1, 0.75)}>
+							<StudyCards f={f} a={T(15) - 8} />
+						</G>
+					)}
+					{(['Holandia', 'Francja', 'sklep'] as const).map((t, k) => {
+						const w = [place, T(15, 'Francji'), T(15, 'sklepie')][k];
+						return f >= w - 4 ? (
+							<G key={k} x={pv(v, 520 + k * 440, 960)} y={pv(v, 370, 270 + k * 130)} s={pk(f, w - 4) * pv(v, 1.1, 0.8)} r={(k - 1) * 3 + Math.sin(f / 10 + k)}>
+								<Rough shape={{t: 'rect', x: -180, y: -70, w: 360, h: 140}} o={{fill: SC[k], fillStyle: 'hachure', hachureGap: 12, strokeWidth: 7}} seed={6140 + k} />
+								<Txt text={t} x={0} y={30} size={92} seed={6145 + k} />
+							</G>
+						) : null;
+					})}
 					{f >= lot - 6 && (
-						<G x={960} y={pv(v, 560, 560)} s={pk(f, lot - 6)}>
+						<G x={960} y={pv(v, 640, 690)} s={pk(f, lot - 6) * 1.7} r={swing(f, lot, 8)}>
 							<Tickets n={4} />
 						</G>
 					)}
@@ -166,6 +198,11 @@ const R5: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 			{f >= T(17) - 4 && (
 				<g>
 					<Txt text="dziwna forma ceny" x={960} y={pv(v, 150, 120)} size={80} color={GREY} draw={prog(f, T(17) - 4, 14)} seed={5563} />
+					{f < day - 6 && (
+						<G x={960} y={pv(v, 560, 560)} s={pk(f, T(17) - 2) * 1.5} r={Math.sin(f / 7) * 8}>
+							<PriceTag text="cena = ?" w={380} size={90} />
+						</G>
+					)}
 					{f >= day - 6 && (
 						<G x={pv(v, 640, 960)} y={pv(v, 500, 380)} s={pk(f, day - 6) * pv(v, 1, 0.85)} r={-6}>
 							<PriceTag text="1 zł dziennie" w={420} size={70} />
@@ -195,9 +232,10 @@ const R6: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={hy} />
 			{(f < q - 2 || f > ahaEnd) && <Hero x={hx} y={hy} s={pv(v, 1.3, 0.95)} seed={540} mood={f >= T(21) ? 'smile' : 'flat'} arms={f >= pause ? 'hips' : 'down'} />}
+			<RecTitle f={f} a={T(19) - 6} b={b - 1} v={v} />
 			<Aha x={hx} y={hy} s={pv(v, 1.3, 0.95)} a={q} b={b} until={ahaEnd} />
 			{f >= ahaEnd && f < pause && (
-				<G x={pv(v, 1200, 960)} y={pv(v, 400, 360)}>
+				<G x={pv(v, 1200, 960)} y={pv(v, 400, 360)} s={pv(v, 1.5, 1.1)}>
 					<Swirl r={100} p={prog(f, ahaEnd, 12)} rot={f * 4} />
 					{f >= T(20, 'gotową') - 4 && <Txt text="„świetna oferta!”" x={0} y={190} size={64} color={C.red} draw={prog(f, T(20, 'gotową') - 4, 10)} seed={5570} />}
 				</G>

@@ -23,19 +23,19 @@ const R0: NR = ({f, l}) => {
 			<G x={W / 2} y={FL} s={pk(f, T(0, 'prezesem') - 6) * (v ? 0.85 : 1)}>
 				<Adult look={CEO} mood="neutral" />
 			</G>
-			<FText text="nowy prezes" x={W / 2} y={v ? 560 : 260} size={60} fill={P.slate} opacity={live(f, T(0, 'prezesem') - 4, T(1) - 2, 8)} />
+			<FText text="nowy prezes" x={v ? 660 : W / 2} y={v ? 590 : 260} size={60} fill={P.slate} opacity={live(f, T(0, 'prezesem') - 4, T(1) - 2, 8)} />
 			{f >= T(1) - 4 && (
 				<G x={v ? 300 : 560} y={v ? 600 : 360} s={pk(f, T(1) - 4) * (v ? 0.75 : 1)}>
 					<Tag text="35 lat" w={220} color={P.gold} />
 				</G>
 			)}
 			{f >= T(1, 'rodziny') - 4 && (
-				<G x={v ? 780 : 1360} y={v ? 600 : 360} s={pk(f, T(1, 'rodziny') - 4) * (v ? 0.75 : 1)}>
+				<G x={v ? 800 : 1360} y={v ? 600 : 360} s={pk(f, T(1, 'rodziny') - 4) * (v ? 0.75 : 1)}>
 					<Tag text="spoza rodziny" w={320} color={P.slate} />
 				</G>
 			)}
 			{f >= T(2, 'doradcą') - 4 && (
-				<G x={v ? 540 : 1360} y={v ? 470 : 200} s={pk(f, T(2, 'doradcą') - 4) * (v ? 0.75 : 1)}>
+				<G x={v ? 730 : 1360} y={v ? 460 : 200} s={pk(f, T(2, 'doradcą') - 4) * (v ? 0.7 : 1)}>
 					<Tag text="wcześniej: doradca" w={400} color={P.slate} />
 				</G>
 			)}
@@ -57,9 +57,9 @@ const R1: NR = ({f, l}) => {
 			<G x={v ? 700 : 1280} y={v ? 980 : 720} s={pk(f, burn - 8) * (v ? 0.8 : 1)}>
 				<Rig w={420} f={f} fire={prog(f, burn - 2, 14)} />
 			</G>
-			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 340 : 150} size={v ? 48 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
+			{f >= burn - 4 && <FText text="„stoimy na płonącej platformie”" x={W / 2} y={v ? 450 : 150} size={v ? 46 : 68} fill={LRED} opacity={prog(f, burn - 4, 8)} />}
 			{f >= T(4) - 4 && (
-				<G x={v ? 540 : 900} y={v ? 420 : 300} s={pk(f, T(4) - 4) * (v ? 0.7 : 1)}>
+				<G x={v ? 540 : 860} y={v ? 500 : 270} s={pk(f, T(4) - 4) * (v ? 0.7 : 1)}>
 					<Tag text="kończą się pieniądze" w={440} color={P.red} />
 				</G>
 			)}
@@ -82,20 +82,25 @@ const R2: NR = ({f, l}) => {
 		<g>
 			<Room w={W} h={l.H} floor={FL} tone="#E4DACB" />
 			<FloorDeco l={l} />
-			{f < cut + 30 && f >= T(5) - 4 && <FText text="brzmi prosto, boli" x={W / 2} y={v ? 600 : 300} size={v ? 60 : 80} fill={P.navy} opacity={live(f, T(5) - 4, cut + 20, 8)} />}
+			{f < cut + 24 && (
+				<G x={v ? 540 : 960} y={FL} s={pk(f, T(5) - 8) * (v ? 0.8 : 1)}>
+					<Adult look={CEO} mood="neutral" armR={f >= cut ? 80 : 8} armL={f >= cut ? 80 : 8} />
+				</G>
+			)}
+			{f < cut + 30 && f >= T(5) - 4 && <FText text="brzmi prosto, boli" x={W / 2} y={v ? 480 : 170} size={v ? 60 : 80} fill={P.navy} opacity={live(f, T(5) - 4, cut + 20, 8)} />}
 			{f >= cut - 4 && f < cut + 30 && (
 				<line x1={v ? 120 : 200} y1={(v ? 600 : 300) + 30} x2={(v ? 120 : 200) + (W - (v ? 240 : 400)) * prog(f, cut - 2, 10)} y2={(v ? 600 : 300) - 30} stroke={LRED} strokeWidth={16} strokeLinecap="round" />
 			)}
 			{f >= cut - 2 && f < cut + 30 && <FText text="cięcia" x={W / 2} y={v ? 470 : 160} size={110} fill={LRED} opacity={prog(f, cut - 2, 6)} />}
-			{f >= park - 6 && f < half - 6 && (
-				<G x={(v ? 330 : 520) + parkOut * (v ? 900 : 1600)} y={v ? 700 : 400} s={pk(f, park - 6) * (v ? 0.7 : 1)} o={1 - parkOut}>
+			{f >= T(7) && f < half - 6 && (
+				<G x={(v ? 540 : 560) + parkOut * (v ? 900 : 1600)} y={v ? 700 : 400} s={pk(f, T(7)) * (v ? 0.8 : 1.3)} o={1 - parkOut}>
 					<Sign text="parki Legoland" w={420} fill={LYEL} />
 					<FText text="większość udziałów sprzedana" x={0} y={100} size={42} fill={P.navy} />
 				</G>
 			)}
-			{f >= proj - 6 && f < half - 6 &&
+			{f >= T(8) - 2 && f < half - 6 &&
 				['gry', 'ubrania', 'telewizja'].map((t, k) => (
-					<G key={k} x={(v ? 320 : 700) + k * (v ? 220 : 300)} y={v ? 950 : 640} s={pk(f, proj - 6 + k * 4) * (v ? 0.8 : 1)}>
+					<G key={k} x={(v ? 320 : 700) + k * (v ? 220 : 340)} y={v ? 900 : 560} s={pk(f, T(8) - 2 + k * 4) * (v ? 0.9 : 1.35)}>
 						<rect x={-110} y={-50} width={220} height={100} rx={14} fill={P.white} stroke={P.navy} strokeWidth={5} />
 						<FText text={t} x={0} y={16} size={44} fill={P.slate} />
 						<line x1={-100} y1={-40} x2={100} y2={40} stroke={LRED} strokeWidth={10} strokeLinecap="round" opacity={prog(f, proj + 4 + k * 4, 6)} />
@@ -113,7 +118,7 @@ const R2: NR = ({f, l}) => {
 				</g>
 			)}
 			{f >= rule - 6 && (
-				<G x={W / 2} y={v ? 1000 : 170} s={pk(f, rule - 6) * (v ? 0.7 : 1)}>
+				<G x={W / 2} y={v ? 1000 : 170} s={pk(f, rule - 6) * (v ? 0.62 : 1)}>
 					<Tag text="nowy element tylko, gdy naprawdę potrzebny" w={760} color={P.green} />
 				</G>
 			)}
@@ -157,7 +162,7 @@ const R4: NR = ({f, l}) => {
 			<line x1={v ? 160 : 400} y1={base} x2={v ? 920 : 1520} y2={base} stroke={P.navy} strokeWidth={6} />
 			<rect x={xa - 90} y={base} width={180} height={hm * a} fill={P.red} stroke={P.navy} strokeWidth={6} />
 			<FText text="2004" x={xa} y={v ? base - 30 : base - 30} size={56} fill={P.navy} opacity={prog(f, T(12) - 4, 8)} />
-			{a > 0 && <FText text="prawie −2 mld koron" x={xa} y={v ? base - 90 : base + hm * a + 60} size={v ? 36 : 50} fill={P.red} />}
+			{a > 0 && <FText text="prawie −2 mld koron" x={xa + (v ? 30 : 0)} y={v ? base - 90 : base + hm * a + 60} size={v ? 36 : 50} fill={P.red} />}
 			{f >= T(13) - 6 && <FText text="2005" x={xb} y={base + 60} size={56} fill={P.navy} opacity={prog(f, T(13) - 6, 8)} />}
 			<rect x={xb - 90} y={base - hm * 0.26 * b} width={180} height={hm * 0.26 * b} fill={LGRN} stroke={P.navy} strokeWidth={6} />
 			{b > 0 && <FText text="ponad +500 mln koron" x={xb} y={base - hm * 0.26 * b - 30} size={v ? 34 : 50} fill={LGRN} />}
@@ -173,17 +178,17 @@ const R4: NR = ({f, l}) => {
 const ROOMS = [R0, R1, R2, R3, R4];
 const keysFor = (v: boolean): CK[] => [
 	kk(v, 0, 0, [0, -40, 1.06], [0, -40, 1.2]),
-	kk(v, T(3) - 12, 0, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(3) + 14, 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(5) - 12, 1, [0, -20, 1.04], [0, -20, 1.18]),
-	kk(v, T(5) + 14, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(11) - 12, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(11) + 14, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(12) - 12, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(12) + 14, 4, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(3) - 6, 0, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(3) + 7, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(5) - 6, 1, [0, -20, 1.04], [0, -20, 1.18]),
+	kk(v, T(5) + 7, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(11) - 6, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(11) + 7, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(12) - 6, v ? 2 : 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(12) + 7, 4, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, END, 4, [0, -40, 1.06], [0, -40, 1.22]),
 ];
-const DIPS: [number, number, number][] = [T(3), T(5), T(11), T(12)].map((b) => [b - 12, b + 14, 0.1]);
+const DIPS: [number, number, number][] = [T(3), T(5), T(11), T(12)].map((b) => [b - 6, b + 7, 0.08]);
 const HITS: Hit[] = [T(3, 'płonącej'), T(6), T(9, 'połowę'), T(13, '2005')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.6}));
 const KH = keysFor(false);
 const KV = keysFor(true);

@@ -4,7 +4,7 @@ import {LINES} from './nz3.gen';
 import {
 	C, Rough, Txt, G, makeT, pk, swing, prog, pv, on, shots, hitsAt, Stage, Hero, Other, Aha, ExpCard, MarkTitle, Stamp, Floor, Thought, Bar, Say,
 	CutShort, keepFrom, keepLen, RW, GREY, LIGHT, SC, FPS, WithCard, type Shot, House, Win, Btn, Clock, Bill,
-	VHead, TrickCard, ShortWithCta, Coin, CanBox,
+	VHead, TrickCard, ShortWithCta, Coin, CanBox, Asker, RecTitle,
 } from './zkit';
 
 const T = makeT(LINES);
@@ -38,9 +38,9 @@ const R1: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 				<ExpCard year="1976" who="Robert Cialdini, David Schroeder" f={f} a={card} out={T(2) - 4} w={700} />
 			</G>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
-			{f >= door - 8 &&
+			{f >= T(1) - 2 &&
 				[0, 1, 2, 3].map((k) => (
-					<House key={k} x={pv(v, 520 + k * 300, 560 + k * 270)} y={pv(v, FL, 1060)} s={pv(v, 2.4, 1.9) * pk(f, door - 8 + k * 4)} lit={f >= T(2) && k % 2 === 1} />
+					<House key={k} x={pv(v, 520 + k * 300, 560 + k * 270)} y={pv(v, FL, 1060)} s={pv(v, 2.4, 1.9) * pk(f, T(1) - 2 + k * 5)} lit={f >= T(2) && k % 2 === 1} />
 				))}
 			{f >= door && (
 				<Other x={hx} y={pv(v, FL, 1060)} s={pv(v, 1.1, 0.85)} seed={5410} walk={f < walkA + 70 ? f : undefined} arms="hold" mood="smile">
@@ -68,6 +68,23 @@ const R2: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<Rough shape={{t: 'line', x1: pv(v, 380, 470), y1: base, x2: pv(v, 1540, 1450), y2: base}} o={{strokeWidth: 6}} seed={5420} />
+			{[0, 1].map((k) => (
+				<Asker key={k} f={f} from={T(4) - 14 + k * 8} to={(k ? T(5, '50%') : T(4, '28,6%')) - 8} x={k ? xb : xa} y={base} s={pv(v, 1.4, 1)} seed={6000 + k * 12} hair={k ? 'long' : undefined}>
+					<G x={92} y={-140} s={0.36}>
+						<CanBox label="datki" seed={6040 + k * 5} />
+					</G>
+				</Asker>
+			))}
+			{f >= T(4) + 6 && f < T(5) && (
+				<G x={xa} y={pv(v, 330, 380)} s={pk(f, T(4) + 6) * pv(v, 1, 0.75)}>
+					<Say x={0} y={0} text="wesprze pan?" size={62} tx={0} ty={110} seed={6060} />
+				</G>
+			)}
+			{f >= T(5) - 6 && f < T(6) - 4 && (
+				<G x={xb} y={pv(v, 330, 380)} s={pk(f, T(5) - 6) * pv(v, 1, 0.75)}>
+					<Say x={0} y={0} text="…nawet grosz" size={62} tx={0} ty={110} color={C.red} seed={6063} />
+				</G>
+			)}
 			<Bar x={xa} base={base} v={28.6} label="28,6%" f={f} a={T(4, '28,6%') - 6} hMax={pv(v, 600, 480)} color={LIGHT} under="zwykła prośba" seed={5421} />
 			<Bar x={xb} base={base} v={50} f={f} a={T(5, '50%') - 6} hMax={pv(v, 600, 480)} color={Y} under="+ nawet grosz" seed={5424} />
 			{f >= T(6) - 2 && (
@@ -136,10 +153,10 @@ const R4: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<MarkTitle text="uprawomocnienie małych datków" x={960} y={pv(v, 190, 160)} f={f} a={T(13, 'uprawomocnienie')} size={pv(v, 90, 58)} seed={5460} />
-			{f >= norm - 6 && (
-				<G x={960} y={pv(v, 430, 450)} s={pk(f, norm - 6) * pv(v, 1, 0.8)}>
+			{f >= T(13) - 10 && (
+				<G x={f >= norm - 6 ? 960 - 60 : 960} y={pv(v, 430, 450)} s={(f >= norm - 6 ? pk(f, norm - 6) * 1.2 : pk(f, T(13) - 10) * 2.4) * pv(v, 1, 0.8)}>
 					<Coin d={90} text="1 gr" seed={5461} />
-					<Txt text="= normalne" x={80} y={20} size={70} anchor="start" seed={5462} />
+					{f >= norm - 6 && <Txt text="= normalne" x={80} y={20} size={70} anchor="start" seed={5462} />}
 				</G>
 			)}
 			{f >= odm - 6 && <Txt text="odmowa = nierozsądna" x={960} y={pv(v, 590, 600)} size={pv(v, 76, 66)} color={C.red} draw={prog(f, odm - 6, 14)} seed={5463} />}
@@ -189,6 +206,7 @@ const R6: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={hy} />
 			{(f < q - 2 || f > ahaEnd) && <Hero x={hx} y={hy} s={pv(v, 1.3, 0.95)} seed={540} mood={f >= T(20) ? 'smile' : 'flat'} arms={f >= ask ? 'point' : 'down'} />}
+			<RecTitle f={f} a={T(18) - 6} b={b - 1} v={v} />
 			<Aha x={hx} y={hy} s={pv(v, 1.3, 0.95)} a={q} b={b} until={ahaEnd} />
 			{f >= ask - 6 && (
 				<G x={pv(v, 1180, 960)} y={pv(v, 300, 300)} s={pk(f, ask - 6) * pv(v, 1, 0.8)}>

@@ -1,17 +1,17 @@
-0 0.0 0.98 *5 zdań.
-1 1.21 1.58 Bo.
-2 1.79 2.7 Ale nie musisz.
-3 2.85 4.13 Nawet grosz pomoże.
-4 4.28 6.0 *300 groszy, to okazja.
-5 6.21 7.62 I ale to nie wszystko.
-6 7.83 12.07 Każde z nich działa w tej samej chwili: zanim zdążysz pomyśleć.
-7 12.26 15.74 Dlatego przeciwko wszystkim pięciu działa jedna prosta rzecz.
-8 15.96 16.64 Pauza.
-9 16.85 19.25 Kilka sekund, zanim powiesz tak.
-10 19.45 25.47 W tym czasie zadaj sobie pytanie: czy zgodziłbym się, gdyby ktoś poprosił mnie wprost, bez tych słów?
-11 25.98 27.41 Jeśli tak, zgódź się.
-12 27.62 29.77 Jeśli nie, masz prawo odmówić.
-13 29.98 31.98 Które z tych zdań słyszysz najczęściej?
-14 32.45 33.62 Napisz w komentarzu.
-15 33.81 40.53 A jeśli chcesz wiedzieć, jak sklepy internetowe sprawiają, że płacisz więcej, obejrzyj film o pięciu sztuczkach przy kasie.
-dur 40.455542
+0 0.07 0.73 *5 zdań.
+1 0.91 1.25 Bo.
+2 1.39 2.08 Ale nie musisz.
+3 2.19 3.32 Nawet grosz pomoże.
+4 3.35 5.07 *300 groszy, to okazja.
+5 5.11 6.56 I ale to nie wszystko.
+6 6.58 9.8 Każde z nich działa w tej samej chwili: zanim zdążysz pomyśleć.
+7 9.84 13.0 Dlatego przeciwko wszystkim pięciu działa jedna prosta rzecz.
+8 13.04 13.77 Pauza.
+9 13.8 16.06 Kilka sekund, zanim powiesz tak.
+10 16.1 21.21 W tym czasie zadaj sobie pytanie: czy zgodziłbym się, gdyby ktoś poprosił mnie wprost, bez tych słów?
+11 21.25 22.67 Jeśli tak, zgódź się.
+12 22.71 24.76 Jeśli nie, masz prawo odmówić.
+13 24.8 26.63 Które z tych zdań słyszysz najczęściej?
+14 26.67 27.81 Napisz w komentarzu.
+15 27.85 33.57 A jeśli chcesz wiedzieć, jak sklepy internetowe sprawiają, że płacisz więcej, obejrzyj film o pięciu sztuczkach przy kasie.
+dur 33.499125

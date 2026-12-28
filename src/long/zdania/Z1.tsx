@@ -4,7 +4,7 @@ import {LINES} from './nz1.gen';
 import {
 	C, Rough, Txt, G, makeT, pk, swing, prog, pv, on, shots, hitsAt, Stage, Hero, Other, Aha, ExpCard, Stamp, Floor, Thought, Bar, Say,
 	CutShort, keepFrom, keepLen, RW, GREY, LIGHT, SC, FPS, WithCard, type Shot,
-	VHead, TrickCard, ShortWithCta, Copier, Sheet,
+	VHead, TrickCard, ShortWithCta, Copier, Sheet, Asker, RecTitle,
 } from './zkit';
 
 const T = makeT(LINES);
@@ -18,7 +18,10 @@ const R0: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const p = pk(f, bo - 4);
 	return (
 		<g>
-			<Txt text="pierwsze słowo" x={960} y={pv(v, 200, 220)} size={pv(v, 90, 80)} color={GREY} draw={prog(f, 2, 14)} seed={5100} />
+			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
+			<Other x={pv(v, 400, 590)} y={pv(v, FL, 1060)} s={pv(v, 1.35, 0.9)} seed={5104} arms="reach" mood="smile" hair="long" />
+			<Hero x={pv(v, 1540, 1330)} y={pv(v, FL, 1060)} s={pv(v, 1.35, 0.9)} seed={540} mood={f >= bo ? 'wow' : 'flat'} arms="down" look={-0.6} />
+			<Txt text="pierwsze słowo" x={960} y={pv(v, 200, 220)} size={pv(v, 90, 80)} color={GREY} draw={prog(f, -8, 12)} seed={5100} />
 			{f >= bo - 4 && (
 				<G x={960} y={pv(v, 560, 600)} s={p * pv(v, 1.5, 1.3)} r={swing(f, bo, 6)}>
 					<Rough shape={{t: 'path', d: 'M -200 -150 L 200 -150 L 200 90 L 20 90 L -70 170 L -60 90 L -200 90 Z'}} o={{fill: Y, fillStyle: 'hachure', hachureGap: 12, strokeWidth: 9}} seed={5101} />
@@ -33,24 +36,26 @@ const R0: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 // ---------- pokój 1: biblioteka, kolejka do ksero ----------
 const R1: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const card = T(1, '1978');
-	const lib = T(1, 'kserokopiarce');
+	const lib = T(1) + 6;
+	const place = T(1, 'bibliotece');
+	const first = T(1, 'zrobiła');
 	const come = T(2, 'Ktoś');
 	const ask = T(2, 'prosił');
 	const walk = f >= come && f < come + 70;
 	const ox = pv(v, 1620, 1380) - Math.min(1, Math.max(0, f - come) / 70) * pv(v, 360, 200);
 	return (
 		<g>
-			<G x={pv(v, 1200, 960)} y={pv(v, 230, 160)} s={pv(v, 0.9, 0.75)}>
-				<ExpCard year="1978" who="Ellen Langer, Arthur Blank, Benzion Chanowitz" f={f} a={card} out={come - 4} w={760} />
+			<G x={pv(v, 1200, 960)} y={pv(v, 250, 180)} s={pv(v, 0.9, 0.75)}>
+				<ExpCard year="1978" who="Ellen Langer, Arthur Blank, Benzion Chanowitz" f={f} a={card} out={come - 4} w={960} />
 			</G>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
 			{f >= lib - 8 && (
 				<G x={pv(v, 560, 640)} y={pv(v, FL, 1060)} s={pk(f, lib - 8) * pv(v, 1, 0.8)}>
 					<Copier flash={Math.max(0, Math.sin(f / 4)) * prog(f, lib, 6)} />
-					<Txt text="biblioteka, Nowy Jork" x={0} y={70} size={46} color={GREY} seed={5110} />
+					{f >= place - 4 && <Txt text="biblioteka, Nowy Jork" x={0} y={70} size={56} color={GREY} draw={prog(f, place - 4, 10)} seed={5110} />}
 				</G>
 			)}
-			{f >= come - 10 && <Hero x={pv(v, 880, 860)} y={pv(v, FL, 1060)} s={pv(v, 1.2, 0.9)} seed={540} mood="flat" arms="hold" look={-0.6} />}
+			{f >= first && <Hero walk={f < first + 24 ? f : undefined} x={pv(v, 880, 860) + (1 - prog(f, first, 24)) * pv(v, 700, 500)} y={pv(v, FL, 1060)} s={pv(v, 1.2, 0.9)} seed={540} mood="flat" arms="hold" look={-0.6} />}
 			{f >= come - 10 && (
 				<Other x={ox} y={pv(v, FL, 1060)} s={pv(v, 1.15, 0.85)} seed={5115} walk={walk ? f : undefined} flip arms={f >= ask ? 'reach' : 'hold'} hair="long" mood="smile">
 					<G x={-90} y={-170}>
@@ -76,27 +81,34 @@ const R2: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Rough shape={{t: 'line', x1: pv(v, 260, 440), y1: base, x2: pv(v, 1660, 1480), y2: base}} o={{strokeWidth: 6}} seed={5120} />
 			{[0, 1, 2].map((k) =>
-				f >= sayA[k] ? (
+				f >= sayA[k] && f < (k === 2 ? T(9, '93%') - 8 : T(9)) ? (
 					<G key={k} x={pv(v, xs[k], [700, 960, 1180][k])} y={pv(v, [180, 180, 330][k], 140 + k * 110)} s={pk(f, sayA[k]) * pv(v, 1, 0.82)}>
 						<Say x={0} y={0} text={said[k]} size={pv(v, 52, 50)} tx={0} ty={100} color={k === 2 ? C.red : C.ink} seed={5121 + k * 3} />
 					</G>
 				) : null,
 			)}
+			{[0, 1, 2].map((k) => (
+				<Asker key={k} f={f} from={sayA[k]} to={a[k] - 8} x={xs[k]} y={base} s={pv(v, 1.25, 0.95)} seed={5900 + k * 9} hair={k === 1 ? 'long' : k === 2 ? 'bun' : undefined}>
+					<G x={95} y={-170}>
+						<Sheet w={66} seed={5907 + k * 9} />
+					</G>
+				</Asker>
+			))}
 			{[60, 94, 93].map((val, k) => (
 				<Bar key={k} x={xs[k]} base={base} v={val} f={f} a={a[k] - 6} hMax={pv(v, 500, 420)} color={k === 0 ? LIGHT : k === 1 ? SC[1] : Y} under={['bez powodu', 'prawdziwy powód', 'pusty powód'][k]} seed={5130 + k * 3} />
 			))}
 			{f >= none - 2 && f < T(9) + 4 && (
-				<G x={xs[2]} y={pv(v, 520, 640)} s={pk(f, none - 2)}>
+				<G x={pv(v, xs[2] + 20, xs[2])} y={pv(v, base - 90, base - 70)} s={pk(f, none - 2)}>
 					<Stamp text="żaden powód" rot={-8} s={pv(v, 0.9, 0.8)} />
 				</G>
 			)}
 			{f >= same - 4 && (
-				<G x={(xs[1] + xs[2]) / 2} y={pv(v, 380, 600)} s={pk(f, same - 4)}>
+				<G x={(xs[1] + xs[2]) / 2} y={pv(v, 330, 480)} s={pk(f, same - 4)}>
 					<Txt text="≈" x={0} y={0} size={170} color={C.red} seed={5140} />
 				</G>
 			)}
 			{f >= T(11, 'bo') - 4 && (
-				<G x={xs[2]} y={pv(v, 300, 460)} s={pk(f, T(11, 'bo') - 4)} r={swing(f, T(11, 'bo'), 8)}>
+				<G x={xs[2]} y={pv(v, 250, 420)} s={pk(f, T(11, 'bo') - 4)} r={swing(f, T(11, 'bo'), 8)}>
 					<Rough shape={{t: 'circle', cx: 0, cy: 0, d: 170}} o={{fill: Y, fillStyle: 'solid', strokeWidth: 7}} seed={5141} />
 					<Txt text="bo" x={0} y={30} size={110} color={C.red} seed={5142} />
 				</G>
@@ -112,29 +124,32 @@ const R3: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	const base = pv(v, 940, 1000);
 	const xa = pv(v, 660, 720);
 	const xb = pv(v, 1260, 1200);
-	const n = Math.floor(20 * prog(f, big - 6, 30));
+	const n = Math.min(20, 1 + Math.floor(19 * prog(f, T(13, 'duża'), Math.max(20, big - T(13, 'duża')))));
 	const ear = T(15, 'Przy');
 	return (
 		<g>
 			<Txt text="drugi wynik" x={960} y={pv(v, 150, 120)} size={pv(v, 80, 70)} color={GREY} draw={prog(f, T(12) + 4, 14)} seed={5150} />
 			{f < ear && (
-				<G x={960} y={pv(v, 600, 560)} s={pv(v, 1, 0.8)}>
+				<G x={960 - prog(f, stop - 6, 12) * 60} y={pv(v, 620, 580) + prog(f, stop - 6, 12) * -200} s={pv(v, 1.35, 1) * (1 - 0.35 * prog(f, stop - 6, 12))}>
 					{Array.from({length: n}, (_, k) => (
-						<G key={k} x={(k % 2 ? 6 : -6) + Math.sin(k) * 10} y={-k * 12}>
+						<G key={k} x={(k % 2 ? 6 : -6) + Math.sin(k) * 10} y={-k * 9}>
 							<Sheet w={150} seed={5151 + k} lines={2} />
 						</G>
 					))}
-					{n > 0 && <Txt text={`${n} stron`} x={220} y={0} size={70} color={C.red} anchor="start" seed={5175} />}
+					{f < T(13, 'duża') && <Txt text="mała prośba: 93%" x={0} y={-170} size={90} color={SC[3]} draw={prog(f, T(12) - 4, 12)} seed={5174} />}
+					{f >= T(13, 'duża') && n > 1 && <Txt text={`${n} ${n < 5 ? 'strony' : 'stron'}`} x={150} y={-40} size={96} color={C.red} anchor="start" seed={5175} />}
 				</G>
 			)}
 			{f >= stop - 6 && f < ear && (
 				<g>
 					<Rough shape={{t: 'line', x1: pv(v, 380, 470), y1: base, x2: pv(v, 1540, 1450), y2: base}} o={{strokeWidth: 6}} seed={5176} />
+					<Asker f={f} from={stop - 6} to={T(14, '24%') - 8} x={xa} y={base} s={pv(v, 1.2, 0.95)} seed={5930} />
+					<Asker f={f} from={stop} to={T(14, 'dokładnie') - 8} x={xb} y={base} s={pv(v, 1.2, 0.95)} seed={5940} hair="bun" />
 					<Bar x={xa} base={base} v={24} f={f} a={T(14, '24%') - 6} hMax={pv(v, 500, 420)} color={LIGHT} under="bez powodu" seed={5177} />
 					<Bar x={xb} base={base} v={24} f={f} a={T(14, 'dokładnie') - 6} hMax={pv(v, 500, 420)} color={Y} under="pusty powód" seed={5180} />
 				</g>
 			)}
-			{f >= ear - 10 && (
+			{f >= ear - 1 && (
 				<g>
 					<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
 					<Hero x={pv(v, 620, 960)} y={pv(v, FL, 1060)} s={pv(v, 1.35, 1)} seed={540} mood="flat" arms="down" look={0.4} />
@@ -170,7 +185,7 @@ const R4: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 					<Say x={0} y={0} text="załatwmy to dziś, bo tak będzie lepiej" size={56} tx={180} ty={110} seed={5195} />
 				</G>
 			)}
-			{f >= T(17, 'wszędzie') - 4 && <Txt text="na co dzień" x={960} y={pv(v, 110, 120)} size={70} color={GREY} draw={prog(f, T(17, 'wszędzie') - 4, 12)} seed={5199} />}
+			{f >= T(17) - 4 && <Txt text="na co dzień" x={960} y={pv(v, 110, 120)} size={70} color={GREY} draw={prog(f, T(17) - 2, 10)} seed={5199} />}
 			{f >= real - 4 && (
 				<G x={pv(v, 1060, 960)} y={pv(v, 680, 700)} s={pk(f, real - 4) * pv(v, 1, 0.8)}>
 					<Txt text="po „bo”: powód" x={0} y={0} size={72} color={SC[3]} seed={5200} />
@@ -194,6 +209,7 @@ const R5: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={hy} />
 			{(f < q - 2 || f > ahaEnd) && <Hero x={hx} y={hy} s={pv(v, 1.3, 0.95)} seed={540} mood={f >= T(24) ? 'smile' : 'flat'} arms={f >= stop ? 'point' : 'down'} />}
+			<RecTitle f={f} a={T(22) - 6} b={b - 1} v={v} />
 			<Aha x={hx} y={hy} s={pv(v, 1.3, 0.95)} a={q} b={b} until={ahaEnd} />
 			{f >= b && (
 				<G x={pv(v, 1220, 960)} y={pv(v, 330, 300)} s={pk(f, b) * pv(v, 1, 0.8)}>
@@ -226,7 +242,7 @@ const SHOTS = (v: boolean): Shot[] => [
 	[T(1) + 2, 1, [0, 0, 1.0], [0, 0, 1.0], 14],
 	[T(2, 'prosił') + 4, 1, [140, 40, 1.08], [60, 60, 1.04], 24],
 	[T(3) + 2, 2, [0, 0, 1.0], [0, 0, 1.0], 14],
-	[T(6) + 4, 2, [240, 40, 1.08], [0, 0, 1.0], 24],
+	[T(6) + 4, 2, [100, 20, 1.04], [0, 0, 1.0], 24],
 	[T(10) + 4, 2, [0, 0, 1.0], [0, 0, 1.0], 20],
 	[T(12) + 2, 3, [0, 0, 1.0], [0, 0, 1.0], 14],
 	[T(15) + 2, 3, [0, 20, 1.04], [0, 0, 1.02], 18],

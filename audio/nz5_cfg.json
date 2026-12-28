@@ -3,37 +3,8 @@
  "words": "audio/nz5_words.json",
  "wav": "public/nz5_vo.wav",
  "ts": "src/long/zdania/nz5.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   2.52,
-   0.3
-  ],
-  [
-   16.04,
-   0.3
-  ],
-  [
-   26.24,
-   0.3
-  ],
-  [
-   39.3,
-   0.3
-  ],
-  [
-   49.68,
-   0.3
-  ],
-  [
-   65.56,
-   0.3
-  ],
-  [
-   71.22,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "tysiąc dziewięćset osiemdziesiątym szóstym",
@@ -62,6 +33,5 @@
   "73%",
   "40%",
   "5"
- ],
- "gap": 0.22
+ ]
 }

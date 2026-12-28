@@ -52,7 +52,7 @@ const R0: NR = ({f, l}) => {
 			{f >= crisis - 4 && (
 				<G x={v ? 600 : 1450} y={v ? 640 : 300} s={pk(f, crisis - 4) * (v ? 0.8 : 1)}>
 					<Tag text="wielki kryzys" w={360} color={P.red} />
-					{f >= T(3, 'pieniędzy') - 4 && <FText text="brak pieniędzy na meble" x={0} y={110} size={v ? 46 : 50} fill={P.navy} opacity={prog(f, T(3, 'pieniędzy') - 4, 8)} />}
+					{f >= T(3, 'pieniędzy') - 4 && <FText text="brak pieniędzy na meble" x={0} y={175} size={v ? 46 : 50} fill={P.navy} opacity={prog(f, T(3, 'pieniędzy') - 4, 8)} />}
 				</G>
 			)}
 		</g>
@@ -102,7 +102,7 @@ const R1: NR = ({f, l}) => {
 			)}
 			{f >= T(5, 'drewniane') - 4 && f < toys[0] && <FText text="drewniane zabawki" x={v ? 640 : 1200} y={v ? 600 : 300} size={70} fill={P.green} opacity={prog(f, T(5, 'drewniane') - 4, 8)} />}
 			{f >= T(7) - 4 && (
-				<G x={v ? 540 : 1300} y={v ? 420 : 250} s={pk(f, T(7) - 4) * (v ? 0.85 : 1)}>
+				<G x={v ? 540 : 1300} y={v ? 400 : 200} s={pk(f, T(7) - 4) * (v ? 0.85 : 1)}>
 					<Tag text="brak gotówki" w={340} color={P.slate} />
 					{f >= food - 6 && (
 						<G x={0} y={130} s={pk(f, food - 6)}>
@@ -192,6 +192,18 @@ const R3: NR = ({f, l}) => {
 			<G x={W / 2} y={v ? 450 : 170} s={pk(f, T(14) - 4) * (v ? 0.8 : 1)}>
 				<YearFlip to="1934" w={200} />
 			</G>
+			{f < leg + 14 && (
+				<G x={W / 2} y={FL} s={pk(f, T(14) - 8) * (v ? 0.8 : 1) * (1 - prog(f, leg - 2, 12))}>
+					<G x={v ? -190 : -330}>
+						<Adult look={OLE} mood="smile" talk armR={50} />
+					</G>
+					{[0, 1, 2].map((k) => (
+						<G key={k} x={(v ? 60 : 60) + k * (v ? 150 : 230)} y={-60 - Math.abs(Math.sin(f / 7 + k)) * 30} s={pk(f, T(14) + 4 + k * 6)}>
+							<Duck w={v ? 140 : 200} />
+						</G>
+					))}
+				</G>
+			)}
 			{f >= leg - 6 && (
 				<g opacity={1 - merge}>
 					<FText text="leg" x={W / 2 - (v ? 170 : 220)} y={v ? 700 : 450} size={v ? 150 : 180} fill={LRED} opacity={prog(f, leg - 6, 8)} />
@@ -212,17 +224,17 @@ const ROOMS = [R0, R1, R2, R3];
 const keysFor = (v: boolean): CK[] => [
 	kk(v, 0, 0, [0, -40, 1.06], [0, -40, 1.2]),
 	kk(v, T(3) - 4, 0, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(4) - 12, 0, [200, -20, 1.04], [0, -20, 1.15]),
-	kk(v, T(4) + 14, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(4) - 6, 0, [200, -20, 1.04], [0, -20, 1.15]),
+	kk(v, T(4) + 7, 1, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, T(7) - 4, 1, [100, -40, 1.04], [0, -20, 1.18]),
-	kk(v, T(8) - 12, 1, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(8) + 14, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(8) - 6, 1, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(8) + 7, 2, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, T(11) + 10, 2, [0, -40, 1.05], [0, -40, 1.2]),
-	kk(v, T(14) - 12, 2, [0, -20, 1.0], [0, -20, 1.15]),
-	kk(v, T(14) + 14, 3, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(14) - 6, 2, [0, -20, 1.0], [0, -20, 1.15]),
+	kk(v, T(14) + 7, 3, [0, -20, 1.0], [0, -20, 1.15]),
 	kk(v, END, 3, [0, -40, 1.08], [0, -40, 1.22]),
 ];
-const DIPS: [number, number, number][] = [T(4), T(8), T(14)].map((b) => [b - 12, b + 14, 0.1]);
+const DIPS: [number, number, number][] = [T(4), T(8), T(14)].map((b) => [b - 6, b + 7, 0.08]);
 const HITS: Hit[] = [T(3, 'kryzys'), T(5, 'drewniane'), T(8, 'tylko'), T(12), T(16, 'LEGO')].map((t) => ({t: t / 30, kind: 'punch', amp: 0.5}));
 const KH = keysFor(false);
 const KV = keysFor(true);

@@ -3,13 +3,8 @@
  "words": "audio/lg4_words.json",
  "wav": "public/lg4_vo.wav",
  "ts": "src/long/lego/lg4.gen.ts",
- "tempo": 1.06,
- "cuts": [
-  [
-   5.94,
-   0.3
-  ]
- ],
+ "tempo": 1.15,
+ "cuts": [],
  "groups": [
   {
    "spoken": "tysiąc dziewięćset sześćdziesiątym czwartym",
@@ -33,6 +28,5 @@
   "1968",
   "ponad 600 000",
   "300 000"
- ],
- "gap": 0.22
+ ]
 }

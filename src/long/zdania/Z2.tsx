@@ -4,7 +4,7 @@ import {LINES} from './nz2.gen';
 import {
 	C, Rough, Txt, G, makeT, pk, swing, prog, pv, on, shots, hitsAt, Stage, Hero, Other, Aha, ExpCard, MarkTitle, Stamp, Floor, Thought, Bar, Say,
 	CutShort, keepFrom, keepLen, RW, GREY, LIGHT, SC, FPS, WithCard, type Shot, Padlock, Slider, Sign, Heart, Row, Dots,
-	VHead, TrickCard, ShortWithCta, Coin,
+	VHead, TrickCard, ShortWithCta, Coin, Asker, RecTitle, StudyCards,
 } from './zkit';
 
 const T = makeT(LINES);
@@ -42,6 +42,10 @@ const R1: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 					<Sign text="centrum handlowe" size={60} fill={SC[1]} />
 				</G>
 			)}
+			{f < ask - 8 &&
+				[0, 1, 2].map((k) => (
+					<Other key={k} x={960 + ((((k * 520 + f * 5) % 1500) - 750) * pv(v, 1, 0.66))} y={pv(v, FL, 1060)} s={pv(v, 1.1, 0.85)} seed={5330 + k * 9} walk={f + k * 6} arms="down" hair={k === 1 ? 'long' : k === 2 ? 'bun' : undefined} coat={k === 0} mood="smile" />
+				))}
 			{f >= ask - 8 && (
 				<g>
 					<Other x={pv(v, 720, 720)} y={pv(v, FL, 1060)} s={pv(v, 1.2, 0.9)} seed={5310} arms="reach" mood="smile" hair="bun" />
@@ -81,6 +85,21 @@ const R2: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<Rough shape={{t: 'line', x1: pv(v, 380, 470), y1: base, x2: pv(v, 1540, 1450), y2: base}} o={{strokeWidth: 6}} seed={5320} />
+			<Asker f={f} from={T(5) - 14} to={T(5, '10%') - 8} x={xa} y={base} s={pv(v, 1.4, 1)} seed={5970} hair="bun">
+				<G x={95} y={-170}>
+					<Coin d={56} text="?" seed={5978} />
+				</G>
+			</Asker>
+			<Asker f={f} from={T(5) + 2} to={T(6, 'prawie') - 8} x={xb} y={base} s={pv(v, 1.4, 1)} seed={5980} hair="bun">
+				<G x={95} y={-170}>
+					<Coin d={56} text="?" seed={5988} />
+				</G>
+			</Asker>
+			{f >= T(6) - 6 && f < more - 6 && (
+				<G x={xb} y={pv(v, 250, 330)} s={pk(f, T(6) - 6) * pv(v, 1, 0.8)}>
+					<Say x={0} y={0} text="…ale nie musisz" size={62} tx={0} ty={110} color={C.red} seed={5990} />
+				</G>
+			)}
 			<Bar x={xa} base={base} v={10} f={f} a={T(5, '10%') - 6} hMax={pv(v, 520, 420)} color={LIGHT} under="sama prośba" seed={5321} />
 			<Bar x={xb} base={base} v={47.5} label="prawie 48%" f={f} a={T(6, 'prawie') - 6} hMax={pv(v, 520, 420)} color={Y} under="+ ale nie musisz" seed={5324} />
 			{f >= more - 6 && pile(3, xa, more - 6)}
@@ -103,8 +122,9 @@ const R3: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={pv(v, FL, 1060)} />
+			{f < T(9) - 4 && <Hero x={pv(v, 760, 800)} y={pv(v, FL, 1060)} s={pv(v, 1.3, 0.95)} seed={540} mood="wow" arms="shrug" />}
 			{f < T(9) + 4 && (
-				<G x={960} y={pv(v, 520, 600)} s={pk(f, q - 2)} r={swing(f, q, 8)}>
+				<G x={pv(v, 1200, 1160)} y={pv(v, 520, 600)} s={pk(f, q - 2)} r={swing(f, q, 8)}>
 					<Txt text="?" x={0} y={110} size={320} color={C.blue} seed={5340} />
 				</G>
 			)}
@@ -139,10 +159,15 @@ const R4: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 	return (
 		<g>
 			<Txt text="kolejne badania" x={960} y={pv(v, 130, 120)} size={70} color={GREY} draw={prog(f, T(11) + 4, 14)} seed={5350} />
-			{f >= rev - 6 && f < care + 6 && (
-				<G x={pv(v, 520, 960)} y={pv(v, 360, 330)} s={pv(v, 0.9, 0.7) * pk(f, rev - 6)}>
+			{f < T(12) + 2 && (
+				<G x={960} y={pv(v, 540, 560)} s={pv(v, 1, 0.75)}>
+					<StudyCards f={f} a={T(11) - 8} />
+				</G>
+			)}
+			{f >= T(12) && f < care + 6 && (
+				<G x={pv(v, 520, 960)} y={pv(v, 500, 400)} s={pv(v, 1.05, 0.72) * pk(f, T(12))}>
 					<G x={-180} y={-180}>
-						<Dots n={42} cols={7} gap={60} r={20} col={(i) => (i < 42 ? SC[1] : LIGHT)} draw={prog(f, T(12, '42') - 4, 20)} />
+						<Dots n={42} cols={7} gap={60} r={20} col={(i) => (i < 42 ? SC[1] : LIGHT)} draw={prog(f, T(12) + 4, Math.max(20, T(12, '42') - T(12)))} />
 					</G>
 					<Txt text="przegląd z 2013 roku" x={0} y={-230} size={58} seed={5351} />
 					{f >= T(12, '42') - 4 && <Txt text="42 badania" x={0} y={250} size={66} color={C.red} seed={5352} />}
@@ -160,6 +185,9 @@ const R4: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 					<Txt text="nowsza analiza, 2021" x={0} y={-50} size={72} seed={5356} />
 					<Txt text="najlepsze badania: efekt słaby albo żaden" x={0} y={60} size={54} color={C.red} draw={prog(f, weak - 6, 16)} seed={5357} />
 				</G>
+			)}
+			{f >= care && f < weak && (
+				<Hero x={960} y={pv(v, 990, 1060)} s={pv(v, 1.05, 0.9)} seed={540} mood="flat" arms="shrug" look={Math.sin(f / 10)} />
 			)}
 			{f >= weak && (
 				<G x={960} y={pv(v, 800, 820)} s={pk(f, weak)}>
@@ -181,11 +209,14 @@ const R5: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Txt text="wiele wersji" x={960} y={pv(v, 130, 120)} size={70} color={GREY} draw={prog(f, T(16) + 2, 14)} seed={5360} />
 			{VER.map((t, k) =>
-				f >= a[k] - 4 ? (
-					<G key={k} x={pv(v, 760, 960)} y={pv(v, 280 + k * 150, 280 + k * 140)} s={pk(f, a[k] - 4) * pv(v, 1, 0.75)}>
-						<Say x={0} y={0} text={t} size={58} tx={-120} ty={110} seed={5361 + k * 3} />
+				f >= T(16) - 4 + k * 5 ? (
+					<G key={k} x={pv(v, 760, 960)} y={pv(v, 280 + k * 150, 280 + k * 140)} s={pk(f, f >= a[k] - 4 ? a[k] - 4 : T(16) - 4 + k * 5) * pv(v, 1, 0.75)}>
+						<Say x={0} y={0} w={f >= a[k] - 4 ? undefined : 260} text={f >= a[k] - 4 ? t : '…'} size={f >= a[k] - 4 ? 58 : 90} tx={-120} ty={110} seed={5361 + k * 3} />
 					</G>
 				) : null,
+			)}
+			{f >= T(16) - 6 && f < resp - 6 && (
+				<Hero x={pv(v, 1480, 1230)} y={pv(v, 940, 1080)} s={pv(v, 1.4, 0.9)} seed={540} mood={f >= T(18) ? 'smile' : 'flat'} arms={f >= T(17) ? 'shrug' : 'down'} look={-0.8} />
 			)}
 			{f >= resp - 4 && (
 				<G x={pv(v, 1500, 1260)} y={pv(v, 360, 820)} s={pk(f, resp - 4) * pv(v, 1, 0.7)}>
@@ -215,6 +246,7 @@ const R6: React.FC<{f: number; v: boolean}> = ({f, v}) => {
 		<g>
 			<Floor x0={pv(v, 200, 440)} x1={pv(v, 1720, 1480)} y={hy} />
 			{(f < q - 2 || f > ahaEnd) && <Hero x={hx} y={hy} s={pv(v, 1.3, 0.95)} seed={540} mood={f >= choice ? 'smile' : 'flat'} arms={f >= ask ? 'hips' : 'down'} />}
+			<RecTitle f={f} a={T(23) - 6} b={b - 1} v={v} />
 			<Aha x={hx} y={hy} s={pv(v, 1.3, 0.95)} a={q} b={b} until={ahaEnd} />
 			{f >= ask - 6 && (
 				<G x={pv(v, 1180, 960)} y={pv(v, 300, 300)} s={pk(f, ask - 6) * pv(v, 1, 0.8)}>

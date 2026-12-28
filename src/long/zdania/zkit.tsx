@@ -3,10 +3,13 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Sequence, delayRender, continueRender, useCurrentFrame} from 'remotion';
 import {C, Rough, Txt, Paper} from '../../kit/sketch';
-import {G, prog, pk, endOf, FPS, HW, HH, VW, VH, GREY, LIGHT, SC, Stage, Padlock, Gift} from '../manip/mkit';
+import {G, prog, pk, endOf, FPS, HW, HH, VW, VH, GREY, LIGHT, SC, Stage, Padlock, Gift, Other} from '../manip/mkit';
 import {LINES as CTA_LINES} from './nzcta.gen';
 
+import {shots as shots0, type Shot as Shot0} from '../manip/mkit';
 export * from '../placisz/pkit';
+// 28.12: przejazdy między ujęciami o 45% krótsze.
+export const shots = (v: boolean, list: Shot0[]) => shots0(v, list.map(([f, i, h, vv, d = 14]) => [f, i, h, vv, Math.max(6, Math.round(d * 0.55))] as Shot0));
 
 export const NAMES = ['„bo”', '„ale nie musisz”', '„nawet grosz pomoże”', '„300 groszy, to okazja”', '„ale to nie wszystko”'];
 
@@ -220,4 +223,41 @@ export const WithCard: React.FC<{card: React.ReactNode; children: React.ReactNod
 			{children}
 		</Sequence>
 	</AbsoluteFill>
+);
+
+// --- 28.12 (tempo): kadr zajęty od pierwszej klatki sceny ------------------------------------------------
+// Osoba, która prosi, stoi w miejscu słupka i „zamienia się” w niego, gdy pada liczba. y = linia podłogi.
+export const Asker: React.FC<{f: number; from: number; to: number; x: number; y: number; s?: number; seed?: number; hair?: 'long' | 'bun'; coat?: boolean; children?: React.ReactNode}> = ({f, from, to, x, y, s = 1.15, seed = 5900, hair, coat, children}) => {
+	if (f < from || f > to + 8) return null;
+	const out = 1 - prog(f, to, 7);
+	return (
+		<g transform={`translate(${x} ${y}) scale(${s * pk(f, from) * (0.4 + 0.6 * out)} ${s * pk(f, from) * out})`}>
+			<Other x={0} y={0} s={1} seed={seed} arms="reach" mood="smile" hair={hair} coat={coat} look={Math.sin(f / 9)}>
+				{children}
+			</Other>
+		</g>
+	);
+};
+// Napis „jak to rozpoznać?” obok metamorfozy.
+export const RecTitle: React.FC<{f: number; a: number; b: number; v: boolean}> = ({f, a, b, v}) => {
+	if (f < a || f > b) return null;
+	return (
+		<G x={v ? 960 : 1230} y={v ? 330 : 520} s={pk(f, a) * (v ? 0.8 : 1)} r={-3}>
+			<Txt text="jak to" x={0} y={-30} size={130} seed={5920} />
+			<Txt text="rozpoznać?" x={0} y={110} size={150} color={C.blue} seed={5921} />
+		</G>
+	);
+};
+// Karty badań wpadające jedna po drugiej; (0,0) = środek.
+export const StudyCards: React.FC<{f: number; a: number; n?: number}> = ({f, a, n = 6}) => (
+	<g>
+		{Array.from({length: n}, (_, k) => (
+			<G key={k} x={((k % 3) - 1) * 330} y={(Math.floor(k / 3) - 0.5) * 250} s={pk(f, a + k * 5)} r={((k * 7) % 5) - 2 + Math.sin(f / 12 + k) * 1.5}>
+				<Rough shape={{t: 'rect', x: -135, y: -95, w: 270, h: 190}} o={{fill: C.paper, fillStyle: 'solid', strokeWidth: 6}} seed={5930 + k} />
+				<Txt text="badanie" x={0} y={-25} size={56} color={GREY} seed={5940 + k} />
+				<Rough shape={{t: 'line', x1: -90, y1: 15, x2: 90, y2: 15}} o={{strokeWidth: 4, stroke: GREY}} seed={5950 + k} />
+				<Rough shape={{t: 'line', x1: -90, y1: 50, x2: 40, y2: 50}} o={{strokeWidth: 4, stroke: SC[k % 5]}} seed={5960 + k} />
+			</G>
+		))}
+	</g>
 );

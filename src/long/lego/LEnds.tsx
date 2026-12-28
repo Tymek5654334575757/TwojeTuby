@@ -142,7 +142,7 @@ export const LFinal: React.FC = () => (
 			const end = prog(f, T8(6) + 10, 16);
 			const many = live(f, T8(1) - 4, T8(3) + 10, 8);
 			const scatter = prog(f, T8(3) - 6, 20);
-			const one = prog(f, T8(3, 'klocek') - 6, 12);
+			const one = prog(f, T8(3) + 8, 12);
 			const breathe = Math.sin(f / 30) * 6;
 			const items = [0, 1, 2, 3, 4, 5, 6, 7];
 			return (
@@ -175,7 +175,7 @@ export const LFinal: React.FC = () => (
 									<Brick2 w={260} color={LRED} />
 								</G>
 							)}
-							{one > 0 && f < T8(4) && <FText text="jeden klocek, który pasuje do każdego" x={960} y={200} size={70} fill={P.navy} opacity={one} />}
+							{one > 0 && f < T8(4) && <FText text="jeden klocek, który pasuje do każdego" x={960} y={200} size={70} fill={P.navy} opacity={prog(f, T8(3, 'klocek') - 6, 8)} />}
 							{f >= T8(4) - 4 && (
 								<g>
 									<FText text="która firma powinna" x={960} y={200} size={80} fill={P.navy} opacity={prog(f, T8(4) - 4, 8)} />

@@ -1,17 +1,17 @@
-0 0.0 4.51 W *2004 roku prezesem zostaje Jørgen Vig Knudstorp.
-1 4.72 7.74 Ma *35 lat i nie należy do rodziny.
-2 7.94 10.74 Wcześniej był doradcą w firmie konsultingowej.
-3 10.94 15.6 Swoim pracownikom mówi wprost: stoimy na płonącej platformie.
-4 15.81 18.83 Kończą się nam pieniądze i możemy nie przetrwać.
-5 19.04 22.79 A potem robi rzecz, która brzmi prosto, ale jest bolesna.
-6 23.0 23.75 Tnie.
-7 23.96 27.13 Sprzedaje większość udziałów w parkach Legoland.
-8 27.34 29.91 Zamyka sporo projektów spoza klocków.
-9 30.11 33.51 Zmniejsza liczbę różnych części mniej więcej o połowę.
-10 33.72 39.74 Projektanci dostają zasadę: nowy element tylko wtedy, gdy naprawdę jest potrzebny.
-11 39.94 45.68 Firma zaczyna też słuchać dorosłych fanów, którzy budują od lat i mają mnóstwo pomysłów.
-12 45.89 51.26 Za rok *2004 LEGO wciąż ma stratę, *prawie 2 mld koron.
-13 51.47 54.96 Ale już rok później, w *2005, znów zarabia.
-14 55.15 57.68 *ponad 500 mln koron zysku.
-15 57.89 62.04 Kryzys jeszcze się nie skończył, ale kierunek jest już inny.
-dur 61.964354
+0 0.13 3.79 W *2004 roku prezesem zostaje Jørgen Vig Knudstorp.
+1 3.97 6.32 Ma *35 lat i nie należy do rodziny.
+2 6.49 8.89 Wcześniej był doradcą w firmie konsultingowej.
+3 9.07 12.78 Swoim pracownikom mówi wprost: stoimy na płonącej platformie.
+4 12.8 15.14 Kończą się nam pieniądze i możemy nie przetrwać.
+5 15.16 18.27 A potem robi rzecz, która brzmi prosto, ale jest bolesna.
+6 18.3 19.05 Tnie.
+7 19.09 21.82 Sprzedaje większość udziałów w parkach Legoland.
+8 21.85 23.97 Zamyka sporo projektów spoza klocków.
+9 24.01 26.92 Zmniejsza liczbę różnych części mniej więcej o połowę.
+10 26.96 31.69 Projektanci dostają zasadę: nowy element tylko wtedy, gdy naprawdę jest potrzebny.
+11 31.72 36.35 Firma zaczyna też słuchać dorosłych fanów, którzy budują od lat i mają mnóstwo pomysłów.
+12 36.39 40.73 Za rok *2004 LEGO wciąż ma stratę, *prawie 2 mld koron.
+13 40.77 43.8 Ale już rok później, w *2005, znów zarabia.
+14 43.83 45.9 *ponad 500 mln koron zysku.
+15 45.92 49.29 Kryzys jeszcze się nie skończył, ale kierunek jest już inny.
+dur 49.214792

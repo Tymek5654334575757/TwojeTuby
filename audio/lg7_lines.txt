@@ -1,17 +1,17 @@
-0 0.0 3.55 Potem przychodzi dekada, o której piszą szkoły biznesu.
-1 3.75 5.64 Sprzedaż rośnie rok po roku.
-2 5.85 8.41 Firma otwiera się na fanów jeszcze bardziej.
-3 8.62 12.85 Na stronie LEGO Ideas każdy może zgłosić własny projekt zestawu.
-4 13.06 16.72 Jeśli zbierze *10 000 głosów, LEGO go rozpatruje.
-5 16.91 21.25 A gdy zestaw trafi do sklepów, autor dostaje *1% ze sprzedaży.
-6 21.43 25.06 Tak powstało wiele zestawów, których sama firma by nie wymyśliła.
-7 25.26 29.62 W *2014 roku do kin wchodzi film LEGO Przygoda.
-8 29.85 34.91 W pierwszy weekend zarabia w Stanach Zjednoczonych *69 mln $.
-9 34.98 40.41 W tym samym roku, w pierwszym półroczu, LEGO wyprzedza Mattela, producenta lalek Barbie.
-10 40.62 43.76 Staje się największą firmą zabawkarską na świecie.
-11 43.96 47.89 Mniej niż dziesięć lat wcześniej to Mattel miał podobno kupić LEGO.
-12 48.09 48.92 A dziś?
-13 49.51 58.06 W *2025 roku przychody LEGO wyniosły *83,5 mld koron, czyli *ponad 11 mld €.
-14 58.26 62.23 Zysk netto to *16,7 mld koron.
-15 62.43 65.68 Firma wciąż należy do rodziny Kirk Kristiansen.
-dur 65.606313
+0 0.07 2.6 Potem przychodzi dekada, o której piszą szkoły biznesu.
+1 2.73 4.44 Sprzedaż rośnie rok po roku.
+2 4.47 6.6 Firma otwiera się na fanów jeszcze bardziej.
+3 6.63 10.19 Na stronie LEGO Ideas każdy może zgłosić własny projekt zestawu.
+4 10.23 13.1 Jeśli zbierze *10 000 głosów, LEGO go rozpatruje.
+5 13.13 16.77 A gdy zestaw trafi do sklepów, autor dostaje *1% ze sprzedaży.
+6 16.8 20.09 Tak powstało wiele zestawów, których sama firma by nie wymyśliła.
+7 20.16 23.66 W *2014 roku do kin wchodzi film LEGO Przygoda.
+8 23.68 27.9 W pierwszy weekend zarabia w Stanach Zjednoczonych *69 mln $.
+9 27.93 32.27 W tym samym roku, w pierwszym półroczu, LEGO wyprzedza Mattela, producenta lalek Barbie.
+10 32.31 35.06 Staje się największą firmą zabawkarską na świecie.
+11 35.09 38.41 Mniej niż dziesięć lat wcześniej to Mattel miał podobno kupić LEGO.
+12 38.45 39.25 A dziś?
+13 39.28 46.41 W *2025 roku przychody LEGO wyniosły *83,5 mld koron, czyli *ponad 11 mld €.
+14 46.45 49.74 Zysk netto to *16,7 mld koron.
+15 49.76 52.5 Firma wciąż należy do rodziny Kirk Kristiansen.
+dur 52.426083

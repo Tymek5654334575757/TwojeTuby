@@ -1,19 +1,19 @@
-0 0.0 3.94 Piąte zdanie znasz z telezakupów: ale to nie wszystko.
-1 4.13 9.32 W *1986 roku Jerry Burger postawił na uczelni stoisko z ciastkami.
-2 9.53 11.49 Na stole leżały babeczki bez cen.
-3 11.7 18.7 Gdy ktoś pytał o cenę, w jednej wersji od razu słyszał: babeczka i dwa ciasteczka za *75 centów.
-4 18.77 23.07 W drugiej wersji słyszał, że babeczka kosztuje *75 centów.
-5 23.11 28.34 A po chwili sprzedawca dodawał: ale to nie wszystko, do tego dostaje pan dwa ciasteczka.
-6 28.55 30.43 Oferta była dokładnie taka sama.
-7 30.64 33.21 W pierwszej wersji kupiło *40% ludzi.
-8 33.41 35.83 W drugiej *73%.
-9 35.91 36.62 Dlaczego?
-10 37.17 41.47 Gdy oferta poprawia się na naszych oczach, czujemy, że sprzedawca robi nam ustępstwo.
-11 41.68 44.28 A na ustępstwo chcemy odpowiedzieć tym samym.
-12 44.49 50.24 To dlatego w reklamach tyle razy słyszysz: ale zaczekaj, dorzucamy jeszcze jeden zestaw gratis.
-13 50.45 54.79 Ta technika działa najlepiej wtedy, gdy decyzja jest szybka, a kwota niewielka.
-14 55.0 60.06 Kupujemy coś, czego przed chwilą wcale nie planowaliśmy, bo oferta zmieniła się w trakcie rozmowy.
-15 60.26 61.17 Jak to rozpoznać?
-16 61.98 65.83 Gdy oferta rośnie, zanim zdążysz odpowiedzieć, połącz wszystko w jedno.
-17 66.04 70.85 Zapytaj: czy kupiłbym ten zestaw, gdyby od początku był jedną ofertą?
-dur 70.772792
+0 0.07 2.8 Piąte zdanie znasz z telezakupów: ale to nie wszystko.
+1 2.94 7.44 W *1986 roku Jerry Burger postawił na uczelni stoisko z ciastkami.
+2 7.47 9.48 Na stole leżały babeczki bez cen.
+3 9.52 15.14 Gdy ktoś pytał o cenę, w jednej wersji od razu słyszał: babeczka i dwa ciasteczka za *75 centów.
+4 15.17 18.62 W drugiej wersji słyszał, że babeczka kosztuje *75 centów.
+5 18.65 23.35 A po chwili sprzedawca dodawał: ale to nie wszystko, do tego dostaje pan dwa ciasteczka.
+6 23.38 25.3 Oferta była dokładnie taka sama.
+7 25.33 27.8 W pierwszej wersji kupiło *40% ludzi.
+8 27.84 29.96 W drugiej *73%.
+9 29.99 30.85 Dlaczego?
+10 30.87 34.97 Gdy oferta poprawia się na naszych oczach, czujemy, że sprzedawca robi nam ustępstwo.
+11 35.0 37.34 A na ustępstwo chcemy odpowiedzieć tym samym.
+12 37.38 42.36 To dlatego w reklamach tyle razy słyszysz: ale zaczekaj, dorzucamy jeszcze jeden zestaw gratis.
+13 42.41 46.24 Ta technika działa najlepiej wtedy, gdy decyzja jest szybka, a kwota niewielka.
+14 46.28 51.13 Kupujemy coś, czego przed chwilą wcale nie planowaliśmy, bo oferta zmieniła się w trakcie rozmowy.
+15 51.17 52.37 Jak to rozpoznać?
+16 52.4 56.11 Gdy oferta rośnie, zanim zdążysz odpowiedzieć, połącz wszystko w jedno.
+17 56.15 59.98 Zapytaj: czy kupiłbym ten zestaw, gdyby od początku był jedną ofertą?
+dur 59.910438
