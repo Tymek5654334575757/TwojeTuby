@@ -83,7 +83,7 @@ const R4: R = ({f, v}) => {
 	const helped = T(16, 'pomagali');
 	return (
 		<g>
-			<L f={f} a={T(13, 'dobry')} out={wr - 8} text="dobry nastrój?" x={960} y={pv(v, 300, 250)} size={150} color={C.blue} />
+			<L f={f} a={T(13, 'dobry')} out={wr - 8} text="dobry nastrój?" x={960} y={pv(v, 235, 250)} size={150} color={C.blue} />
 			<Fl v={v} />
 			{f < wr - 4 && <Hero x={960} y={y} s={pv(v, 1.8, 1.6)} seed={540} mood="grin" arms="up" />}
 			<P f={f} a={wr} x={pv(v, 700, 960)} y={y} s={pv(v, 1, 0.98)}>
@@ -102,7 +102,7 @@ const R4: R = ({f, v}) => {
 			</P>
 			<P f={f} a={T(15, 'wcale')} out={helped - 6} x={pv(v, 1420, 790)} y={pv(v, 300, 150)}><Say x={0} y={0} text="tak sobie…" size={96} h={150} tx={-190} ty={130} color={GREY} seed={7600} /></P>
 			<P f={f} a={T(15, 'czuje')} out={helped - 6} x={pv(v, 1420, 1200)} y={pv(v, 540, 270)}><Say x={0} y={0} text="kiepsko" size={96} h={150} tx={-190} ty={100} color={GREY} seed={7605} /></P>
-			<P f={f} a={helped} x={pv(v, 1440, 960)} y={pv(v, 460, 190)}><Heart s={0.9} /><Txt text="i tak pomagali" x={0} y={pv(v, 180, 150)} size={100} color={C.red} seed={7608} /></P>
+			<P f={f} a={helped} x={pv(v, 1440, 960)} y={pv(v, 460, 70)}><Heart s={pv(v, 0.9, 0.7)} /><Txt text="i tak pomagali" x={0} y={pv(v, 180, 130)} size={100} color={C.red} seed={7608} /></P>
 		</g>
 	);
 };
@@ -129,7 +129,7 @@ const R6: R = ({f, v}) => {
 			<P f={f} a={obc} out={zn - 6} x={pv(v, 700, 790)} y={pv(v, 230, 180)}><Say x={0} y={0} text="bilet, proszę" size={92} h={140} tx={-90} ty={140} seed={7615} /></P>
 			<P f={f} a={T(20, 'wymieniamy')} out={zn - 6} x={pv(v, 1340, 1200)} y={pv(v, 240, 390)}><Say x={0} y={0} text="proszę" size={92} h={140} tx={40} ty={120} seed={7618} /></P>
 			{f >= zn && f < st && [['i jak było?', 0], ['super, a u ciebie?', 10], ['opowiadaj!', 20]].map(([t, d], k) => (
-				<P key={k} f={f} a={zn + (d as number)} x={pv(v, [640, 1300, 960][k], [740, 1130, 800][k])} y={pv(v, [170, 280, 440][k], [120, 290, 460][k])}><Say x={0} y={0} text={t as string} size={80} tx={[-50, 60, -60][k]} ty={100} color={C.red} seed={7620 + k * 5} /></P>
+				<P key={k} f={f} a={zn + (d as number)} x={pv(v, [640, 1300, 960][k], [740, 1060, 800][k])} y={pv(v, [170, 280, 440][k], [120, 290, 460][k])}><Say x={0} y={0} text={t as string} size={80} tx={[-50, 60, -60][k]} ty={100} color={C.red} seed={7620 + k * 5} /></P>
 			))}
 			<L f={f} a={st + 4} out={fr - 6} text="obcy" x={xs[0]} y={pv(v, 330, 420)} size={130} color={GREY} />
 			<L f={f} a={fr} text="znajomy" x={xs[0]} y={pv(v, 330, 420)} size={130} color={C.red} />

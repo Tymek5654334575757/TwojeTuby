@@ -23,8 +23,8 @@ const Big: React.FC<{text: string; x: number; y: number; size: number; fill: str
 );
 export const BThumbA: React.FC = () => (
 	<Frame>
-		<Other x={270} y={690} s={1.75} seed={7701} hair="long" mood="grin" arms="reach" />
-		<Say x={370} y={105} text="ja też!" size={110} h={170} tx={-60} ty={130} color={C.red} />
+		<Other x={250} y={712} s={1.52} seed={7701} hair="long" mood="grin" arms="reach" />
+		<Say x={400} y={98} text="ja też!" size={110} h={165} tx={-75} ty={125} color={C.red} />
 		<G x={560} y={420} s={0.9}><Heart /></G>
 		<Big text="CZEMU" x={930} y={330} size={170} fill={C.paper} />
 		<Big text="JĄ LUBISZ?" x={920} y={510} size={145} fill={C.red} />

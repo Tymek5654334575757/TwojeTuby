@@ -87,15 +87,15 @@ const R3: R = ({f, v}) => {
 	return (
 		<g>
 			<Fl v={v} />
-			<G x={pv(v, 760, 800)} y={y} s={pk(f, T(10) - 6)}>
+			<G x={pv(v, 760, 850)} y={y} s={pk(f, T(10) - 6) * pv(v, 1, 0.76)}>
 				<Rough shape={{t: 'rect', x: -330, y: -560, w: 660, h: 560}} o={{fill: LIGHT, fillStyle: 'solid', strokeWidth: 8}} seed={7090} />
 				<Rough shape={{t: 'rect', x: -270, y: -400, w: 540, h: 210}} o={{fill: C.paper, fillStyle: 'solid', strokeWidth: 7}} seed={7091} />
 				<Rough shape={{t: 'poly', pts: [[-370, -560], [370, -560], [330, -640], [-330, -640]]}} o={{fill: SC[1], fillStyle: 'hachure', hachureGap: 14, strokeWidth: 8}} seed={7092} />
 				<Txt text="KIOSK" x={0} y={-460} size={96} seed={7093} />
 				{[-200, 170].map((x, k) => <G key={k} x={x} y={-90} s={0.85}><Magazine w={130} title="prasa" seed={7094 + k * 5} /></G>)}
 			</G>
-			<Other x={pv(v, 760, 800)} y={y - 190} s={0.75} seed={7100} hair="long" mood="smile" arms={f >= T(11) ? 'reach' : 'down'} />
-			<Hero x={pv(v, 1420, 1320)} y={y} s={pv(v, 1.6, 1.35)} seed={540} mood="flat" look={-0.7} arms="hold">
+			<Other x={pv(v, 760, 850)} y={y - pv(v, 190, 144)} s={pv(v, 0.75, 0.57)} seed={7100} hair="long" mood="smile" arms={f >= T(11) ? 'reach' : 'down'} />
+			<Hero x={pv(v, 1420, 1280)} y={y} s={pv(v, 1.6, 1.35)} seed={540} mood="flat" look={-0.7} arms="hold">
 				<G x={96} y={-180} s={0.4}><Magazine w={150} title="prasa" /></G>
 			</Hero>
 			<P f={f} a={T(11, 'proszono')} x={pv(v, 1230, 1120)} y={pv(v, 260, 220)}>
@@ -198,7 +198,7 @@ const R7: R = ({f, v}) => {
 			<P f={f} a={T(25)} out={oops - 6} x={pv(v, 560, 760)} y={pv(v, 270, 390)}>
 				<Say x={0} y={0} text="za drogo?" size={96} tx={-40} ty={130} color={C.red} seed={7220} />
 			</P>
-			<P f={f} a={T(26)} out={oops - 6} x={pv(v, 1290, 1130)} y={pv(v, 270, 170)}>
+			<P f={f} a={T(26)} out={oops - 6} x={pv(v, 1290, 1030)} y={pv(v, 270, 170)}>
 				<Say x={0} y={0} text="mam tylko 3000 zł" size={88} tx={90} ty={130} seed={7225} />
 			</P>
 			<P f={f} a={oops} x={960} y={pv(v, 300, 300)} r={-4} s={0.8}>
