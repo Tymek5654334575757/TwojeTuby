@@ -121,7 +121,7 @@ export const Stage: React.FC<{
 				</svg>
 			</Camera>
 			{v && head}
-			{(caps ?? v) && <Captions lines={lines} top={1345} left={60} width={960} size={86} />}
+			{(caps ?? v) && <Captions lines={lines} top={1345} left={50} width={980} size={102} />}
 			<Audio src={staticFile(vo)} />
 		</AbsoluteFill>
 	);

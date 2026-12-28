@@ -33,6 +33,15 @@ CFG = {
         end_line=('nz6', 15),
         shorts=[(1, 'nz1', 's1', [1] + list(range(12, 22))), (2, 'nz2', 's2', list(range(11, 23))), (3, 'nz3', 's3', [13, 14, 15, 16, 17]), (4, 'nz4', 's4', [15, 16, 17, 18]), (5, 'nz5', 's5', [12, 13, 14])],
     ),
+    'lubie': dict(
+        src='src/long/lubie', out='out/lubie', card=30, final='out/lubie_film.mp4', shorts_out='out/lubie_s{n}_final.mp4', sfx_db=-11, target=-19.0, clean=True,
+        bed=dict(bed='media/music/bed-psy-curious.wav', outro='media/music/bed-psy-outro.wav'), bed_db=-25, psy=True,
+        parts=[('hak', 'lb0', False, [4]), ('c1', 'lb1', True, [3, 6, 9, 11, 17, 19, 21, 23]), ('c2', 'lb2', True, [2, 5, 8, 11, 14, 19, 25]), ('z', 'lbz', False, []),
+               ('c3', 'lb3', True, [2, 8, 10, 12, 15, 20, 24, 28]), ('c4', 'lb4', True, [2, 6, 10, 13, 15, 17, 20, 25]), ('c5', 'lb5', True, [2, 5, 7, 13, 17, 19, 24, 27]), ('fin', 'lb6', False, [7, 13, 17])],
+        end_line=('lb6', 17),
+        shorts=[(1, 'lb1', 's1', list(range(9, 23))), (2, 'lb2', 's2', list(range(11, 25))), (3, 'lb3', 's3', list(range(10, 24))), (4, 'lb4', 's4', list(range(6, 20))),
+                (5, 'lb5', 's5', list(range(7, 19)) + [24, 25, 26])],
+    ),
     'lego': dict(
         src='src/long/lego', out='out/lego', card=36, final='out/lego_film.mp4', shorts_out='out/lego_s{n}_final.mp4', sfx_db=-6, target=-18.0, clean=True,
         bed=dict(bed='media/music/bed-docu-calm.wav', outro='media/music/bed-outro.wav'), bed_db=-21, psy=False,

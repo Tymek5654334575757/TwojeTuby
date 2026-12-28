@@ -1,0 +1,72 @@
+{
+ "raw": "audio/lb3_raw.mp3",
+ "words": "audio/lb3_words.json",
+ "wav": "public/lb3_vo.wav",
+ "ts": "src/long/lubie/lb3.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [
+  [
+   12.16,
+   0.45
+  ],
+  [
+   17.96,
+   0.45
+  ],
+  [
+   37.7,
+   0.45
+  ],
+  [
+   56.52,
+   0.45
+  ],
+  [
+   72.06,
+   0.45
+  ],
+  [
+   78.32,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dziewięćdziesiąt trzy procent",
+   "shown": "93%"
+  },
+  {
+   "spoken": "siedemdziesiąt siedem procent",
+   "shown": "77%"
+  },
+  {
+   "spoken": "trzy procent",
+   "shown": "3%"
+  },
+  {
+   "spoken": "trzy tysiące",
+   "shown": "3000 zł"
+  }
+ ],
+ "keys": [
+  "93%",
+  "77%",
+  "3%",
+  "3000 zł"
+ ]
+}

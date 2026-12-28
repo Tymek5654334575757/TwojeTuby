@@ -1,0 +1,105 @@
+{
+ "raw": "audio/lb5_raw.mp3",
+ "words": "audio/lb5_words.json",
+ "wav": "public/lb5_vo.wav",
+ "ts": "src/long/lubie/lb5.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [
+  [
+   5.48,
+   0.45
+  ],
+  [
+   21.56,
+   0.45
+  ],
+  [
+   25.44,
+   0.45
+  ],
+  [
+   28.6,
+   0.45
+  ],
+  [
+   53.62,
+   0.45
+  ],
+  [
+   58.44,
+   0.45
+  ],
+  [
+   79.44,
+   0.45
+  ],
+  [
+   86.12,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwadzieścia siedem i pół procent",
+   "shown": "27,5%"
+  },
+  {
+   "spoken": "sześćdziesiąt dwa i pół",
+   "shown": "62,5%"
+  },
+  {
+   "spoken": "tysiąc dziewięćset dziewięćdziesiątym",
+   "shown": "1990"
+  },
+  {
+   "spoken": "dwadzieścia pięć procent",
+   "shown": "25%"
+  },
+  {
+   "spoken": "trzydzieści jeden procent",
+   "shown": "31%"
+  },
+  {
+   "spoken": "dziesięć procent",
+   "shown": "10%"
+  },
+  {
+   "spoken": "jedenaście procent",
+   "shown": "11%"
+  },
+  {
+   "spoken": "jeden procent",
+   "shown": "1%"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "27,5%",
+  "62,5%",
+  "1990",
+  "25%",
+  "31%",
+  "10%",
+  "11%",
+  "1%",
+  "5"
+ ]
+}

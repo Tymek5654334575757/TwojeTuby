@@ -1,0 +1,5 @@
+// AUTO-GENERATED przez tools/voice_post.py. Nie edytować ręcznie.
+export type VoWord={w:string;s:number;e:number;key:boolean};
+export type VoLine={s:number;e:number;words:VoWord[]};
+export const VO_DURATION=8.02;
+export const LINES: VoLine[] = [{"s": 0.0, "e": 1.0, "words": [{"w": "Krótka", "s": 0.0, "e": 0.32, "key": false}, {"w": "przerwa.", "s": 0.4, "e": 1.0, "key": false}]}, {"s": 1.47, "e": 4.225, "words": [{"w": "Jeśli", "s": 1.47, "e": 1.79, "key": false}, {"w": "lubisz", "s": 1.83, "e": 2.11, "key": false}, {"w": "ten", "s": 2.19, "e": 2.27, "key": false}, {"w": "kanał,", "s": 2.35, "e": 3.065, "key": false}, {"w": "zasubskrybuj", "s": 3.185, "e": 3.785, "key": false}, {"w": "go.", "s": 3.865, "e": 4.225, "key": false}]}, {"s": 4.67, "e": 8.1, "words": [{"w": "Tylko", "s": 4.67, "e": 4.99, "key": false}, {"w": "sprawdź", "s": 5.23, "e": 5.71, "key": false}, {"w": "najpierw,", "s": 5.75, "e": 6.27, "key": false}, {"w": "czy", "s": 6.5, "e": 6.66, "key": false}, {"w": "lubisz", "s": 6.82, "e": 7.06, "key": false}, {"w": "go", "s": 7.14, "e": 7.22, "key": false}, {"w": "naprawdę.", "s": 7.34, "e": 8.1, "key": false}]}];

@@ -1,0 +1,9 @@
+0 0.0 3.68 Obca osoba może zyskać twoją sympatię jednym zdaniem.
+1 4.13 9.21 Wystarczy wspólna data urodzin, twoje imię albo pytanie, jak się czujesz.
+2 9.67 12.32 A kogo lubimy, temu trudniej odmówić.
+3 12.79 17.04 W badaniach takie drobiazgi podwajały liczbę ludzi, którzy mówili tak.
+4 17.55 20.54 Dziś *5 sztuczek, po których lubisz obcego.
+5 21.01 27.77 Każda została sprawdzona w eksperymencie: na uczelni, w restauracji, przy kiosku i przez telefon.
+6 28.23 30.68 Przy każdej pokażę, jak ją rozpoznać.
+7 31.08 34.84 A na końcu jedno pytanie, które działa na wszystkie *5.
+dur 34.759813

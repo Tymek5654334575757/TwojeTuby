@@ -1,0 +1,42 @@
+{
+ "raw": "audio/lb0_raw.mp3",
+ "words": "audio/lb0_words.json",
+ "wav": "public/lb0_vo.wav",
+ "ts": "src/long/lubie/lb0.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [
+  [
+   21.46,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "pięć sztuczek",
+   "shown": "5 sztuczek"
+  },
+  {
+   "spoken": "pięć",
+   "shown": "5"
+  }
+ ],
+ "keys": [
+  "5 sztuczek",
+  "5"
+ ]
+}

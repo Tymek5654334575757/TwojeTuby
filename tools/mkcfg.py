@@ -27,6 +27,11 @@ G={
  'tysiąc dziewięćset dziewięćdziesiątym dziewiątym':'1999','trzy dolary':'3 $','trzysta centów':'300 centów','trzysta groszy':'300 groszy',
  'trzystu sześćdziesięciu pięciu złotych':'365 zł','tysiąc dziewięćset osiemdziesiątym szóstym':'1986','siedemdziesiąt pięć centów':'75 centów',
  'siedemdziesiąt trzy procent':'73%','ośmiu kartek':'8 kartek','ellen langer':'Ellen Langer','nicolas guéguen':'Nicolas Guéguen',
+ # 5 sztuczek, po których lubisz obcego
+ 'dwunastego maja':'12 maja','dwa tysiące czwartym':'2004','trzydzieści cztery procent':'34%','sześćdziesiąt dwa procent':'62%','dwa procent':'2%','osiemdziesiąt procent':'80%',
+ 'siedemdziesiąt siedem procent':'77%','trzydzieści osiem procent':'38%','dwa tysiące siódmym':'2007','dziewięćdziesiąt cztery pary':'94 pary','ponad trzysta stolików':'Ponad 300 stolików',
+ 'trzy procent':'3%','dwa tysiące dwudziestego trzeciego':'2023','tysiąc dziewięćset dziewięćdziesiątym':'1990','dwadzieścia pięć procent':'25%','dwadzieścia siedem i pół procent':'27,5%',
+ 'sześćdziesiąt dwa i pół':'62,5%','jedenaście procent':'11%','trzydzieści jeden procent':'31%','trzy tysiące':'3000 zł',
  # LEGO
  'tysiąc dziewięćset trzydziesty drugi':'1932','tysiąc dziewięćset trzydziestym czwartym':'1934','tysiąc dziewięćset czterdziestym dziewiątym':'1949',
  'dwudziestego ósmego stycznia tysiąc dziewięćset pięćdziesiątego ósmego':'28.01.1958','tysiąc dziewięćset sześćdziesiątym czwartym':'1964',
@@ -48,5 +53,5 @@ for p in sys.argv[3:]:
     for i,(w,a,b) in enumerate(W[:-1]):
         if w.rstrip('”')[-1:] in '?:' : cuts.append([round((b+W[i+1][1])/2,3),0.45])
     keys=[g['shown'] for g in groups if any(c.isdigit() for c in g['shown'])]
-    json.dump({'raw':f'audio/{p}_raw.mp3','words':f'audio/{p}_words.json','wav':f'public/{p}_vo.wav','ts':f'{d}/{p}.gen.ts','tempo':1.0,'cuts':cuts,'groups':groups,'keys':keys},open(f'audio/{p}_cfg.json','w'),ensure_ascii=False,indent=1)
+    json.dump({'raw':f'audio/{p}_raw.mp3','words':f'audio/{p}_words.json','wav':f'public/{p}_vo.wav','ts':f'{d}/{p}.gen.ts','tempo':1.0,'soft':True,'lufs':-19.0,'minp':{'.':.52,'?':.6,':':.36,',':.2},'gaps':{'?':.75,':':.6,'.':.7,',':.45,'':.3},'cuts':cuts,'groups':groups,'keys':keys},open(f'audio/{p}_cfg.json','w'),ensure_ascii=False,indent=1)
     print(p,len(cuts),[g['shown'] for g in groups])

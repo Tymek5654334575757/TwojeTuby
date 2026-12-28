@@ -1,0 +1,27 @@
+0 0.0 3.76 Sztuczka pierwsza to dwa krótkie słowa: ja też.
+1 4.24 6.04 Masz urodziny *12 maja?
+2 6.66 8.46 Niesamowite, ja też!
+3 8.71 15.02 W *2004 roku psycholog Jerry Burger z zespołem sprawdził, ile jest warte takie zdanie.
+4 15.46 20.41 Uczestnik badania dowiadywał się, że osoba obok ma urodziny tego samego dnia.
+5 20.89 26.59 Chwilę później ta osoba prosiła o przysługę: przeczytanie wypracowania i napisanie opinii.
+6 27.13 31.51 Bez wspólnej daty zgodziło się *34% osób.
+7 31.55 35.42 Ze wspólną datą: *62%.
+8 35.46 38.7 Jeden dzień w kalendarzu i prawie dwa razy więcej zgód.
+9 39.15 41.67 W kolejnym eksperymencie wystarczyło imię.
+10 42.15 50.23 Gdy osoba zbierająca na cel dobroczynny miała na identyfikatorze takie samo imię jak darczyńca, dostawała wyraźnie więcej pieniędzy.
+11 50.73 52.73 Najciekawszy jest jednak trzeci wynik.
+12 53.23 58.93 Badani dowiadywali się, że mają taki sam typ odcisków palców jak osoba, która prosi.
+13 59.51 62.97 Jednym mówiono, że ten typ ma tylko *2% ludzi.
+14 63.49 65.49 Zgodziła się zdecydowana większość.
+15 66.03 69.14 Innym mówiono, że ma go *80%.
+16 69.6 74.69 Wtedy zgodziła się mniej więcej połowa, prawie tyle, co bez żadnego podobieństwa.
+17 75.25 77.49 Działa więc podobieństwo rzadkie.
+18 77.94 81.29 Takie, które brzmi jak znak, że coś was łączy.
+19 81.75 88.91 Dlatego sprzedawca pyta, skąd pochodzisz, i nagle okazuje się, że jego babcia mieszkała tuż obok.
+20 88.94 93.77 Dlatego pośrednik zauważa fotelik w twoim samochodzie i mówi, że też ma dzieci.
+21 94.22 95.3 Czasem to prawda.
+22 95.77 99.33 Ale nawet prawdziwe podobieństwo nic nie mówi o ofercie.
+23 99.79 100.99 Jak to rozpoznać?
+24 101.55 106.67 Gdy obcy mówi: ja też, zapytaj siebie: co to zmienia w tej prośbie?
+25 107.19 110.81 Wspólne urodziny nie sprawią, że samochód będzie lepszy.
+dur 110.729438

@@ -1,0 +1,25 @@
+{
+ "raw": "audio/lbcta_raw.mp3",
+ "words": "audio/lbcta_words.json",
+ "wav": "public/lbcta_vo.wav",
+ "ts": "src/long/lubie/lbcta.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [],
+ "groups": [],
+ "keys": []
+}

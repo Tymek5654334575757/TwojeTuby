@@ -67,7 +67,7 @@ export const Captions: React.FC<{lines: VoLine[]; top: number; left: number; wid
 				display: 'flex',
 				flexWrap: 'wrap',
 				justifyContent: 'center',
-				gap: `0 ${size * 0.34}px`,
+				gap: `0 ${size * 0.44}px`,
 				fontFamily: font,
 				fontWeight: weight,
 				fontSize: size,
@@ -79,7 +79,7 @@ export const Captions: React.FC<{lines: VoLine[]; top: number; left: number; wid
 		>
 			{active.map((w, i) => {
 				const at = Math.round(w.s * fps) - (w.s < 0.3 ? 8 : 2);
-				const p = spring({frame: frame - at, fps, config: {damping: 11, stiffness: 190}});
+				const p = spring({frame: frame - at, fps, config: {damping: 24, stiffness: 220}}); // 28.12: bez „odbicia”, słowa nie nachodzą na siebie
 				const under = interpolate(frame, [at + 2, at + 9], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 				const speaking = t >= w.s && t <= w.e + 0.05;
 				return (
@@ -87,9 +87,8 @@ export const Captions: React.FC<{lines: VoLine[]; top: number; left: number; wid
 						key={i}
 						style={{
 							display: 'inline-block',
-							opacity: frame < at ? 0 : 1,
-							scale: String(0.6 + 0.4 * p + (speaking ? 0.04 : 0)),
-							rotate: `${(1 - p) * -8}deg`,
+							opacity: 0.3 + 0.7 * p,
+							scale: String(speaking ? 1.03 : 1),
 							color: w.key ? keyColor : color,
 							backgroundImage: w.key ? `linear-gradient(${keyColor}, ${keyColor}), linear-gradient(${markColor}, ${markColor})` : undefined,
 							backgroundRepeat: 'no-repeat',

@@ -35,11 +35,18 @@ def measure(src, pre):
     return json.loads(txt[txt.rfind('{'):txt.rfind('}') + 1])
 
 
-def process(src, dst, lufs=-18.0, tempo=1.0, extra=''):
+# 28.12 (15:15, uwaga: „krzykliwy, męczy w słuchawkach”): wersja łagodna. Mniej 2–5 kHz, miękka góra, wolna i lekka kompresja, cieplejszy dół.
+SOFT = ("highpass=f=60:poles=2,"
+        "equalizer=f=3200:t=q:w=0.9:g=-2.5,"
+        "treble=g=-3:f=8000:w=0.7,"
+        "acompressor=threshold=-26dB:ratio=1.8:attack=25:release=260:knee=8:makeup=1")
+
+
+def process(src, dst, lufs=-18.0, tempo=1.0, extra='', soft=False):
     ds = dst.replace('.wav', '_ds.wav')
     deess(src, ds)
     src = ds
-    pre = 'aformat=channel_layouts=mono,aresample=48000' + (f',atempo={tempo}' if abs(tempo - 1) > 1e-3 else '') + ',' + EQ + (',' + extra if extra else '')
+    pre = 'aformat=channel_layouts=mono,aresample=48000' + (f',atempo={tempo}' if abs(tempo - 1) > 1e-3 else '') + ',' + (SOFT if soft else EQ) + (',' + extra if extra else '')
     m = measure(src, pre)
     gain = lufs - float(m['input_i'])
     for _ in range(3):  # limiter obniża głośność przy dużym crest factor, więc korygujemy wzmocnienie
@@ -58,6 +65,7 @@ if __name__ == '__main__':
     ap.add_argument('src'); ap.add_argument('dst')
     ap.add_argument('--lufs', type=float, default=-18.0)
     ap.add_argument('--tempo', type=float, default=1.0)
+    ap.add_argument('--soft', action='store_true')
     a = ap.parse_args()
-    g = process(a.src, a.dst, a.lufs, a.tempo)
+    g = process(a.src, a.dst, a.lufs, a.tempo, soft=a.soft)
     print(f'gain {g:+.2f} dB ->', a.dst)

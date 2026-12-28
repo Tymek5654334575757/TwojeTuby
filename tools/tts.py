@@ -5,7 +5,8 @@
 import json, sys, base64, urllib.request, urllib.error
 
 PRESETS = {
-    'psy': {'voice': 'lOUKyWHVBvOd22Rouh6D', 'model': 'eleven_v4', 'settings': {'stability': 0.4, 'similarity_boost': 0.75}},
+    # 28.12 (15:15): stary głos (Voice Design) brzmiał krzykliwie i sztucznie; teraz prawdziwy polski lektor „Jakub – Clear, Natural Narrator”, spokojnie, bez znacznika stylu
+    'psy': {'voice': 'E6jdvTOlqOQAmcfZzwVz', 'model': 'eleven_v4', 'settings': {'stability': 0.6, 'similarity_boost': 0.75}, 'tag': ''},
     'biz': {'voice': 'H5xTcsAIeS5RAykjz57a', 'model': 'eleven_v4', 'settings': {'stability': 0.4, 'similarity_boost': 0.75}},
 }
 # 28.12: tag stylu dla eleven_v4 (nie jest czytany): model sam mówi szybciej i żywiej, więc nie trzeba mocno rozciągać nagrania.
@@ -14,6 +15,7 @@ env = dict(l.strip().split('=', 1) for l in open('/home/claude/twojetuby/.env') 
 KEY = env['ELEVENLABS_API_KEY']
 arg = sys.argv[3] if len(sys.argv) > 3 else 'psy'
 P = PRESETS.get(arg, {'voice': arg, 'model': 'eleven_v4', 'settings': {'stability': 0.5, 'similarity_boost': 0.75}})
+TAG = P.get('tag', TAG)
 text = open(sys.argv[1], encoding='utf-8').read().strip()
 out = sys.argv[2]
 body = json.dumps({"text": TAG + text, "model_id": P['model'], "language_code": "pl", "voice_settings": P['settings']}).encode()

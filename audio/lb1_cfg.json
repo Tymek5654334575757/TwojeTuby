@@ -1,0 +1,95 @@
+{
+ "raw": "audio/lb1_raw.mp3",
+ "words": "audio/lb1_words.json",
+ "wav": "public/lb1_vo.wav",
+ "ts": "src/long/lubie/lb1.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [
+  [
+   2.88,
+   0.45
+  ],
+  [
+   6.06,
+   0.45
+  ],
+  [
+   22.42,
+   0.45
+  ],
+  [
+   30.66,
+   0.45
+  ],
+  [
+   92.84,
+   0.45
+  ],
+  [
+   94.02,
+   0.45
+  ],
+  [
+   95.96,
+   0.45
+  ],
+  [
+   97.82,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "dwa tysiące czwartym",
+   "shown": "2004"
+  },
+  {
+   "spoken": "trzydzieści cztery procent",
+   "shown": "34%"
+  },
+  {
+   "spoken": "sześćdziesiąt dwa procent",
+   "shown": "62%"
+  },
+  {
+   "spoken": "cztery procent",
+   "shown": "4%"
+  },
+  {
+   "spoken": "dwunastego maja",
+   "shown": "12 maja"
+  },
+  {
+   "spoken": "dwa procent",
+   "shown": "2%"
+  },
+  {
+   "spoken": "osiemdziesiąt procent",
+   "shown": "80%"
+  }
+ ],
+ "keys": [
+  "2004",
+  "34%",
+  "62%",
+  "4%",
+  "12 maja",
+  "2%",
+  "80%"
+ ]
+}

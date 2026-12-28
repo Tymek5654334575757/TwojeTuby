@@ -1,0 +1,54 @@
+{
+ "raw": "audio/lb2_raw.mp3",
+ "words": "audio/lb2_words.json",
+ "wav": "public/lb2_vo.wav",
+ "ts": "src/long/lubie/lb2.gen.ts",
+ "tempo": 1.0,
+ "soft": true,
+ "lufs": -19.0,
+ "minp": {
+  ".": 0.52,
+  "?": 0.6,
+  ":": 0.36,
+  ",": 0.2
+ },
+ "gaps": {
+  "?": 0.75,
+  ":": 0.6,
+  ".": 0.7,
+  ",": 0.45,
+  "": 0.3
+ },
+ "cuts": [
+  [
+   25.14,
+   0.45
+  ],
+  [
+   30.2,
+   0.45
+  ],
+  [
+   55.02,
+   0.45
+  ],
+  [
+   80.14,
+   0.45
+  ]
+ ],
+ "groups": [
+  {
+   "spoken": "siedemdziesiąt siedem procent",
+   "shown": "77%"
+  },
+  {
+   "spoken": "trzydzieści osiem procent",
+   "shown": "38%"
+  }
+ ],
+ "keys": [
+  "77%",
+  "38%"
+ ]
+}
