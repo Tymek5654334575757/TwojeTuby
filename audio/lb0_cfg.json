@@ -4,7 +4,7 @@
  "wav": "public/lb0_vo.wav",
  "ts": "src/long/lubie/lb0.gen.ts",
  "tempo": 1.0,
- "soft": true,
+ "soft": "velvet",
  "lufs": -19.0,
  "minp": {
   ".": 0.52,
@@ -21,7 +21,7 @@
  },
  "cuts": [
   [
-   21.46,
+   22.877,
    0.45
   ]
  ],

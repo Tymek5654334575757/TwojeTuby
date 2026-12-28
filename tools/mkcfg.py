@@ -53,5 +53,5 @@ for p in sys.argv[3:]:
     for i,(w,a,b) in enumerate(W[:-1]):
         if w.rstrip('”')[-1:] in '?:' : cuts.append([round((b+W[i+1][1])/2,3),0.45])
     keys=[g['shown'] for g in groups if any(c.isdigit() for c in g['shown'])]
-    json.dump({'raw':f'audio/{p}_raw.mp3','words':f'audio/{p}_words.json','wav':f'public/{p}_vo.wav','ts':f'{d}/{p}.gen.ts','tempo':1.0,'soft':True,'lufs':-19.0,'minp':{'.':.52,'?':.6,':':.36,',':.2},'gaps':{'?':.75,':':.6,'.':.7,',':.45,'':.3},'cuts':cuts,'groups':groups,'keys':keys},open(f'audio/{p}_cfg.json','w'),ensure_ascii=False,indent=1)
+    json.dump({'raw':f'audio/{p}_raw.mp3','words':f'audio/{p}_words.json','wav':f'public/{p}_vo.wav','ts':f'{d}/{p}.gen.ts','tempo':1.0,'soft':'velvet','lufs':-19.0,'minp':{'.':.52,'?':.6,':':.36,',':.2},'gaps':{'?':.75,':':.6,'.':.7,',':.45,'':.3},'cuts':cuts,'groups':groups,'keys':keys},open(f'audio/{p}_cfg.json','w'),ensure_ascii=False,indent=1)
     print(p,len(cuts),[g['shown'] for g in groups])

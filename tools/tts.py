@@ -5,8 +5,9 @@
 import json, sys, base64, urllib.request, urllib.error
 
 PRESETS = {
-    # 28.12 (15:15): stary głos (Voice Design) brzmiał krzykliwie i sztucznie; teraz prawdziwy polski lektor „Jakub – Clear, Natural Narrator”, spokojnie, bez znacznika stylu
-    'psy': {'voice': 'E6jdvTOlqOQAmcfZzwVz', 'model': 'eleven_v4', 'settings': {'stability': 0.6, 'similarity_boost': 0.75}, 'tag': ''},
+    # 28.12: „Jakub – Clear, Natural Narrator” (zatwierdzony przez użytkownika o 16:03). Model multilingual_v2 zamiast v4: 5–10 razy mniej skrzypienia
+    #   (klatki z subharmoniczną 4% → 0,5%), mniej pasma 2–5 kHz (−3 dB), spokojniejsza intonacja (±5 zamiast ±9 półtonów).
+    'psy': {'voice': 'E6jdvTOlqOQAmcfZzwVz', 'model': 'eleven_multilingual_v2', 'settings': {'stability': 0.55, 'similarity_boost': 0.75, 'style': 0, 'use_speaker_boost': False, 'speed': 1.04}, 'tag': ''},
     'biz': {'voice': 'H5xTcsAIeS5RAykjz57a', 'model': 'eleven_v4', 'settings': {'stability': 0.4, 'similarity_boost': 0.75}},
 }
 # 28.12: tag stylu dla eleven_v4 (nie jest czytany): model sam mówi szybciej i żywiej, więc nie trzeba mocno rozciągać nagrania.
@@ -18,7 +19,10 @@ P = PRESETS.get(arg, {'voice': arg, 'model': 'eleven_v4', 'settings': {'stabilit
 TAG = P.get('tag', TAG)
 text = open(sys.argv[1], encoding='utf-8').read().strip()
 out = sys.argv[2]
-body = json.dumps({"text": TAG + text, "model_id": P['model'], "language_code": "pl", "voice_settings": P['settings']}).encode()
+req_body = {"text": TAG + text, "model_id": P['model'], "voice_settings": P['settings']}
+if 'multilingual' not in P['model']:   # multilingual_v2 nie przyjmuje language_code
+    req_body['language_code'] = 'pl'
+body = json.dumps(req_body).encode()
 req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{P['voice']}/with-timestamps?output_format=mp3_44100_192",
                              data=body, headers={"xi-api-key": KEY, "Content-Type": "application/json"})
 try:

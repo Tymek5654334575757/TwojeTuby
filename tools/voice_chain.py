@@ -42,11 +42,37 @@ SOFT = ("highpass=f=60:poles=2,"
         "acompressor=threshold=-26dB:ratio=1.8:attack=25:release=260:knee=8:makeup=1")
 
 
+# 28.12 (16:03, uwaga: „wyeliminuj szumy i skrzeczenie, bardzo miękkie odczucie”): wersja „velvet”.
+#   1) DeepFilterNet (tools/bin/deep-filter, plik z github.com/Rikorose/DeepFilterNet, v0.5.6) usuwa szum spod głosu, najwyżej 14 dB,
+#   2) silniejszy de-esser 3,8–13 kHz, 3) tłumienie ostrych szczytów 1,9–4,2 kHz, 4) cieplejszy dół, miękka góra, bez pasma powyżej ok. 11 kHz.
+VELVET = ("highpass=f=60:poles=2,"
+          "bass=g=1.5:f=190:w=0.7,"
+          "equalizer=f=3000:t=q:w=0.8:g=-2.5,"
+          "treble=g=-6:f=6500:w=0.6,"
+          "lowpass=f=11500:poles=2,"
+          "acompressor=threshold=-26dB:ratio=1.7:attack=25:release=280:knee=8:makeup=1")
+DF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bin', 'deep-filter')
+
+
+def denoise(src, dst, lim=14):
+    import tempfile
+    d = tempfile.mkdtemp(); w = os.path.join(d, 'x.wav'); o = os.path.join(d, 'o')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-ac', '1', '-ar', '48000', '-c:a', 'pcm_s16le', w], check=True)
+    subprocess.run([DF, '-D', '-a', str(lim), '-o', o, w], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(o, 'x.wav'), '-c:a', 'pcm_f32le', dst], check=True)
+
+
 def process(src, dst, lufs=-18.0, tempo=1.0, extra='', soft=False):
     ds = dst.replace('.wav', '_ds.wav')
-    deess(src, ds)
+    if soft == 'velvet':
+        denoise(src, ds)
+        deess(ds, ds + '.wav', lo=3800, hi=13000, thr=-15.0, slope=.8, maxred=11.0)
+        deess(ds + '.wav', ds, lo=1900, hi=4200, thr=-10.0, slope=.6, maxred=5.0)
+        os.remove(ds + '.wav')
+    else:
+        deess(src, ds)
     src = ds
-    pre = 'aformat=channel_layouts=mono,aresample=48000' + (f',atempo={tempo}' if abs(tempo - 1) > 1e-3 else '') + ',' + (SOFT if soft else EQ) + (',' + extra if extra else '')
+    pre = 'aformat=channel_layouts=mono,aresample=48000' + (f',atempo={tempo}' if abs(tempo - 1) > 1e-3 else '') + ',' + (VELVET if soft == 'velvet' else SOFT if soft else EQ) + (',' + extra if extra else '')
     m = measure(src, pre)
     gain = lufs - float(m['input_i'])
     for _ in range(3):  # limiter obniża głośność przy dużym crest factor, więc korygujemy wzmocnienie
@@ -65,7 +91,7 @@ if __name__ == '__main__':
     ap.add_argument('src'); ap.add_argument('dst')
     ap.add_argument('--lufs', type=float, default=-18.0)
     ap.add_argument('--tempo', type=float, default=1.0)
-    ap.add_argument('--soft', action='store_true')
+    ap.add_argument('--soft', nargs='?', const=True, default=False)
     a = ap.parse_args()
     g = process(a.src, a.dst, a.lufs, a.tempo, soft=a.soft)
     print(f'gain {g:+.2f} dB ->', a.dst)

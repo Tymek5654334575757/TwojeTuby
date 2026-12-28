@@ -4,7 +4,7 @@
  "wav": "public/lbcta_vo.wav",
  "ts": "src/long/lubie/lbcta.gen.ts",
  "tempo": 1.0,
- "soft": true,
+ "soft": "velvet",
  "lufs": -19.0,
  "minp": {
   ".": 0.52,

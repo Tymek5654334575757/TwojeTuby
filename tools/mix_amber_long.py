@@ -214,7 +214,7 @@ def render_part(p, name):
     for i, (sfx, t, g) in enumerate(p.ev):
         ins += ['-i', f'media/sfx/{sfx}.wav']
         ms = max(0, int(t * 1000))
-        fc.append(f'[{i + 1}:a]aformat=channel_layouts=stereo,aresample=48000,lowpass=f=6500,volume={g}dB,adelay={ms}|{ms}[s{i}]')
+        fc.append(f'[{i + 1}:a]aformat=channel_layouts=stereo,aresample=48000,lowpass=f={os.environ.get('SFX_LP', '6500')},volume={g}dB,adelay={ms}|{ms}[s{i}]')
         labs.append(f'[s{i}]')
     fc.append(f"{''.join(labs)}amix=inputs={len(labs)}:normalize=0:dropout_transition=0:duration=first[a]")
     out = f'{TMP}/{name}_mix.wav'

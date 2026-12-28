@@ -1,31 +1,31 @@
-0 0.0 2.24 Sztuczka czwarta jest najstarsza.
-1 2.7 3.5 Komplement.
-2 3.98 8.57 W *2007 roku badacz John Seiter sprawdził ją w restauracji.
-3 9.07 12.71 Dwie kelnerki obsłużyły *94 pary.
-4 12.76 15.77 Części z nich mówiły, że świetnie wybrały danie.
-5 16.23 18.31 Te pary zostawiały wyższe napiwki.
-6 18.81 20.53 Brzmi jak pewny sposób?
-7 21.06 22.7 Potem przyszło większe badanie.
-8 23.16 25.33 *Ponad 300 stolików.
-9 25.37 29.17 I komplement podniósł napiwki średnio o około *3%.
-10 29.66 31.77 Działał przy dwóch i trzech osobach.
-11 32.23 34.16 Przy czterech nie było różnicy.
-12 34.63 37.44 A przy dużych grupach napiwki były nawet niższe.
-13 37.99 41.19 Jedna osoba z obsługi po komplementach dostawała mniej.
-14 41.65 44.37 Badacze podejrzewali, że nie brzmiała szczerze.
-15 44.9 49.95 W badaniu z *2023 roku komplementy nie pomogły wcale.
-16 50.03 53.35 Lepiej wypadł żart i zwykłe przyznanie gościowi racji.
-17 53.83 55.06 To ważna wiadomość.
-18 55.52 57.92 Komplement nie jest magicznym hasłem.
-19 58.4 60.52 Ogólną pochwałę łatwo przejrzeć.
-20 60.95 63.35 Uważaj więc na tę bardzo dokładną.
-21 63.87 66.36 Widać, że zna się pan na samochodach.
-22 66.83 68.83 Mało kto pyta o takie szczegóły.
-23 69.3 72.28 Po takim zdaniu trudniej przyznać, że czegoś nie wiesz.
-24 72.72 75.45 I trudniej zapytać: a dlaczego tak drogo?
-25 76.02 76.98 Jak to rozpoznać?
-26 77.65 80.36 Sprawdź, co stoi tuż za komplementem.
-27 80.8 84.2 Jeśli od razu prośba albo oferta, rozdziel je.
-28 84.7 86.34 Za miłe słowo podziękuj.
-29 86.81 88.48 Ofertę oceń osobno.
-dur 88.404688
+0 0.0 1.92 Sztuczka czwarta jest najstarsza.
+1 2.44 3.13 Komplement.
+2 3.66 8.35 W *2007 roku badacz John Seiter sprawdził ją w restauracji.
+3 8.87 11.68 Dwie kelnerki obsłużyły *94 pary.
+4 12.2 14.78 Części z nich mówiły, że świetnie wybrały danie.
+5 15.29 17.29 Te pary zostawiały wyższe napiwki.
+6 17.8 19.29 Brzmi jak pewny sposób?
+7 20.0 21.74 Potem przyszło większe badanie.
+8 22.26 23.78 *Ponad 300 stolików.
+9 24.3 28.05 I komplement podniósł napiwki średnio o około *3%.
+10 28.57 30.55 Działał przy dwóch i trzech osobach.
+11 31.1 32.74 Przy czterech nie było różnicy.
+12 33.27 36.15 A przy dużych grupach napiwki były nawet niższe.
+13 36.67 40.24 Jedna osoba z obsługi po komplementach dostawała mniej.
+14 40.77 43.23 Badacze podejrzewali, że nie brzmiała szczerze.
+15 43.76 49.41 W badaniu z *2023 roku komplementy nie pomogły wcale.
+16 49.92 53.52 Lepiej wypadł żart i zwykłe przyznanie gościowi racji.
+17 54.04 54.97 To ważna wiadomość.
+18 55.48 57.59 Komplement nie jest magicznym hasłem.
+19 58.12 60.31 Ogólną pochwałę łatwo przejrzeć.
+20 60.84 63.01 Uważaj więc na tę bardzo dokładną.
+21 63.53 65.83 Widać, że zna się pan na samochodach.
+22 66.35 68.05 Mało kto pyta o takie szczegóły.
+23 68.58 71.67 Po takim zdaniu trudniej przyznać, że czegoś nie wiesz.
+24 72.22 74.97 I trudniej zapytać: a dlaczego tak drogo?
+25 75.57 76.75 Jak to rozpoznać?
+26 77.35 79.95 Sprawdź, co stoi tuż za komplementem.
+27 80.47 83.75 Jeśli od razu prośba albo oferta, rozdziel je.
+28 84.27 85.96 Za miłe słowo podziękuj.
+29 86.48 87.72 Ofertę oceń osobno.
+dur 87.693729

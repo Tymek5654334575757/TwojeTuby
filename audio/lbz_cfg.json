@@ -4,7 +4,7 @@
  "wav": "public/lbz_vo.wav",
  "ts": "src/long/lubie/lbz.gen.ts",
  "tempo": 1.0,
- "soft": true,
+ "soft": "velvet",
  "lufs": -19.0,
  "minp": {
   ".": 0.52,

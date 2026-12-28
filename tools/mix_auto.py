@@ -34,7 +34,7 @@ CFG = {
         shorts=[(1, 'nz1', 's1', [1] + list(range(12, 22))), (2, 'nz2', 's2', list(range(11, 23))), (3, 'nz3', 's3', [13, 14, 15, 16, 17]), (4, 'nz4', 's4', [15, 16, 17, 18]), (5, 'nz5', 's5', [12, 13, 14])],
     ),
     'lubie': dict(
-        src='src/long/lubie', out='out/lubie', card=30, final='out/lubie_film.mp4', shorts_out='out/lubie_s{n}_final.mp4', sfx_db=-11, target=-19.0, clean=True,
+        src='src/long/lubie', out='out/lubie', card=30, final='out/lubie_film.mp4', shorts_out='out/lubie_s{n}_final.mp4', sfx_db=-13, sfx_lp=2800, target=-19.0, clean=True,
         bed=dict(bed='media/music/bed-psy-curious.wav', outro='media/music/bed-psy-outro.wav'), bed_db=-25, psy=True,
         parts=[('hak', 'lb0', False, [4]), ('c1', 'lb1', True, [3, 6, 9, 11, 17, 19, 21, 23]), ('c2', 'lb2', True, [2, 5, 8, 11, 14, 19, 25]), ('z', 'lbz', False, []),
                ('c3', 'lb3', True, [2, 8, 10, 12, 15, 20, 24, 28]), ('c4', 'lb4', True, [2, 6, 10, 13, 15, 17, 20, 25]), ('c5', 'lb5', True, [2, 5, 7, 13, 17, 19, 24, 27]), ('fin', 'lb6', False, [7, 13, 17])],
@@ -160,6 +160,8 @@ if __name__ == '__main__':
     name = sys.argv[1]
     what = sys.argv[2] if len(sys.argv) > 2 else 'all'
     c = CFG[name]
+    if c.get('sfx_lp'):   # 28.12: miękkie efekty, bez szumiącej góry
+        os.environ['SFX_LP'] = str(c['sfx_lp'])
     if what in ('film', 'all'):
         film(c, name)
     if what in ('shorts', 'all'):
